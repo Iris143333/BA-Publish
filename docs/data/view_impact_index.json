@@ -1,0 +1,1820 @@
+{
+  "format_version": "1.0",
+  "purpose": "Database View downstream Dashboard consumption management",
+  "statistics": {
+    "dataset_count": 95,
+    "mapped_view_count": 25,
+    "mapping_status": {
+      "EXACT_NAME_CANDIDATE": 25,
+      "HUMAN_CONFIRMED": 1
+    },
+    "report_count": 30,
+    "widget_count": 71
+  },
+  "views": [
+    {
+      "database_object_id": "bi.ba_ad_low_efficiency_kw",
+      "datasets": [
+        {
+          "dataset_id": "DASHBOARD_DATASET::1d789b73d4624aeea3a56f033341ba54",
+          "direct_reports": [],
+          "label": "ba_ad_low_efficiency_kw",
+          "mapping_status": "EXACT_NAME_CANDIDATE",
+          "widgets": []
+        },
+        {
+          "dataset_id": "DASHBOARD_DATASET::3b38d2ef1adc4122a8d460852dbbde27",
+          "direct_reports": [],
+          "label": "ba_ad_low_efficiency_kw",
+          "mapping_status": "EXACT_NAME_CANDIDATE",
+          "widgets": []
+        },
+        {
+          "dataset_id": "DASHBOARD_DATASET::91b8067be9934704a4d89f08fda4a8ba",
+          "direct_reports": [],
+          "label": "ba_ad_low_efficiency_kw",
+          "mapping_status": "EXACT_NAME_CANDIDATE",
+          "widgets": [
+            {
+              "label": "Low Efficiency KW(order>0 ACOS high)",
+              "reports": [
+                {
+                  "label": "Campaign info",
+                  "report_id": "DASHBOARD_REPORT::961aa5fc70604c44b53c23bb045b5b88"
+                }
+              ],
+              "widget_id": "DASHBOARD_WIDGET::4af67638decb46e18c34c6923de650e3"
+            },
+            {
+              "label": "Low efficiency KW(order>0 ACOS high)1",
+              "reports": [
+                {
+                  "label": "Campaign info",
+                  "report_id": "DASHBOARD_REPORT::961aa5fc70604c44b53c23bb045b5b88"
+                }
+              ],
+              "widget_id": "DASHBOARD_WIDGET::375a2639786645058d2d9eb2d510bb7c"
+            }
+          ]
+        },
+        {
+          "dataset_id": "DASHBOARD_DATASET::99ff982442db44038d4eb1e9b0626e42",
+          "direct_reports": [],
+          "label": "ba_ad_low_efficiency_kw",
+          "mapping_status": "EXACT_NAME_CANDIDATE",
+          "widgets": []
+        }
+      ],
+      "impact": {
+        "dataset_count": 4,
+        "report_count": 1,
+        "widget_count": 2
+      },
+      "mapping_statuses": [
+        "EXACT_NAME_CANDIDATE"
+      ]
+    },
+    {
+      "database_object_id": "bi.ba_ad_low_efficiency_sku",
+      "datasets": [
+        {
+          "dataset_id": "DASHBOARD_DATASET::354d84d3d25a4b128e6e6b9f6c226328",
+          "direct_reports": [],
+          "label": "ba_ad_low_efficiency_sku",
+          "mapping_status": "EXACT_NAME_CANDIDATE",
+          "widgets": []
+        },
+        {
+          "dataset_id": "DASHBOARD_DATASET::608fab73eefa484b8416b31b4761ca1c",
+          "direct_reports": [],
+          "label": "ba_ad_low_efficiency_sku",
+          "mapping_status": "EXACT_NAME_CANDIDATE",
+          "widgets": [
+            {
+              "label": "Low Efficiency SKU(order=0 Clicks high)",
+              "reports": [
+                {
+                  "label": "Campaign info",
+                  "report_id": "DASHBOARD_REPORT::961aa5fc70604c44b53c23bb045b5b88"
+                }
+              ],
+              "widget_id": "DASHBOARD_WIDGET::e5481192b2eb46ac9ae6036f75c9fdcf"
+            },
+            {
+              "label": "Low Efficiency SKU(order>0 ACOS high)",
+              "reports": [
+                {
+                  "label": "Campaign info",
+                  "report_id": "DASHBOARD_REPORT::961aa5fc70604c44b53c23bb045b5b88"
+                }
+              ],
+              "widget_id": "DASHBOARD_WIDGET::24d7f6e010844a6e915de518b5ef35b6"
+            }
+          ]
+        },
+        {
+          "dataset_id": "DASHBOARD_DATASET::9892ed1270e643c39b000070a4382346",
+          "direct_reports": [],
+          "label": "ba_ad_low_efficiency_sku",
+          "mapping_status": "EXACT_NAME_CANDIDATE",
+          "widgets": []
+        },
+        {
+          "dataset_id": "DASHBOARD_DATASET::d221fad764b24ae49b296806e54ca3d1",
+          "direct_reports": [],
+          "label": "ba_ad_low_efficiency_sku",
+          "mapping_status": "EXACT_NAME_CANDIDATE",
+          "widgets": []
+        }
+      ],
+      "impact": {
+        "dataset_count": 4,
+        "report_count": 1,
+        "widget_count": 2
+      },
+      "mapping_statuses": [
+        "EXACT_NAME_CANDIDATE"
+      ]
+    },
+    {
+      "database_object_id": "bi.ba_bfcm_ads_perf_rank_change_by_campaign",
+      "datasets": [
+        {
+          "dataset_id": "DASHBOARD_DATASET::00691632222c42e7a6302184c3e677b5",
+          "direct_reports": [],
+          "label": "ba_bfcm_ads_perf_rank_change_by_campaign",
+          "mapping_status": "EXACT_NAME_CANDIDATE",
+          "widgets": []
+        },
+        {
+          "dataset_id": "DASHBOARD_DATASET::c778f57206864efda2d761e404d663b7",
+          "direct_reports": [],
+          "label": "ba_bfcm_ads_perf_rank_change_by_campaign",
+          "mapping_status": "EXACT_NAME_CANDIDATE",
+          "widgets": []
+        },
+        {
+          "dataset_id": "DASHBOARD_DATASET::c85994d9c5bf4a6a8c5b718b8da73f26",
+          "direct_reports": [],
+          "label": "ba_bfcm_ads_perf_rank_change_by_campaign",
+          "mapping_status": "EXACT_NAME_CANDIDATE",
+          "widgets": []
+        },
+        {
+          "dataset_id": "DASHBOARD_DATASET::f01048d35492486e88fe530af1201490",
+          "direct_reports": [],
+          "label": "ba_bfcm_ads_perf_rank_change_by_campaign",
+          "mapping_status": "EXACT_NAME_CANDIDATE",
+          "widgets": []
+        }
+      ],
+      "impact": {
+        "dataset_count": 4,
+        "report_count": 0,
+        "widget_count": 0
+      },
+      "mapping_statuses": [
+        "EXACT_NAME_CANDIDATE"
+      ]
+    },
+    {
+      "database_object_id": "bi.ba_bfcm_buybox_info_by_sku",
+      "datasets": [
+        {
+          "dataset_id": "DASHBOARD_DATASET::16dbd18a82b5428490e9948dc2de70e5",
+          "direct_reports": [
+            {
+              "label": "Product info",
+              "report_id": "DASHBOARD_REPORT::0088621d963341ab91ef8d6c07f59c91"
+            }
+          ],
+          "label": "ba_bfcm_buybox_info_by_sku",
+          "mapping_status": "EXACT_NAME_CANDIDATE",
+          "widgets": []
+        },
+        {
+          "dataset_id": "DASHBOARD_DATASET::1a3ca4fa480941a1bff79513baa7d94f",
+          "direct_reports": [],
+          "label": "ba_bfcm_buybox_info_by_sku",
+          "mapping_status": "EXACT_NAME_CANDIDATE",
+          "widgets": []
+        },
+        {
+          "dataset_id": "DASHBOARD_DATASET::cfb631fe7d364c21b6eb24e688993a8c",
+          "direct_reports": [],
+          "label": "ba_bfcm_buybox_info_by_sku",
+          "mapping_status": "EXACT_NAME_CANDIDATE",
+          "widgets": []
+        },
+        {
+          "dataset_id": "DASHBOARD_DATASET::e65dfa84984a436089b4f1e14dc817a2",
+          "direct_reports": [],
+          "label": "ba_bfcm_buybox_info_by_sku",
+          "mapping_status": "EXACT_NAME_CANDIDATE",
+          "widgets": []
+        }
+      ],
+      "impact": {
+        "dataset_count": 4,
+        "report_count": 1,
+        "widget_count": 0
+      },
+      "mapping_statuses": [
+        "EXACT_NAME_CANDIDATE"
+      ]
+    },
+    {
+      "database_object_id": "bi.ba_bfcm_daily_accu_sales_by_sku",
+      "datasets": [
+        {
+          "dataset_id": "DASHBOARD_DATASET::194152f0ef044a458813bdff37463a0f",
+          "direct_reports": [],
+          "label": "ba_bfcm_daily_accu_sales_by_sku",
+          "mapping_status": "EXACT_NAME_CANDIDATE",
+          "widgets": []
+        },
+        {
+          "dataset_id": "DASHBOARD_DATASET::4b2f34835ee94a46b421acae16f00435",
+          "direct_reports": [],
+          "label": "ba_bfcm_daily_accu_sales_by_sku",
+          "mapping_status": "EXACT_NAME_CANDIDATE",
+          "widgets": []
+        },
+        {
+          "dataset_id": "DASHBOARD_DATASET::58340bade7664d3aa8ac05326c1b6710",
+          "direct_reports": [],
+          "label": "ba_bfcm_daily_accu_sales_by_sku",
+          "mapping_status": "EXACT_NAME_CANDIDATE",
+          "widgets": []
+        },
+        {
+          "dataset_id": "DASHBOARD_DATASET::62f5bcd9d5d54a97b7357fb53c99939f",
+          "direct_reports": [
+            {
+              "label": "Promotion day data",
+              "report_id": "DASHBOARD_REPORT::d89287e2001140588bad05b439bb4452"
+            },
+            {
+              "label": "Summary",
+              "report_id": "DASHBOARD_REPORT::1a19673bb0ca48eebc298a62f3d6597a"
+            }
+          ],
+          "label": "ba_bfcm_daily_accu_sales_by_sku",
+          "mapping_status": "EXACT_NAME_CANDIDATE",
+          "widgets": []
+        },
+        {
+          "dataset_id": "DASHBOARD_DATASET::8ee4d36ca6d540cd959db632ad201593",
+          "direct_reports": [],
+          "label": "ba_bfcm_daily_accu_sales_by_sku",
+          "mapping_status": "EXACT_NAME_CANDIDATE",
+          "widgets": []
+        },
+        {
+          "dataset_id": "DASHBOARD_DATASET::9d9f1fda1d5e4971b415d9594744d242",
+          "direct_reports": [],
+          "label": "ba_bfcm_daily_accu_sales_by_sku",
+          "mapping_status": "EXACT_NAME_CANDIDATE",
+          "widgets": []
+        },
+        {
+          "dataset_id": "DASHBOARD_DATASET::f6bc3c44d29542508e86552cfa434b94",
+          "direct_reports": [],
+          "label": "ba_bfcm_daily_accu_sales_by_sku",
+          "mapping_status": "EXACT_NAME_CANDIDATE",
+          "widgets": [
+            {
+              "label": "Commercial(AMZ)",
+              "reports": [
+                {
+                  "label": "Promo Day KPI",
+                  "report_id": "DASHBOARD_REPORT::583799af05ed47f5804efd696b629df0"
+                }
+              ],
+              "widget_id": "DASHBOARD_WIDGET::8c8ccb1f358242658f3e71433d79ceb5"
+            },
+            {
+              "label": "Entry(AMZ)",
+              "reports": [
+                {
+                  "label": "Promo Day KPI",
+                  "report_id": "DASHBOARD_REPORT::583799af05ed47f5804efd696b629df0"
+                }
+              ],
+              "widget_id": "DASHBOARD_WIDGET::5d6b06aa87704e93ab186006df3afc71"
+            },
+            {
+              "label": "Gaming(AMZ)",
+              "reports": [
+                {
+                  "label": "Promo Day KPI",
+                  "report_id": "DASHBOARD_REPORT::583799af05ed47f5804efd696b629df0"
+                }
+              ],
+              "widget_id": "DASHBOARD_WIDGET::f0aaa81a47f44ef6b859c0cc553c6edd"
+            },
+            {
+              "label": "Premium(AMZ)",
+              "reports": [
+                {
+                  "label": "Promo Day KPI",
+                  "report_id": "DASHBOARD_REPORT::583799af05ed47f5804efd696b629df0"
+                }
+              ],
+              "widget_id": "DASHBOARD_WIDGET::1a614c99bfb34e8bb99ee386c97a90db"
+            },
+            {
+              "label": "THUNDEROBOT(AMZ)",
+              "reports": [
+                {
+                  "label": "Promo Day KPI",
+                  "report_id": "DASHBOARD_REPORT::583799af05ed47f5804efd696b629df0"
+                }
+              ],
+              "widget_id": "DASHBOARD_WIDGET::1d3f96cfd878490cbff71970f5823979"
+            }
+          ]
+        }
+      ],
+      "impact": {
+        "dataset_count": 7,
+        "report_count": 3,
+        "widget_count": 5
+      },
+      "mapping_statuses": [
+        "EXACT_NAME_CANDIDATE"
+      ]
+    },
+    {
+      "database_object_id": "bi.ba_bfcm_daily_profit_by_sku",
+      "datasets": [
+        {
+          "dataset_id": "DASHBOARD_DATASET::0a182eeed665431dbf3eeb678d969471",
+          "direct_reports": [],
+          "label": "ba_bfcm_daily_profit_by_sku",
+          "mapping_status": "EXACT_NAME_CANDIDATE",
+          "widgets": []
+        },
+        {
+          "dataset_id": "DASHBOARD_DATASET::87a5c01d5c5c468a8d4f066adee42299",
+          "direct_reports": [],
+          "label": "ba_bfcm_daily_profit_by_sku",
+          "mapping_status": "EXACT_NAME_CANDIDATE",
+          "widgets": [
+            {
+              "label": "Profit by Marketplace (11/19 to lastday)",
+              "reports": [
+                {
+                  "label": "Promo Day KPI",
+                  "report_id": "DASHBOARD_REPORT::583799af05ed47f5804efd696b629df0"
+                }
+              ],
+              "widget_id": "DASHBOARD_WIDGET::0c8a84f248504afabecf90b6a44e0772"
+            },
+            {
+              "label": "Profit by PDL (11/19 to lastday)(AMZ)",
+              "reports": [
+                {
+                  "label": "Promo Day KPI",
+                  "report_id": "DASHBOARD_REPORT::583799af05ed47f5804efd696b629df0"
+                }
+              ],
+              "widget_id": "DASHBOARD_WIDGET::8dbd64b4a1bf4b989d1d150624137bec"
+            }
+          ]
+        },
+        {
+          "dataset_id": "DASHBOARD_DATASET::890c44d3a59c4a12a5db36a99eb6011e",
+          "direct_reports": [],
+          "label": "ba_bfcm_daily_profit_by_sku",
+          "mapping_status": "EXACT_NAME_CANDIDATE",
+          "widgets": []
+        },
+        {
+          "dataset_id": "DASHBOARD_DATASET::9315b6ab60ce4cce80b43792c3167bec",
+          "direct_reports": [],
+          "label": "ba_bfcm_daily_profit_by_sku",
+          "mapping_status": "EXACT_NAME_CANDIDATE",
+          "widgets": []
+        },
+        {
+          "dataset_id": "DASHBOARD_DATASET::ca4849b850d84624a67379b156c63190",
+          "direct_reports": [],
+          "label": "ba_bfcm_daily_profit_by_sku",
+          "mapping_status": "EXACT_NAME_CANDIDATE",
+          "widgets": [
+            {
+              "label": "Past Day Profit by SKU (Pacific time)",
+              "reports": [
+                {
+                  "label": "Profit",
+                  "report_id": "DASHBOARD_REPORT::51a7bada99494971b1819e72efd1debf"
+                },
+                {
+                  "label": "Promotion day data",
+                  "report_id": "DASHBOARD_REPORT::d89287e2001140588bad05b439bb4452"
+                }
+              ],
+              "widget_id": "DASHBOARD_WIDGET::7891f9535cc04bac9c35a75424ab1288"
+            },
+            {
+              "label": "Promotion Total Profit by SKU (before today)",
+              "reports": [
+                {
+                  "label": "Profit",
+                  "report_id": "DASHBOARD_REPORT::51a7bada99494971b1819e72efd1debf"
+                },
+                {
+                  "label": "Promotion day data",
+                  "report_id": "DASHBOARD_REPORT::d89287e2001140588bad05b439bb4452"
+                }
+              ],
+              "widget_id": "DASHBOARD_WIDGET::ac53f91d765f4d11a060ae1df12997e2"
+            }
+          ]
+        },
+        {
+          "dataset_id": "DASHBOARD_DATASET::d65d8e43be9843aaa9a025aefe9b2c0c",
+          "direct_reports": [],
+          "label": "ba_bfcm_daily_profit_by_sku",
+          "mapping_status": "EXACT_NAME_CANDIDATE",
+          "widgets": []
+        }
+      ],
+      "impact": {
+        "dataset_count": 6,
+        "report_count": 3,
+        "widget_count": 4
+      },
+      "mapping_statuses": [
+        "EXACT_NAME_CANDIDATE"
+      ]
+    },
+    {
+      "database_object_id": "bi.ba_bfcm_hourly_ads_data_by_campaign",
+      "datasets": [
+        {
+          "dataset_id": "DASHBOARD_DATASET::34663b923034444d8c39408bb102c6a5",
+          "direct_reports": [],
+          "label": "ba_bfcm_hourly_ads_data_by_campaign",
+          "mapping_status": "EXACT_NAME_CANDIDATE",
+          "widgets": []
+        },
+        {
+          "dataset_id": "DASHBOARD_DATASET::44f436b9d732451fad1e3f04c905595e",
+          "direct_reports": [
+            {
+              "label": "Campaign info",
+              "report_id": "DASHBOARD_REPORT::961aa5fc70604c44b53c23bb045b5b88"
+            }
+          ],
+          "label": "ba_bfcm_hourly_ads_data_by_campaign",
+          "mapping_status": "EXACT_NAME_CANDIDATE",
+          "widgets": []
+        },
+        {
+          "dataset_id": "DASHBOARD_DATASET::501e1e7ba7c649b3ad85e755b370611a",
+          "direct_reports": [],
+          "label": "ba_bfcm_hourly_ads_data_by_campaign",
+          "mapping_status": "EXACT_NAME_CANDIDATE",
+          "widgets": []
+        },
+        {
+          "dataset_id": "DASHBOARD_DATASET::ca267d6f2b4243a48fd73c4adc054228",
+          "direct_reports": [
+            {
+              "label": "Campaign Dashboard",
+              "report_id": "DASHBOARD_REPORT::5641d7f2c2984ef096adb43aca18e8ee"
+            }
+          ],
+          "label": "ba_bfcm_hourly_ads_data_by_campaign",
+          "mapping_status": "EXACT_NAME_CANDIDATE",
+          "widgets": []
+        }
+      ],
+      "impact": {
+        "dataset_count": 4,
+        "report_count": 2,
+        "widget_count": 0
+      },
+      "mapping_statuses": [
+        "EXACT_NAME_CANDIDATE"
+      ]
+    },
+    {
+      "database_object_id": "bi.ba_bfcm_hourly_ads_data_by_product_line",
+      "datasets": [
+        {
+          "dataset_id": "DASHBOARD_DATASET::16bc2eba32ea4676a3819e8dc7a814e9",
+          "direct_reports": [],
+          "label": "ba_bfcm_hourly_ads_data_by_product_line",
+          "mapping_status": "EXACT_NAME_CANDIDATE",
+          "widgets": [
+            {
+              "label": "Accu Tacos by Product Line (Amazon US)",
+              "reports": [
+                {
+                  "label": "Promo Day KPI",
+                  "report_id": "DASHBOARD_REPORT::583799af05ed47f5804efd696b629df0"
+                }
+              ],
+              "widget_id": "DASHBOARD_WIDGET::ee62e7b6b8a2452baa3bd4c6a77351ed"
+            },
+            {
+              "label": "Commercial(Amazon US)",
+              "reports": [
+                {
+                  "label": "Promo Day KPI",
+                  "report_id": "DASHBOARD_REPORT::583799af05ed47f5804efd696b629df0"
+                }
+              ],
+              "widget_id": "DASHBOARD_WIDGET::b18ef96b53ed47c19ba1372f16b7af52"
+            },
+            {
+              "label": "Entry(Amazon US)",
+              "reports": [
+                {
+                  "label": "Promo Day KPI",
+                  "report_id": "DASHBOARD_REPORT::583799af05ed47f5804efd696b629df0"
+                }
+              ],
+              "widget_id": "DASHBOARD_WIDGET::35e9e17347a4485db2cf715c27807a08"
+            },
+            {
+              "label": "Gaming(Amazon US)",
+              "reports": [
+                {
+                  "label": "Promo Day KPI",
+                  "report_id": "DASHBOARD_REPORT::583799af05ed47f5804efd696b629df0"
+                }
+              ],
+              "widget_id": "DASHBOARD_WIDGET::2699762192a44f78b41d5723556fb0b8"
+            },
+            {
+              "label": "Premium(Amazon US)",
+              "reports": [
+                {
+                  "label": "Promo Day KPI",
+                  "report_id": "DASHBOARD_REPORT::583799af05ed47f5804efd696b629df0"
+                }
+              ],
+              "widget_id": "DASHBOARD_WIDGET::8b735987ff0f4340b9e095a29e3ec82a"
+            },
+            {
+              "label": "THUNDEROBOT (Amazon US)",
+              "reports": [
+                {
+                  "label": "Promo Day KPI",
+                  "report_id": "DASHBOARD_REPORT::583799af05ed47f5804efd696b629df0"
+                }
+              ],
+              "widget_id": "DASHBOARD_WIDGET::6c9487e856cc418985ced20d4fd1d97f"
+            },
+            {
+              "label": "Total Budget Used（Amazon US)",
+              "reports": [
+                {
+                  "label": "Promo Day KPI",
+                  "report_id": "DASHBOARD_REPORT::583799af05ed47f5804efd696b629df0"
+                }
+              ],
+              "widget_id": "DASHBOARD_WIDGET::85283c39dd924fc9a2ae1fd30f2fe41f"
+            }
+          ]
+        },
+        {
+          "dataset_id": "DASHBOARD_DATASET::2418a77395cb47039f14879d467fe501",
+          "direct_reports": [],
+          "label": "ba_bfcm_hourly_ads_data_by_product_line",
+          "mapping_status": "EXACT_NAME_CANDIDATE",
+          "widgets": []
+        },
+        {
+          "dataset_id": "DASHBOARD_DATASET::35eb42fd62b944279657a2d25f10b8ef",
+          "direct_reports": [],
+          "label": "ba_bfcm_hourly_ads_data_by_product_line",
+          "mapping_status": "EXACT_NAME_CANDIDATE",
+          "widgets": []
+        },
+        {
+          "dataset_id": "DASHBOARD_DATASET::4903f5ab0bf04bc6bb36a645bbefe086",
+          "direct_reports": [],
+          "label": "ba_bfcm_hourly_ads_data_by_product_line",
+          "mapping_status": "EXACT_NAME_CANDIDATE",
+          "widgets": []
+        },
+        {
+          "dataset_id": "DASHBOARD_DATASET::75dad4b2d6bd436cb5d1c9627f584bbd",
+          "direct_reports": [],
+          "label": "ba_bfcm_hourly_ads_data_by_product_line",
+          "mapping_status": "EXACT_NAME_CANDIDATE",
+          "widgets": []
+        },
+        {
+          "dataset_id": "DASHBOARD_DATASET::9dd922cc413f4f889cc1d074e2cc4bc2",
+          "direct_reports": [],
+          "label": "ba_bfcm_hourly_ads_data_by_product_line",
+          "mapping_status": "EXACT_NAME_CANDIDATE",
+          "widgets": [
+            {
+              "label": "ACCU TACOS  (Today)",
+              "reports": [
+                {
+                  "label": "Hourly ads",
+                  "report_id": "DASHBOARD_REPORT::a4cf3432e6d843f3aeaf50e531863c19"
+                }
+              ],
+              "widget_id": "DASHBOARD_WIDGET::13e45fa865304ace9d17687de2b1ae36"
+            },
+            {
+              "label": "Accu Ads Performance By PDL",
+              "reports": [
+                {
+                  "label": "Hourly ads",
+                  "report_id": "DASHBOARD_REPORT::a4cf3432e6d843f3aeaf50e531863c19"
+                }
+              ],
+              "widget_id": "DASHBOARD_WIDGET::0b52b1cd68584df0b0444622a928dcb5"
+            },
+            {
+              "label": "Accu Organic Sales % (Today）",
+              "reports": [
+                {
+                  "label": "Hourly ads",
+                  "report_id": "DASHBOARD_REPORT::a4cf3432e6d843f3aeaf50e531863c19"
+                }
+              ],
+              "widget_id": "DASHBOARD_WIDGET::ada477208f1d4277a07f17628878bb44"
+            },
+            {
+              "label": "Ads Data  Commercial",
+              "reports": [
+                {
+                  "label": "Hourly ads",
+                  "report_id": "DASHBOARD_REPORT::a4cf3432e6d843f3aeaf50e531863c19"
+                }
+              ],
+              "widget_id": "DASHBOARD_WIDGET::2557d238cd444fe7947208f5058eeae0"
+            },
+            {
+              "label": "Ads Data Entry",
+              "reports": [
+                {
+                  "label": "Hourly ads",
+                  "report_id": "DASHBOARD_REPORT::a4cf3432e6d843f3aeaf50e531863c19"
+                }
+              ],
+              "widget_id": "DASHBOARD_WIDGET::d9171529ce964e3dbbc35372e35fd932"
+            },
+            {
+              "label": "Ads Data Gaming",
+              "reports": [
+                {
+                  "label": "Hourly ads",
+                  "report_id": "DASHBOARD_REPORT::a4cf3432e6d843f3aeaf50e531863c19"
+                }
+              ],
+              "widget_id": "DASHBOARD_WIDGET::13c75da7454149d3a17ef2e93f8cfc4d"
+            },
+            {
+              "label": "Ads Data Premium",
+              "reports": [
+                {
+                  "label": "Hourly ads",
+                  "report_id": "DASHBOARD_REPORT::a4cf3432e6d843f3aeaf50e531863c19"
+                }
+              ],
+              "widget_id": "DASHBOARD_WIDGET::43ba46a4f7f443d18d9462a2fe8548c4"
+            },
+            {
+              "label": "Ads Data THUNDEROBOT",
+              "reports": [
+                {
+                  "label": "Hourly ads",
+                  "report_id": "DASHBOARD_REPORT::a4cf3432e6d843f3aeaf50e531863c19"
+                }
+              ],
+              "widget_id": "DASHBOARD_WIDGET::4deb2510f61d4d05920dc6bd46e16fd4"
+            },
+            {
+              "label": "Ads Performance Radar Chart",
+              "reports": [
+                {
+                  "label": "Hourly ads",
+                  "report_id": "DASHBOARD_REPORT::a4cf3432e6d843f3aeaf50e531863c19"
+                }
+              ],
+              "widget_id": "DASHBOARD_WIDGET::6e797535d87940248f52fdcfbbbcfbe0"
+            }
+          ]
+        }
+      ],
+      "impact": {
+        "dataset_count": 6,
+        "report_count": 2,
+        "widget_count": 16
+      },
+      "mapping_statuses": [
+        "EXACT_NAME_CANDIDATE"
+      ]
+    },
+    {
+      "database_object_id": "bi.ba_bfcm_hourly_ads_data_by_targeting",
+      "datasets": [
+        {
+          "dataset_id": "DASHBOARD_DATASET::2db403be543445dca627dbfa6a065b67",
+          "direct_reports": [],
+          "label": "ba_bfcm_hourly_ads_data_by_targeting",
+          "mapping_status": "EXACT_NAME_CANDIDATE",
+          "widgets": []
+        },
+        {
+          "dataset_id": "DASHBOARD_DATASET::401bbab75052450780454588d2e34306",
+          "direct_reports": [
+            {
+              "label": "Targeting info",
+              "report_id": "DASHBOARD_REPORT::ae9f736c746640aca9a70b9342ca1c36"
+            }
+          ],
+          "label": "ba_bfcm_hourly_ads_data_by_targeting",
+          "mapping_status": "EXACT_NAME_CANDIDATE",
+          "widgets": []
+        },
+        {
+          "dataset_id": "DASHBOARD_DATASET::c6bd5b11ef424d2584bb3ec2c7686319",
+          "direct_reports": [],
+          "label": "ba_bfcm_hourly_ads_data_by_targeting",
+          "mapping_status": "EXACT_NAME_CANDIDATE",
+          "widgets": []
+        }
+      ],
+      "impact": {
+        "dataset_count": 3,
+        "report_count": 1,
+        "widget_count": 0
+      },
+      "mapping_statuses": [
+        "EXACT_NAME_CANDIDATE"
+      ]
+    },
+    {
+      "database_object_id": "bi.ba_bfcm_hourly_ads_data_total",
+      "datasets": [
+        {
+          "dataset_id": "DASHBOARD_DATASET::2ef777066bc84ea0b2ff63a8f13980e2",
+          "direct_reports": [],
+          "label": "ba_bfcm_hourly_ads_data_total",
+          "mapping_status": "EXACT_NAME_CANDIDATE",
+          "widgets": []
+        },
+        {
+          "dataset_id": "DASHBOARD_DATASET::469cc07c554b453ca9247dc03871e4d8",
+          "direct_reports": [],
+          "label": "ba_bfcm_hourly_ads_data_total",
+          "mapping_status": "EXACT_NAME_CANDIDATE",
+          "widgets": []
+        },
+        {
+          "dataset_id": "DASHBOARD_DATASET::74859787227a4bb2ba9f97ec545ea867",
+          "direct_reports": [],
+          "label": "ba_bfcm_hourly_ads_data_total",
+          "mapping_status": "EXACT_NAME_CANDIDATE",
+          "widgets": []
+        },
+        {
+          "dataset_id": "DASHBOARD_DATASET::aa8e74553fa74088a0ee208d2961b6c6",
+          "direct_reports": [
+            {
+              "label": "Promo Day KPI",
+              "report_id": "DASHBOARD_REPORT::583799af05ed47f5804efd696b629df0"
+            }
+          ],
+          "label": "ba_bfcm_hourly_ads_data_total",
+          "mapping_status": "EXACT_NAME_CANDIDATE",
+          "widgets": []
+        },
+        {
+          "dataset_id": "DASHBOARD_DATASET::c094f5992f3d4ced838ba3cf07800300",
+          "direct_reports": [],
+          "label": "ba_bfcm_hourly_ads_data_total",
+          "mapping_status": "EXACT_NAME_CANDIDATE",
+          "widgets": []
+        },
+        {
+          "dataset_id": "DASHBOARD_DATASET::da65203ae3f043e7b6379de0c35706fe",
+          "direct_reports": [],
+          "label": "ba_bfcm_hourly_ads_data_total",
+          "mapping_status": "EXACT_NAME_CANDIDATE",
+          "widgets": [
+            {
+              "label": "Accu Organic Sales % (Today)",
+              "reports": [
+                {
+                  "label": "Hourly ads",
+                  "report_id": "DASHBOARD_REPORT::a4cf3432e6d843f3aeaf50e531863c19"
+                }
+              ],
+              "widget_id": "DASHBOARD_WIDGET::824380ba00ca4a53b30c13fc8a3df09f"
+            },
+            {
+              "label": "Accu TACOS (Today)",
+              "reports": [
+                {
+                  "label": "Hourly ads",
+                  "report_id": "DASHBOARD_REPORT::a4cf3432e6d843f3aeaf50e531863c19"
+                }
+              ],
+              "widget_id": "DASHBOARD_WIDGET::6b6750860c2f41428c8990a178633cbf"
+            },
+            {
+              "label": "Hourly Clicks/CPC",
+              "reports": [
+                {
+                  "label": "Hourly ads",
+                  "report_id": "DASHBOARD_REPORT::a4cf3432e6d843f3aeaf50e531863c19"
+                }
+              ],
+              "widget_id": "DASHBOARD_WIDGET::c525b47f7ddd4bbb93004203e0a3c123"
+            },
+            {
+              "label": "Hourly Imp/CPC",
+              "reports": [
+                {
+                  "label": "Hourly ads",
+                  "report_id": "DASHBOARD_REPORT::a4cf3432e6d843f3aeaf50e531863c19"
+                }
+              ],
+              "widget_id": "DASHBOARD_WIDGET::4f31464844674f978c7108c1a9820894"
+            }
+          ]
+        }
+      ],
+      "impact": {
+        "dataset_count": 6,
+        "report_count": 2,
+        "widget_count": 4
+      },
+      "mapping_statuses": [
+        "EXACT_NAME_CANDIDATE"
+      ]
+    },
+    {
+      "database_object_id": "bi.ba_bfcm_hourly_sales_by_ir",
+      "datasets": [
+        {
+          "dataset_id": "DASHBOARD_DATASET::0460de7755a746b2bf0a4c42590bc6e9",
+          "direct_reports": [],
+          "label": "ba_bfcm_hourly_sales_by_ir",
+          "mapping_status": "EXACT_NAME_CANDIDATE",
+          "widgets": []
+        },
+        {
+          "dataset_id": "DASHBOARD_DATASET::24cf007d29fa44de8681699e0668f6e9",
+          "direct_reports": [],
+          "label": "ba_bfcm_hourly_sales_by_ir",
+          "mapping_status": "EXACT_NAME_CANDIDATE",
+          "widgets": []
+        },
+        {
+          "dataset_id": "DASHBOARD_DATASET::85c01e961b4f4d89b7fb47a0dec7b9b0",
+          "direct_reports": [],
+          "label": "ba_bfcm_hourly_sales_by_ir",
+          "mapping_status": "EXACT_NAME_CANDIDATE",
+          "widgets": [
+            {
+              "label": "组件",
+              "reports": [],
+              "widget_id": "DASHBOARD_WIDGET::1ccde4fab4d14c269b50228bc7ec6d39"
+            }
+          ]
+        },
+        {
+          "dataset_id": "DASHBOARD_DATASET::e3cb3a35744543c7b530662d74a3cca5",
+          "direct_reports": [],
+          "label": "ba_bfcm_hourly_sales_by_ir",
+          "mapping_status": "EXACT_NAME_CANDIDATE",
+          "widgets": []
+        },
+        {
+          "dataset_id": "DASHBOARD_DATASET::e901449edc034bfaabc108679bc2d221",
+          "direct_reports": [],
+          "label": "ba_bfcm_hourly_sales_by_ir",
+          "mapping_status": "EXACT_NAME_CANDIDATE",
+          "widgets": [
+            {
+              "label": "3rd day hourly sales compare (Amazon) (Pacific time)",
+              "reports": [],
+              "widget_id": "DASHBOARD_WIDGET::a6a5938b599c41178ef7e45e2c0060dc"
+            },
+            {
+              "label": "4th day hourly sales compare (Amazon) (Pacific time)",
+              "reports": [],
+              "widget_id": "DASHBOARD_WIDGET::b2b97d1d2fbf479182a813e52a182733"
+            },
+            {
+              "label": "Accumulated sales (Pacific time)",
+              "reports": [
+                {
+                  "label": "Promotion day data",
+                  "report_id": "DASHBOARD_REPORT::d89287e2001140588bad05b439bb4452"
+                },
+                {
+                  "label": "Summary",
+                  "report_id": "DASHBOARD_REPORT::1a19673bb0ca48eebc298a62f3d6597a"
+                }
+              ],
+              "widget_id": "DASHBOARD_WIDGET::96b7b30b91ad457ab2d2353235506709"
+            },
+            {
+              "label": "Accumulated sales (Pacific time)2",
+              "reports": [],
+              "widget_id": "DASHBOARD_WIDGET::4d4b3fc5c8174e3db2cce6c2ebd377e6"
+            },
+            {
+              "label": "Accumulated units (Pacific time)",
+              "reports": [
+                {
+                  "label": "Promotion day data",
+                  "report_id": "DASHBOARD_REPORT::d89287e2001140588bad05b439bb4452"
+                },
+                {
+                  "label": "Summary",
+                  "report_id": "DASHBOARD_REPORT::1a19673bb0ca48eebc298a62f3d6597a"
+                }
+              ],
+              "widget_id": "DASHBOARD_WIDGET::5652426285964e4d9ff2764c6a56d324"
+            },
+            {
+              "label": "Amazon Sales(12 days)",
+              "reports": [
+                {
+                  "label": "Promotion day data",
+                  "report_id": "DASHBOARD_REPORT::d89287e2001140588bad05b439bb4452"
+                },
+                {
+                  "label": "Summary",
+                  "report_id": "DASHBOARD_REPORT::1a19673bb0ca48eebc298a62f3d6597a"
+                }
+              ],
+              "widget_id": "DASHBOARD_WIDGET::e47ceb4bb7ae48afad44d4f5879e6e43"
+            },
+            {
+              "label": "Black Friday hourly sales compare (Amazon) (Pacific time)",
+              "reports": [
+                {
+                  "label": "Promotion day data",
+                  "report_id": "DASHBOARD_REPORT::d89287e2001140588bad05b439bb4452"
+                },
+                {
+                  "label": "Summary",
+                  "report_id": "DASHBOARD_REPORT::1a19673bb0ca48eebc298a62f3d6597a"
+                }
+              ],
+              "widget_id": "DASHBOARD_WIDGET::d7c1b935e33c4983a74ee9c0c31b0d93"
+            },
+            {
+              "label": "Cyber Monday hourly sales compare (Amazon) (Pacific time)",
+              "reports": [
+                {
+                  "label": "Promotion day data",
+                  "report_id": "DASHBOARD_REPORT::d89287e2001140588bad05b439bb4452"
+                },
+                {
+                  "label": "Summary",
+                  "report_id": "DASHBOARD_REPORT::1a19673bb0ca48eebc298a62f3d6597a"
+                }
+              ],
+              "widget_id": "DASHBOARD_WIDGET::3d382814b9aa4e2fa84573d40e900f8d"
+            },
+            {
+              "label": "Daily Sales by IR",
+              "reports": [
+                {
+                  "label": "Profit",
+                  "report_id": "DASHBOARD_REPORT::51a7bada99494971b1819e72efd1debf"
+                },
+                {
+                  "label": "Promotion day data",
+                  "report_id": "DASHBOARD_REPORT::d89287e2001140588bad05b439bb4452"
+                }
+              ],
+              "widget_id": "DASHBOARD_WIDGET::1e2f7c48fe724d3990cbc8477a269085"
+            },
+            {
+              "label": "Hourly Sales by IR",
+              "reports": [
+                {
+                  "label": "Promotion day data",
+                  "report_id": "DASHBOARD_REPORT::d89287e2001140588bad05b439bb4452"
+                },
+                {
+                  "label": "Summary",
+                  "report_id": "DASHBOARD_REPORT::1a19673bb0ca48eebc298a62f3d6597a"
+                }
+              ],
+              "widget_id": "DASHBOARD_WIDGET::c463bb56728d461694702b904cdcb849"
+            },
+            {
+              "label": "Hourly sales (Pacific time)",
+              "reports": [
+                {
+                  "label": "Promotion day data",
+                  "report_id": "DASHBOARD_REPORT::d89287e2001140588bad05b439bb4452"
+                },
+                {
+                  "label": "Summary",
+                  "report_id": "DASHBOARD_REPORT::1a19673bb0ca48eebc298a62f3d6597a"
+                }
+              ],
+              "widget_id": "DASHBOARD_WIDGET::e8029a71e0fd4c73b819801bec1f670e"
+            },
+            {
+              "label": "Hourly units (Pacific time)",
+              "reports": [
+                {
+                  "label": "Promotion day data",
+                  "report_id": "DASHBOARD_REPORT::d89287e2001140588bad05b439bb4452"
+                },
+                {
+                  "label": "Summary",
+                  "report_id": "DASHBOARD_REPORT::1a19673bb0ca48eebc298a62f3d6597a"
+                }
+              ],
+              "widget_id": "DASHBOARD_WIDGET::7a3c8f440771447481931d3ffcdc1b8a"
+            }
+          ]
+        }
+      ],
+      "impact": {
+        "dataset_count": 5,
+        "report_count": 3,
+        "widget_count": 13
+      },
+      "mapping_statuses": [
+        "EXACT_NAME_CANDIDATE"
+      ]
+    },
+    {
+      "database_object_id": "bi.ba_bfcm_hourly_ttl_sales_by_marketplace",
+      "datasets": [
+        {
+          "dataset_id": "DASHBOARD_DATASET::0f38fb6039484a2d9712a0c2f138b091",
+          "direct_reports": [],
+          "label": "ba_bfcm_hourly_ttl_sales_by_marketplace",
+          "mapping_status": "EXACT_NAME_CANDIDATE",
+          "widgets": []
+        },
+        {
+          "dataset_id": "DASHBOARD_DATASET::59c9a081cc49407b82f3b0db02de7ac9",
+          "direct_reports": [],
+          "label": "ba_bfcm_hourly_ttl_sales_by_marketplace",
+          "mapping_status": "EXACT_NAME_CANDIDATE",
+          "widgets": []
+        },
+        {
+          "dataset_id": "DASHBOARD_DATASET::69bbba6c2a1a4340b375b6d17d162f0b",
+          "direct_reports": [],
+          "label": "ba_bfcm_hourly_ttl_sales_by_marketplace",
+          "mapping_status": "EXACT_NAME_CANDIDATE",
+          "widgets": []
+        },
+        {
+          "dataset_id": "DASHBOARD_DATASET::79a44fbb1e8947aea9b2f94cf2e3dd65",
+          "direct_reports": [],
+          "label": "ba_bfcm_hourly_ttl_sales_by_marketplace",
+          "mapping_status": "EXACT_NAME_CANDIDATE",
+          "widgets": []
+        },
+        {
+          "dataset_id": "DASHBOARD_DATASET::c5c02219883148e69657b861635c3863",
+          "direct_reports": [],
+          "label": "ba_bfcm_hourly_ttl_sales_by_marketplace",
+          "mapping_status": "EXACT_NAME_CANDIDATE",
+          "widgets": []
+        }
+      ],
+      "impact": {
+        "dataset_count": 5,
+        "report_count": 0,
+        "widget_count": 0
+      },
+      "mapping_statuses": [
+        "EXACT_NAME_CANDIDATE"
+      ]
+    },
+    {
+      "database_object_id": "bi.ba_bfcm_lead_time_daily_ads_data_total",
+      "datasets": [
+        {
+          "dataset_id": "DASHBOARD_DATASET::3d466ba9ae804074ab9fdd2bb869b304",
+          "direct_reports": [],
+          "label": "ba_bfcm_lead_time_daily_ads_data_total",
+          "mapping_status": "EXACT_NAME_CANDIDATE",
+          "widgets": []
+        },
+        {
+          "dataset_id": "DASHBOARD_DATASET::4663aaa1dbf442308b4eb563c0d6f8d7",
+          "direct_reports": [],
+          "label": "ba_bfcm_lead_time_daily_ads_data_total",
+          "mapping_status": "EXACT_NAME_CANDIDATE",
+          "widgets": []
+        },
+        {
+          "dataset_id": "DASHBOARD_DATASET::53fe3b8ae4044274a953b5e75464e27e",
+          "direct_reports": [],
+          "label": "ba_bfcm_lead_time_daily_ads_data_total",
+          "mapping_status": "EXACT_NAME_CANDIDATE",
+          "widgets": []
+        },
+        {
+          "dataset_id": "DASHBOARD_DATASET::bf631c34547945568537532826321a4e",
+          "direct_reports": [],
+          "label": "ba_bfcm_lead_time_daily_ads_data_total",
+          "mapping_status": "EXACT_NAME_CANDIDATE",
+          "widgets": []
+        },
+        {
+          "dataset_id": "DASHBOARD_DATASET::ca45be2e26814872b6dbe21dc60cd90a",
+          "direct_reports": [],
+          "label": "ba_bfcm_lead_time_daily_ads_data_total",
+          "mapping_status": "EXACT_NAME_CANDIDATE",
+          "widgets": []
+        }
+      ],
+      "impact": {
+        "dataset_count": 5,
+        "report_count": 0,
+        "widget_count": 0
+      },
+      "mapping_statuses": [
+        "EXACT_NAME_CANDIDATE"
+      ]
+    },
+    {
+      "database_object_id": "bi.ba_bfcm_rank_info_by_asin",
+      "datasets": [
+        {
+          "dataset_id": "DASHBOARD_DATASET::16df739a304545f9a8d6943636994a73",
+          "direct_reports": [],
+          "label": "ba_bfcm_rank_info_by_asin",
+          "mapping_status": "EXACT_NAME_CANDIDATE",
+          "widgets": []
+        },
+        {
+          "dataset_id": "DASHBOARD_DATASET::9326f435a8524df0b15b7cb1fb2144ae",
+          "direct_reports": [],
+          "label": "ba_bfcm_rank_info_by_asin",
+          "mapping_status": "EXACT_NAME_CANDIDATE",
+          "widgets": []
+        },
+        {
+          "dataset_id": "DASHBOARD_DATASET::cf7ec0b6a27847f2874a84a74e1147f3",
+          "direct_reports": [],
+          "label": "ba_bfcm_rank_info_by_asin",
+          "mapping_status": "EXACT_NAME_CANDIDATE",
+          "widgets": []
+        },
+        {
+          "dataset_id": "DASHBOARD_DATASET::df4f21c683e34bc2a3a9846c51e19ede",
+          "direct_reports": [],
+          "label": "ba_bfcm_rank_info_by_asin",
+          "mapping_status": "EXACT_NAME_CANDIDATE",
+          "widgets": [
+            {
+              "label": "ASINs With Rank<20000 (Pacific time)",
+              "reports": [
+                {
+                  "label": "Product info",
+                  "report_id": "DASHBOARD_REPORT::0088621d963341ab91ef8d6c07f59c91"
+                }
+              ],
+              "widget_id": "DASHBOARD_WIDGET::582b87deaf6d471da47ae438a4124d15"
+            }
+          ]
+        }
+      ],
+      "impact": {
+        "dataset_count": 4,
+        "report_count": 1,
+        "widget_count": 1
+      },
+      "mapping_statuses": [
+        "EXACT_NAME_CANDIDATE"
+      ]
+    },
+    {
+      "database_object_id": "bi.ba_bfcm_realtime_inventory_by_ir",
+      "datasets": [
+        {
+          "dataset_id": "DASHBOARD_DATASET::0d0e8a062b6a45dcb56f09a7ba74f89e",
+          "direct_reports": [],
+          "label": "ba_bfcm_realtime_inventory_by_ir",
+          "mapping_status": "EXACT_NAME_CANDIDATE",
+          "widgets": []
+        },
+        {
+          "dataset_id": "DASHBOARD_DATASET::155769b7dabc4a9b8fc12c8dade59907",
+          "direct_reports": [],
+          "label": "ba_bfcm_realtime_inventory_by_ir",
+          "mapping_status": "EXACT_NAME_CANDIDATE",
+          "widgets": [
+            {
+              "label": "Real Time Inventory By Bundle IR (Eastern time)",
+              "reports": [
+                {
+                  "label": "Product info",
+                  "report_id": "DASHBOARD_REPORT::0088621d963341ab91ef8d6c07f59c91"
+                }
+              ],
+              "widget_id": "DASHBOARD_WIDGET::9e43684a1c984f509b6c646587701d26"
+            },
+            {
+              "label": "Real Time Inventory By Followers",
+              "reports": [
+                {
+                  "label": "Product info",
+                  "report_id": "DASHBOARD_REPORT::0088621d963341ab91ef8d6c07f59c91"
+                }
+              ],
+              "widget_id": "DASHBOARD_WIDGET::9fc64c99d2f44ba1b56454bb693797ff"
+            },
+            {
+              "label": "Real Time Inventory By IR (Eastern time)",
+              "reports": [
+                {
+                  "label": "Product info",
+                  "report_id": "DASHBOARD_REPORT::0088621d963341ab91ef8d6c07f59c91"
+                }
+              ],
+              "widget_id": "DASHBOARD_WIDGET::5e58cf1bff144184aba34d76239a17b7"
+            },
+            {
+              "label": "Real Time Inventory By Product Line",
+              "reports": [
+                {
+                  "label": "Product info",
+                  "report_id": "DASHBOARD_REPORT::0088621d963341ab91ef8d6c07f59c91"
+                }
+              ],
+              "widget_id": "DASHBOARD_WIDGET::bda64f0303084fcb990ef50b8dcdc670"
+            },
+            {
+              "label": "Real Time Inventory By 原配+V3 Total (Eastern time)",
+              "reports": [
+                {
+                  "label": "Product info",
+                  "report_id": "DASHBOARD_REPORT::0088621d963341ab91ef8d6c07f59c91"
+                }
+              ],
+              "widget_id": "DASHBOARD_WIDGET::a1da7a0461154b98b3b2c9b9aecdf727"
+            },
+            {
+              "label": "Real Time Inventory by Distribution Product IR (Eastern time)",
+              "reports": [
+                {
+                  "label": "Product info",
+                  "report_id": "DASHBOARD_REPORT::0088621d963341ab91ef8d6c07f59c91"
+                }
+              ],
+              "widget_id": "DASHBOARD_WIDGET::10ec68aaf6b54d6984e346d72134eb41"
+            }
+          ]
+        },
+        {
+          "dataset_id": "DASHBOARD_DATASET::4a15a5cc7e104b26a591469f8d88005a",
+          "direct_reports": [],
+          "label": "ba_bfcm_realtime_inventory_by_ir",
+          "mapping_status": "EXACT_NAME_CANDIDATE",
+          "widgets": []
+        },
+        {
+          "dataset_id": "DASHBOARD_DATASET::d9d4dd5e9bb34b20a0463afec6866a88",
+          "direct_reports": [],
+          "label": "ba_bfcm_realtime_inventory_by_ir",
+          "mapping_status": "EXACT_NAME_CANDIDATE",
+          "widgets": []
+        }
+      ],
+      "impact": {
+        "dataset_count": 4,
+        "report_count": 1,
+        "widget_count": 6
+      },
+      "mapping_statuses": [
+        "EXACT_NAME_CANDIDATE"
+      ]
+    },
+    {
+      "database_object_id": "bi.ba_bfcm_unit_change_rank_by_origin_ir",
+      "datasets": [
+        {
+          "dataset_id": "DASHBOARD_DATASET::1733b7731ee6414489283b7582112c68",
+          "direct_reports": [],
+          "label": "ba_bfcm_unit_change_rank_by_origin_ir",
+          "mapping_status": "EXACT_NAME_CANDIDATE",
+          "widgets": []
+        },
+        {
+          "dataset_id": "DASHBOARD_DATASET::194d9dc6ad384fd8ab03b9b9a1e8afb1",
+          "direct_reports": [],
+          "label": "ba_bfcm_unit_change_rank_by_origin_ir",
+          "mapping_status": "EXACT_NAME_CANDIDATE",
+          "widgets": []
+        },
+        {
+          "dataset_id": "DASHBOARD_DATASET::4ab421eddb8e43539c5bbb4372e4bb4e",
+          "direct_reports": [
+            {
+              "label": "Product info",
+              "report_id": "DASHBOARD_REPORT::0088621d963341ab91ef8d6c07f59c91"
+            }
+          ],
+          "label": "ba_bfcm_unit_change_rank_by_origin_ir",
+          "mapping_status": "EXACT_NAME_CANDIDATE",
+          "widgets": []
+        },
+        {
+          "dataset_id": "DASHBOARD_DATASET::89db27dd561d4065bbd2162793dd4de8",
+          "direct_reports": [],
+          "label": "ba_bfcm_unit_change_rank_by_origin_ir",
+          "mapping_status": "EXACT_NAME_CANDIDATE",
+          "widgets": []
+        }
+      ],
+      "impact": {
+        "dataset_count": 4,
+        "report_count": 1,
+        "widget_count": 0
+      },
+      "mapping_statuses": [
+        "EXACT_NAME_CANDIDATE"
+      ]
+    },
+    {
+      "database_object_id": "bi.ba_daily_product_info",
+      "datasets": [
+        {
+          "dataset_id": "DASHBOARD_DATASET::17abfe9a67844c1c9b784c7effbdc033",
+          "direct_reports": [],
+          "label": "ba_daily_product_info",
+          "mapping_status": "EXACT_NAME_CANDIDATE",
+          "widgets": []
+        }
+      ],
+      "impact": {
+        "dataset_count": 1,
+        "report_count": 0,
+        "widget_count": 0
+      },
+      "mapping_statuses": [
+        "EXACT_NAME_CANDIDATE"
+      ]
+    },
+    {
+      "database_object_id": "bi.ba_mv_profit_order_line_and_ad_info",
+      "datasets": [
+        {
+          "dataset_id": "DASHBOARD_DATASET::6d13cff3472443a3acf2c0feb51c692c",
+          "direct_reports": [],
+          "label": "ba_mv_profit_order_line_and_ad_info",
+          "mapping_status": "EXACT_NAME_CANDIDATE",
+          "widgets": []
+        },
+        {
+          "dataset_id": "DASHBOARD_DATASET::786dacb5abe14f6ab00713f8f554d5c1",
+          "direct_reports": [
+            {
+              "label": "仪表板",
+              "report_id": "DASHBOARD_REPORT::19cab97716ff4154a708333270dd2b93"
+            }
+          ],
+          "label": "ba_mv_profit_order_line_and_ad_info",
+          "mapping_status": "HUMAN_CONFIRMED",
+          "original_label": "profit_order_line_and_ad_info",
+          "widgets": []
+        },
+        {
+          "dataset_id": "DASHBOARD_DATASET::a7bb3e5ededb4e4cb50401b295f046b6",
+          "direct_reports": [],
+          "label": "ba_mv_profit_order_line_and_ad_info",
+          "mapping_status": "HUMAN_CONFIRMED",
+          "original_label": "profit_order_line_and_ad_info",
+          "widgets": [
+            {
+              "label": "Bundle SKU Profit - Summary",
+              "reports": [
+                {
+                  "label": "Profit Dashboard",
+                  "report_id": "DASHBOARD_REPORT::0962eff0fe6045ccb456cafddb33ddd2"
+                }
+              ],
+              "widget_id": "DASHBOARD_WIDGET::96b9475c62cd4a308d4c8c32738b5e7f"
+            },
+            {
+              "label": "Main Product Profit (Custom) - Summary",
+              "reports": [
+                {
+                  "label": "Profit Dashboard",
+                  "report_id": "DASHBOARD_REPORT::0962eff0fe6045ccb456cafddb33ddd2"
+                }
+              ],
+              "widget_id": "DASHBOARD_WIDGET::adca231a7e694c95b99e8ab22c170767"
+            },
+            {
+              "label": "Main Product Profit - Summary",
+              "reports": [
+                {
+                  "label": "Profit Dashboard",
+                  "report_id": "DASHBOARD_REPORT::0962eff0fe6045ccb456cafddb33ddd2"
+                }
+              ],
+              "widget_id": "DASHBOARD_WIDGET::e606b9ebb0274c9aa37e481055db2bf8"
+            },
+            {
+              "label": "Main Product Profit - Summary by date",
+              "reports": [
+                {
+                  "label": "Profit Dashboard",
+                  "report_id": "DASHBOARD_REPORT::0962eff0fe6045ccb456cafddb33ddd2"
+                }
+              ],
+              "widget_id": "DASHBOARD_WIDGET::32813bca9b7c41afb2ca27b01e28e6c3"
+            },
+            {
+              "label": "Main Product Profit - Summary by week",
+              "reports": [
+                {
+                  "label": "Profit Dashboard",
+                  "report_id": "DASHBOARD_REPORT::0962eff0fe6045ccb456cafddb33ddd2"
+                }
+              ],
+              "widget_id": "DASHBOARD_WIDGET::cda5461d33f043fd865962d13939521b"
+            },
+            {
+              "label": "Product Profit (Custom) - Summary",
+              "reports": [
+                {
+                  "label": "Profit Dashboard",
+                  "report_id": "DASHBOARD_REPORT::0962eff0fe6045ccb456cafddb33ddd2"
+                }
+              ],
+              "widget_id": "DASHBOARD_WIDGET::df55fdad4b0d4fea87a36b48d27f0194"
+            },
+            {
+              "label": "Product Profit - Summary",
+              "reports": [
+                {
+                  "label": "Profit Dashboard",
+                  "report_id": "DASHBOARD_REPORT::0962eff0fe6045ccb456cafddb33ddd2"
+                }
+              ],
+              "widget_id": "DASHBOARD_WIDGET::89b5792b4f5248239565feeda7afffbd"
+            },
+            {
+              "label": "Profit Chart",
+              "reports": [
+                {
+                  "label": "Profit Dashboard",
+                  "report_id": "DASHBOARD_REPORT::0962eff0fe6045ccb456cafddb33ddd2"
+                }
+              ],
+              "widget_id": "DASHBOARD_WIDGET::550eb5c896c34cd0ad6e88f03a4e24f1"
+            },
+            {
+              "label": "SKU Profit - Summary",
+              "reports": [
+                {
+                  "label": "Profit Dashboard",
+                  "report_id": "DASHBOARD_REPORT::0962eff0fe6045ccb456cafddb33ddd2"
+                }
+              ],
+              "widget_id": "DASHBOARD_WIDGET::bbfe4a2974164456846320bab1e42c43"
+            },
+            {
+              "label": "SKU Profit(custom) - Summary",
+              "reports": [
+                {
+                  "label": "Profit Dashboard",
+                  "report_id": "DASHBOARD_REPORT::0962eff0fe6045ccb456cafddb33ddd2"
+                }
+              ],
+              "widget_id": "DASHBOARD_WIDGET::c9a111b5031a4814b0294875fd5d9ebb"
+            }
+          ]
+        }
+      ],
+      "impact": {
+        "dataset_count": 3,
+        "report_count": 2,
+        "widget_count": 10
+      },
+      "mapping_statuses": [
+        "EXACT_NAME_CANDIDATE",
+        "HUMAN_CONFIRMED"
+      ]
+    },
+    {
+      "database_object_id": "bi.ba_warranty_warehouse_rate_v2",
+      "datasets": [
+        {
+          "dataset_id": "DASHBOARD_DATASET::3902d0cd8e56456e890086cd9f334d69",
+          "direct_reports": [],
+          "label": "ba_warranty_warehouse_rate_v2",
+          "mapping_status": "EXACT_NAME_CANDIDATE",
+          "widgets": []
+        }
+      ],
+      "impact": {
+        "dataset_count": 1,
+        "report_count": 0,
+        "widget_count": 0
+      },
+      "mapping_statuses": [
+        "EXACT_NAME_CANDIDATE"
+      ]
+    },
+    {
+      "database_object_id": "bi.ba_warranty_warehouse_sn_stock_v2",
+      "datasets": [
+        {
+          "dataset_id": "DASHBOARD_DATASET::645a2986495842cba23982bdf6de5fed",
+          "direct_reports": [],
+          "label": "ba_warranty_warehouse_sn_stock_v2",
+          "mapping_status": "EXACT_NAME_CANDIDATE",
+          "widgets": []
+        }
+      ],
+      "impact": {
+        "dataset_count": 1,
+        "report_count": 0,
+        "widget_count": 0
+      },
+      "mapping_statuses": [
+        "EXACT_NAME_CANDIDATE"
+      ]
+    },
+    {
+      "database_object_id": "bi.ba_warranty_warehouse_stock_move_history_v2",
+      "datasets": [
+        {
+          "dataset_id": "DASHBOARD_DATASET::43f8a0137b814480a7db4fd34e0ac8b4",
+          "direct_reports": [],
+          "label": "ba_warranty_warehouse_stock_move_history_v2",
+          "mapping_status": "EXACT_NAME_CANDIDATE",
+          "widgets": []
+        }
+      ],
+      "impact": {
+        "dataset_count": 1,
+        "report_count": 0,
+        "widget_count": 0
+      },
+      "mapping_statuses": [
+        "EXACT_NAME_CANDIDATE"
+      ]
+    },
+    {
+      "database_object_id": "bi.budget_usage",
+      "datasets": [
+        {
+          "dataset_id": "DASHBOARD_DATASET::3843ae2df7f14ea59f0177ff06e756e8",
+          "direct_reports": [],
+          "label": "budget_usage",
+          "mapping_status": "EXACT_NAME_CANDIDATE",
+          "widgets": [
+            {
+              "label": "Budget usage",
+              "reports": [
+                {
+                  "label": "Campaign info",
+                  "report_id": "DASHBOARD_REPORT::961aa5fc70604c44b53c23bb045b5b88"
+                }
+              ],
+              "widget_id": "DASHBOARD_WIDGET::83c5f4f29d054b21a7b7a78c936db908"
+            }
+          ]
+        },
+        {
+          "dataset_id": "DASHBOARD_DATASET::6ab738d6165744e6ad1f2b1086cdcfa9",
+          "direct_reports": [],
+          "label": "budget_usage",
+          "mapping_status": "EXACT_NAME_CANDIDATE",
+          "widgets": []
+        },
+        {
+          "dataset_id": "DASHBOARD_DATASET::bbf8139606dc4cdf92ba7ddc3303b749",
+          "direct_reports": [],
+          "label": "budget_usage",
+          "mapping_status": "EXACT_NAME_CANDIDATE",
+          "widgets": []
+        },
+        {
+          "dataset_id": "DASHBOARD_DATASET::c42f54afc9624a6da8a8a769d7524864",
+          "direct_reports": [],
+          "label": "budget_usage",
+          "mapping_status": "EXACT_NAME_CANDIDATE",
+          "widgets": []
+        }
+      ],
+      "impact": {
+        "dataset_count": 4,
+        "report_count": 1,
+        "widget_count": 1
+      },
+      "mapping_statuses": [
+        "EXACT_NAME_CANDIDATE"
+      ]
+    },
+    {
+      "database_object_id": "bi.pm_marketplace_order_line_report_hourly",
+      "datasets": [
+        {
+          "dataset_id": "DASHBOARD_DATASET::0da62adc43864f2198a26d3748a50790",
+          "direct_reports": [],
+          "label": "pm_marketplace_order_line_report_hourly",
+          "mapping_status": "EXACT_NAME_CANDIDATE",
+          "widgets": []
+        },
+        {
+          "dataset_id": "DASHBOARD_DATASET::223bac8dc7f94f459fc2ac5c5f16c86a",
+          "direct_reports": [],
+          "label": "pm_marketplace_order_line_report_hourly",
+          "mapping_status": "EXACT_NAME_CANDIDATE",
+          "widgets": []
+        },
+        {
+          "dataset_id": "DASHBOARD_DATASET::56cb42309874469c8de9bb857f0d3eef",
+          "direct_reports": [],
+          "label": "pm_marketplace_order_line_report_hourly",
+          "mapping_status": "EXACT_NAME_CANDIDATE",
+          "widgets": []
+        },
+        {
+          "dataset_id": "DASHBOARD_DATASET::baecae74a1264ef7ad2aee40d39d4b66",
+          "direct_reports": [],
+          "label": "pm_marketplace_order_line_report_hourly",
+          "mapping_status": "EXACT_NAME_CANDIDATE",
+          "widgets": []
+        },
+        {
+          "dataset_id": "DASHBOARD_DATASET::e0d22bb6fef440129789cc2008194c64",
+          "direct_reports": [],
+          "label": "pm_marketplace_order_line_report_hourly",
+          "mapping_status": "EXACT_NAME_CANDIDATE",
+          "widgets": [
+            {
+              "label": "Accu total orders(all channel)",
+              "reports": [
+                {
+                  "label": "Promotion day data",
+                  "report_id": "DASHBOARD_REPORT::d89287e2001140588bad05b439bb4452"
+                },
+                {
+                  "label": "Summary",
+                  "report_id": "DASHBOARD_REPORT::1a19673bb0ca48eebc298a62f3d6597a"
+                }
+              ],
+              "widget_id": "DASHBOARD_WIDGET::e80cea9ad10e46949046c480b22345f8"
+            },
+            {
+              "label": "Accu total units (all channel)",
+              "reports": [
+                {
+                  "label": "Promotion day data",
+                  "report_id": "DASHBOARD_REPORT::d89287e2001140588bad05b439bb4452"
+                },
+                {
+                  "label": "Summary",
+                  "report_id": "DASHBOARD_REPORT::1a19673bb0ca48eebc298a62f3d6597a"
+                }
+              ],
+              "widget_id": "DASHBOARD_WIDGET::625bd34763de476ea411d269ee115513"
+            },
+            {
+              "label": "Today total orders(all channel)",
+              "reports": [
+                {
+                  "label": "Promotion day data",
+                  "report_id": "DASHBOARD_REPORT::d89287e2001140588bad05b439bb4452"
+                },
+                {
+                  "label": "Summary",
+                  "report_id": "DASHBOARD_REPORT::1a19673bb0ca48eebc298a62f3d6597a"
+                }
+              ],
+              "widget_id": "DASHBOARD_WIDGET::77b03589994b403f978c1629ced5acc0"
+            },
+            {
+              "label": "Today total units (all channel)",
+              "reports": [
+                {
+                  "label": "Promotion day data",
+                  "report_id": "DASHBOARD_REPORT::d89287e2001140588bad05b439bb4452"
+                },
+                {
+                  "label": "Summary",
+                  "report_id": "DASHBOARD_REPORT::1a19673bb0ca48eebc298a62f3d6597a"
+                }
+              ],
+              "widget_id": "DASHBOARD_WIDGET::8ea11c24e6e84e199a328fd5396b2ef3"
+            }
+          ]
+        }
+      ],
+      "impact": {
+        "dataset_count": 5,
+        "report_count": 2,
+        "widget_count": 4
+      },
+      "mapping_statuses": [
+        "EXACT_NAME_CANDIDATE"
+      ]
+    },
+    {
+      "database_object_id": "bi.promo_campaign_alert",
+      "datasets": [
+        {
+          "dataset_id": "DASHBOARD_DATASET::28e2c7d57af94b6ba66fe8a766164155",
+          "direct_reports": [],
+          "label": "promo_campaign_alert",
+          "mapping_status": "EXACT_NAME_CANDIDATE",
+          "widgets": []
+        },
+        {
+          "dataset_id": "DASHBOARD_DATASET::a6334ba33fb1471983986c73c95bb971",
+          "direct_reports": [],
+          "label": "promo_campaign_alert",
+          "mapping_status": "EXACT_NAME_CANDIDATE",
+          "widgets": [
+            {
+              "label": "Campaign Details",
+              "reports": [
+                {
+                  "label": "Campaign Alert Detail",
+                  "report_id": "DASHBOARD_REPORT::7d37459850154a03a1f296fa36f54192"
+                }
+              ],
+              "widget_id": "DASHBOARD_WIDGET::65c281393547414b8a86dc956fefe175"
+            }
+          ]
+        }
+      ],
+      "impact": {
+        "dataset_count": 2,
+        "report_count": 1,
+        "widget_count": 1
+      },
+      "mapping_statuses": [
+        "EXACT_NAME_CANDIDATE"
+      ]
+    },
+    {
+      "database_object_id": "bi.promo_targeting_alert",
+      "datasets": [
+        {
+          "dataset_id": "DASHBOARD_DATASET::79723cfeb9c741ceaddfd3008b019ffd",
+          "direct_reports": [],
+          "label": "promo_targeting_alert",
+          "mapping_status": "EXACT_NAME_CANDIDATE",
+          "widgets": []
+        },
+        {
+          "dataset_id": "DASHBOARD_DATASET::d6a2a71df1554a1197fdfb2bc495750d",
+          "direct_reports": [],
+          "label": "promo_targeting_alert",
+          "mapping_status": "EXACT_NAME_CANDIDATE",
+          "widgets": [
+            {
+              "label": "Targeting Alert Summary",
+              "reports": [
+                {
+                  "label": "Targeting Alert Summary",
+                  "report_id": "DASHBOARD_REPORT::7f6020db02914794a8431adc0a7ddae8"
+                }
+              ],
+              "widget_id": "DASHBOARD_WIDGET::b17769cd61654c87a6dd240f25286bb3"
+            },
+            {
+              "label": "Targeting Details",
+              "reports": [
+                {
+                  "label": "Targeting Alert Detail",
+                  "report_id": "DASHBOARD_REPORT::6ea036b68d97422d8e1672d67aa06785"
+                }
+              ],
+              "widget_id": "DASHBOARD_WIDGET::fd8e32b8f89942b9ac753d2070e9b869"
+            }
+          ]
+        }
+      ],
+      "impact": {
+        "dataset_count": 2,
+        "report_count": 2,
+        "widget_count": 2
+      },
+      "mapping_statuses": [
+        "EXACT_NAME_CANDIDATE"
+      ]
+    }
+  ]
+}
