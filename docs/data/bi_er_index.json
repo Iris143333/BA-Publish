@@ -1,6 +1,6 @@
 {
   "format_version": "1.0",
-  "generated_at": "2026-10-20T09:17:28.055185+00:00",
+  "generated_at": "2026-12-01T08:15:33.678813+00:00",
   "source": {
     "metadata": "docs/data/metadata.json",
     "er_model": "docs/data/er_model.json"
@@ -232,8 +232,10 @@
         "datas.sd_advertised_product_reports",
         "datas.sd_product_ad_reports",
         "datas.sp_advertised_product_reports",
+        "datas.walmart_snapshot_aditem",
         "newegg_sku",
-        "product_product"
+        "product_product",
+        "walmart_sku"
       ],
       "terminal_source_entity_ids": [
         "amazon_product_sku",
@@ -244,8 +246,10 @@
         "datas.sd_advertised_product_reports",
         "datas.sd_product_ad_reports",
         "datas.sp_advertised_product_reports",
+        "datas.walmart_snapshot_aditem",
         "newegg_sku",
-        "product_product"
+        "product_product",
+        "walmart_sku"
       ],
       "upstream_view_ids": [
         "bi.bundle_sku_primary_product"
@@ -259,8 +263,10 @@
         "datas.sd_advertised_product_reports",
         "datas.sd_product_ad_reports",
         "datas.sp_advertised_product_reports",
+        "datas.walmart_snapshot_aditem",
         "newegg_sku",
-        "product_product"
+        "product_product",
+        "walmart_sku"
       ],
       "relationship_ids": [
         "rel::cwzy_bundle_sku::cwzy_bundle_sku_lines::id.bundle_sku_id",
@@ -395,7 +401,6 @@
       "technical_type": "VIEW",
       "direct_source_entity_ids": [
         "datas.pm_amazon_sku_buy_box_info",
-        "datas.pm_buybox_ir",
         "datas.pm_origin_amazon_sku_listing_inventory_report"
       ],
       "terminal_source_entity_ids": [
@@ -407,7 +412,6 @@
         "cwzy_shipstation_sku",
         "cwzy_shipstation_store",
         "datas.pm_amazon_sku_buy_box_info",
-        "datas.pm_buybox_ir",
         "datas.pm_origin_amazon_sku_listing_inventory_report",
         "hr_department",
         "hr_employee",
@@ -441,7 +445,6 @@
         "cwzy_shipstation_sku",
         "cwzy_shipstation_store",
         "datas.pm_amazon_sku_buy_box_info",
-        "datas.pm_buybox_ir",
         "datas.pm_origin_amazon_sku_listing_inventory_report",
         "hr_department",
         "hr_employee",
@@ -747,6 +750,30 @@
       ]
     },
     {
+      "bi_id": "bi.ba_bfcm_hourly_ads_data_by_campaign",
+      "technical_type": "VIEW",
+      "direct_source_entity_ids": [
+        "datas.ads_console_campaign_report",
+        "datas.portfolio_id_name",
+        "datas.sp_advertised_product_reports"
+      ],
+      "terminal_source_entity_ids": [
+        "datas.ads_console_campaign_report",
+        "datas.portfolio_id_name",
+        "datas.sp_advertised_product_reports"
+      ],
+      "upstream_view_ids": [],
+      "source_entity_ids": [
+        "datas.ads_console_campaign_report",
+        "datas.portfolio_id_name",
+        "datas.sp_advertised_product_reports"
+      ],
+      "relationship_ids": [
+        "rel::datas.ads_console_campaign_report::datas.sp_advertised_product_reports::campaignId.campaignId",
+        "rel::datas.portfolio_id_name::datas.sp_advertised_product_reports::portfolio_id.portfolioId"
+      ]
+    },
+    {
       "bi_id": "bi.ba_bfcm_hourly_ads_data_by_product_line",
       "technical_type": "VIEW",
       "direct_source_entity_ids": [
@@ -783,6 +810,7 @@
         "datas.shipping_invoice_temu",
         "datas.shipping_invoice_ups",
         "datas.sp_advertised_product_reports",
+        "datas.walmart_snapshot_aditem",
         "hr_department",
         "hr_employee",
         "mail_followers",
@@ -860,6 +888,7 @@
         "datas.shipping_invoice_temu",
         "datas.shipping_invoice_ups",
         "datas.sp_advertised_product_reports",
+        "datas.walmart_snapshot_aditem",
         "hr_department",
         "hr_employee",
         "mail_followers",
@@ -935,6 +964,26 @@
       ]
     },
     {
+      "bi_id": "bi.ba_bfcm_hourly_ads_data_by_targeting",
+      "technical_type": "VIEW",
+      "direct_source_entity_ids": [
+        "datas.ads_console_targeting_report",
+        "datas.portfolio_id_name"
+      ],
+      "terminal_source_entity_ids": [
+        "datas.ads_console_targeting_report",
+        "datas.portfolio_id_name"
+      ],
+      "upstream_view_ids": [],
+      "source_entity_ids": [
+        "datas.ads_console_targeting_report",
+        "datas.portfolio_id_name"
+      ],
+      "relationship_ids": [
+        "rel::datas.ads_console_targeting_report::datas.portfolio_id_name::portfolioId.portfolio_id"
+      ]
+    },
+    {
       "bi_id": "bi.ba_bfcm_hourly_ads_data_total",
       "technical_type": "VIEW",
       "direct_source_entity_ids": [
@@ -968,6 +1017,7 @@
         "datas.shipping_invoice_temu",
         "datas.shipping_invoice_ups",
         "datas.sp_advertised_product_reports",
+        "datas.walmart_snapshot_aditem",
         "hr_department",
         "hr_employee",
         "mail_followers",
@@ -1044,6 +1094,7 @@
         "datas.shipping_invoice_temu",
         "datas.shipping_invoice_ups",
         "datas.sp_advertised_product_reports",
+        "datas.walmart_snapshot_aditem",
         "hr_department",
         "hr_employee",
         "mail_followers",
@@ -1178,6 +1229,7 @@
         "datas.shipping_invoice_temu",
         "datas.shipping_invoice_ups",
         "datas.sp_advertised_product_reports",
+        "datas.walmart_snapshot_aditem",
         "hr_department",
         "hr_employee",
         "mail_followers",
@@ -1252,6 +1304,7 @@
         "datas.shipping_invoice_temu",
         "datas.shipping_invoice_ups",
         "datas.sp_advertised_product_reports",
+        "datas.walmart_snapshot_aditem",
         "hr_department",
         "hr_employee",
         "mail_followers",
@@ -1354,6 +1407,7 @@
         "datas.shipping_invoice_temu",
         "datas.shipping_invoice_ups",
         "datas.sp_advertised_product_reports",
+        "datas.walmart_snapshot_aditem",
         "hr_department",
         "hr_employee",
         "mail_followers",
@@ -1426,6 +1480,7 @@
         "datas.shipping_invoice_temu",
         "datas.shipping_invoice_ups",
         "datas.sp_advertised_product_reports",
+        "datas.walmart_snapshot_aditem",
         "hr_department",
         "hr_employee",
         "mail_followers",
@@ -1531,6 +1586,7 @@
         "datas.shipping_invoice_ups",
         "datas.sp_advertised_product_reports",
         "datas.sp_campaign_reports",
+        "datas.walmart_snapshot_aditem",
         "hr_department",
         "hr_employee",
         "mail_followers",
@@ -1608,6 +1664,7 @@
         "datas.shipping_invoice_ups",
         "datas.sp_advertised_product_reports",
         "datas.sp_campaign_reports",
+        "datas.walmart_snapshot_aditem",
         "hr_department",
         "hr_employee",
         "mail_followers",
@@ -1687,8 +1744,7 @@
       "technical_type": "VIEW",
       "direct_source_entity_ids": [
         "datas.pm_amazon_asin_rank",
-        "datas.pm_origin_amazon_sku_listing_inventory_report",
-        "datas.pm_rank_ir"
+        "datas.pm_origin_amazon_sku_listing_inventory_report"
       ],
       "terminal_source_entity_ids": [
         "amazon_product_asin",
@@ -1700,7 +1756,6 @@
         "cwzy_shipstation_store",
         "datas.pm_amazon_asin_rank",
         "datas.pm_origin_amazon_sku_listing_inventory_report",
-        "datas.pm_rank_ir",
         "hr_department",
         "hr_employee",
         "mail_followers",
@@ -1734,7 +1789,6 @@
         "cwzy_shipstation_store",
         "datas.pm_amazon_asin_rank",
         "datas.pm_origin_amazon_sku_listing_inventory_report",
-        "datas.pm_rank_ir",
         "hr_department",
         "hr_employee",
         "mail_followers",
@@ -1859,6 +1913,7 @@
         "datas.shipping_invoice_temu",
         "datas.shipping_invoice_ups",
         "datas.sp_advertised_product_reports",
+        "datas.walmart_snapshot_aditem",
         "hr_department",
         "hr_employee",
         "mail_followers",
@@ -1936,6 +1991,7 @@
         "datas.shipping_invoice_temu",
         "datas.shipping_invoice_ups",
         "datas.sp_advertised_product_reports",
+        "datas.walmart_snapshot_aditem",
         "hr_department",
         "hr_employee",
         "mail_followers",
@@ -2117,6 +2173,7 @@
         "datas.shipping_invoice_temu",
         "datas.shipping_invoice_ups",
         "datas.sp_advertised_product_reports",
+        "datas.walmart_snapshot_aditem",
         "hr_department",
         "hr_employee",
         "mail_followers",
@@ -2138,7 +2195,8 @@
         "sale_order_line",
         "sale_order_package",
         "settlement_report_info",
-        "walmart_marketplace"
+        "walmart_marketplace",
+        "walmart_sku"
       ],
       "upstream_view_ids": [
         "bi.ba_ad_spend",
@@ -2186,6 +2244,7 @@
         "datas.shipping_invoice_temu",
         "datas.shipping_invoice_ups",
         "datas.sp_advertised_product_reports",
+        "datas.walmart_snapshot_aditem",
         "hr_department",
         "hr_employee",
         "mail_followers",
@@ -2207,7 +2266,8 @@
         "sale_order_line",
         "sale_order_package",
         "settlement_report_info",
-        "walmart_marketplace"
+        "walmart_marketplace",
+        "walmart_sku"
       ],
       "relationship_ids": [
         "rel::amazon_custom_v3_3::amazon_product_sku::amazon_product_sku_id.id",
@@ -2285,6 +2345,7 @@
         "datas.shipping_invoice_temu",
         "datas.shipping_invoice_ups",
         "datas.sp_advertised_product_reports",
+        "datas.walmart_snapshot_aditem",
         "hr_department",
         "hr_employee",
         "mail_followers",
@@ -2306,7 +2367,8 @@
         "sale_order_line",
         "sale_order_package",
         "settlement_report_info",
-        "walmart_marketplace"
+        "walmart_marketplace",
+        "walmart_sku"
       ],
       "upstream_view_ids": [
         "bi.ba_ad_spend",
@@ -2352,6 +2414,7 @@
         "datas.shipping_invoice_temu",
         "datas.shipping_invoice_ups",
         "datas.sp_advertised_product_reports",
+        "datas.walmart_snapshot_aditem",
         "hr_department",
         "hr_employee",
         "mail_followers",
@@ -2373,7 +2436,8 @@
         "sale_order_line",
         "sale_order_package",
         "settlement_report_info",
-        "walmart_marketplace"
+        "walmart_marketplace",
+        "walmart_sku"
       ],
       "relationship_ids": [
         "rel::amazon_custom_v3_3::amazon_product_sku::amazon_product_sku_id.id",
@@ -2616,6 +2680,7 @@
         "datas.shipping_invoice_temu",
         "datas.shipping_invoice_ups",
         "datas.sp_advertised_product_reports",
+        "datas.walmart_snapshot_aditem",
         "hr_department",
         "hr_employee",
         "mail_followers",
@@ -2637,7 +2702,8 @@
         "sale_order_line",
         "sale_order_package",
         "settlement_report_info",
-        "walmart_marketplace"
+        "walmart_marketplace",
+        "walmart_sku"
       ],
       "upstream_view_ids": [
         "bi.ba_ad_spend",
@@ -2685,6 +2751,7 @@
         "datas.shipping_invoice_temu",
         "datas.shipping_invoice_ups",
         "datas.sp_advertised_product_reports",
+        "datas.walmart_snapshot_aditem",
         "hr_department",
         "hr_employee",
         "mail_followers",
@@ -2706,7 +2773,8 @@
         "sale_order_line",
         "sale_order_package",
         "settlement_report_info",
-        "walmart_marketplace"
+        "walmart_marketplace",
+        "walmart_sku"
       ],
       "relationship_ids": [
         "rel::amazon_custom_v3_3::amazon_product_sku::amazon_product_sku_id.id",
@@ -2855,6 +2923,7 @@
         "datas.shipping_invoice_temu",
         "datas.shipping_invoice_ups",
         "datas.sp_advertised_product_reports",
+        "datas.walmart_snapshot_aditem",
         "hr_department",
         "hr_employee",
         "mail_followers",
@@ -2876,7 +2945,8 @@
         "sale_order_line",
         "sale_order_package",
         "settlement_report_info",
-        "walmart_marketplace"
+        "walmart_marketplace",
+        "walmart_sku"
       ],
       "upstream_view_ids": [
         "bi.ba_ad_spend",
@@ -2921,6 +2991,7 @@
         "datas.shipping_invoice_temu",
         "datas.shipping_invoice_ups",
         "datas.sp_advertised_product_reports",
+        "datas.walmart_snapshot_aditem",
         "hr_department",
         "hr_employee",
         "mail_followers",
@@ -2942,7 +3013,8 @@
         "sale_order_line",
         "sale_order_package",
         "settlement_report_info",
-        "walmart_marketplace"
+        "walmart_marketplace",
+        "walmart_sku"
       ],
       "relationship_ids": [
         "rel::amazon_custom_v3_3::amazon_product_sku::amazon_product_sku_id.id",
@@ -3457,6 +3529,7 @@
         "datas.shipping_invoice_temu",
         "datas.shipping_invoice_ups",
         "datas.sp_advertised_product_reports",
+        "datas.walmart_snapshot_aditem",
         "hr_department",
         "hr_employee",
         "mail_followers",
@@ -3478,7 +3551,8 @@
         "sale_order_line",
         "sale_order_package",
         "settlement_report_info",
-        "walmart_marketplace"
+        "walmart_marketplace",
+        "walmart_sku"
       ],
       "upstream_view_ids": [
         "bi.ba_ad_spend",
@@ -3525,6 +3599,7 @@
         "datas.shipping_invoice_temu",
         "datas.shipping_invoice_ups",
         "datas.sp_advertised_product_reports",
+        "datas.walmart_snapshot_aditem",
         "hr_department",
         "hr_employee",
         "mail_followers",
@@ -3546,7 +3621,8 @@
         "sale_order_line",
         "sale_order_package",
         "settlement_report_info",
-        "walmart_marketplace"
+        "walmart_marketplace",
+        "walmart_sku"
       ],
       "relationship_ids": [
         "rel::amazon_custom_v3_3::amazon_product_sku::amazon_product_sku_id.id",
@@ -4436,6 +4512,7 @@
         "datas.shipping_invoice_temu",
         "datas.shipping_invoice_ups",
         "datas.sp_advertised_product_reports",
+        "datas.walmart_snapshot_aditem",
         "hr_department",
         "hr_employee",
         "mail_followers",
@@ -4457,7 +4534,8 @@
         "sale_order_line",
         "sale_order_package",
         "settlement_report_info",
-        "walmart_marketplace"
+        "walmart_marketplace",
+        "walmart_sku"
       ],
       "upstream_view_ids": [
         "bi.ba_ad_spend",
@@ -4504,6 +4582,7 @@
         "datas.shipping_invoice_temu",
         "datas.shipping_invoice_ups",
         "datas.sp_advertised_product_reports",
+        "datas.walmart_snapshot_aditem",
         "hr_department",
         "hr_employee",
         "mail_followers",
@@ -4525,7 +4604,8 @@
         "sale_order_line",
         "sale_order_package",
         "settlement_report_info",
-        "walmart_marketplace"
+        "walmart_marketplace",
+        "walmart_sku"
       ],
       "relationship_ids": [
         "rel::amazon_custom_v3_3::amazon_product_sku::amazon_product_sku_id.id",
@@ -4613,6 +4693,73 @@
       ]
     },
     {
+      "bi_id": "bi.promo_campaign_alert",
+      "technical_type": "VIEW",
+      "direct_source_entity_ids": [
+        "datas.promo_alert_parameters",
+        "datas.promo_alert_rule_parameters"
+      ],
+      "terminal_source_entity_ids": [
+        "datas.ads_console_campaign_report",
+        "datas.portfolio_id_name",
+        "datas.promo_alert_parameters",
+        "datas.promo_alert_rule_parameters",
+        "datas.sp_advertised_product_reports"
+      ],
+      "upstream_view_ids": [
+        "bi.ba_bfcm_hourly_ads_data_by_campaign"
+      ],
+      "source_entity_ids": [
+        "datas.ads_console_campaign_report",
+        "datas.portfolio_id_name",
+        "datas.promo_alert_parameters",
+        "datas.promo_alert_rule_parameters",
+        "datas.sp_advertised_product_reports"
+      ],
+      "relationship_ids": [
+        "rel::datas.ads_console_campaign_report::datas.sp_advertised_product_reports::campaignId.campaignId",
+        "rel::datas.portfolio_id_name::datas.sp_advertised_product_reports::portfolio_id.portfolioId",
+        "rel::datas.promo_alert_parameters::datas.promo_alert_rule_parameters::promo_code.promo_code"
+      ]
+    },
+    {
+      "bi_id": "bi.promo_targeting_alert",
+      "technical_type": "VIEW",
+      "direct_source_entity_ids": [
+        "datas.promo_alert_parameters",
+        "datas.promo_alert_rule_parameters",
+        "datas.promo_portfolio_baseline"
+      ],
+      "terminal_source_entity_ids": [
+        "datas.ads_console_campaign_report",
+        "datas.ads_console_targeting_report",
+        "datas.portfolio_id_name",
+        "datas.promo_alert_parameters",
+        "datas.promo_alert_rule_parameters",
+        "datas.promo_portfolio_baseline",
+        "datas.sp_advertised_product_reports"
+      ],
+      "upstream_view_ids": [
+        "bi.ba_bfcm_hourly_ads_data_by_campaign",
+        "bi.ba_bfcm_hourly_ads_data_by_targeting"
+      ],
+      "source_entity_ids": [
+        "datas.ads_console_campaign_report",
+        "datas.ads_console_targeting_report",
+        "datas.portfolio_id_name",
+        "datas.promo_alert_parameters",
+        "datas.promo_alert_rule_parameters",
+        "datas.promo_portfolio_baseline",
+        "datas.sp_advertised_product_reports"
+      ],
+      "relationship_ids": [
+        "rel::datas.ads_console_campaign_report::datas.sp_advertised_product_reports::campaignId.campaignId",
+        "rel::datas.ads_console_targeting_report::datas.portfolio_id_name::portfolioId.portfolio_id",
+        "rel::datas.portfolio_id_name::datas.sp_advertised_product_reports::portfolio_id.portfolioId",
+        "rel::datas.promo_alert_parameters::datas.promo_alert_rule_parameters::promo_code.promo_code"
+      ]
+    },
+    {
       "bi_id": "datas.v_pm_product_line_mapping_system_source",
       "technical_type": "VIEW",
       "direct_source_entity_ids": [
@@ -4651,13 +4798,524 @@
         "rel::product_category::product_template::id.categ_id",
         "rel::product_product::product_template::product_tmpl_id.id"
       ]
+    },
+    {
+      "bi_id": "pco_ads.v_prod_listing_health",
+      "technical_type": "VIEW",
+      "direct_source_entity_ids": [],
+      "terminal_source_entity_ids": [
+        "pco_dwd.dim_amazon_store_mapping",
+        "pco_dwd.dim_platform_listing",
+        "pco_dwd.dim_platform_store",
+        "pco_dwd.dwd_prod_amazon_listing_di"
+      ],
+      "upstream_view_ids": [
+        "pco_dwd.v_src_amazon_listing_mapped",
+        "pco_dws.v_prod_listing_health"
+      ],
+      "source_entity_ids": [
+        "pco_dwd.dim_amazon_store_mapping",
+        "pco_dwd.dim_platform_listing",
+        "pco_dwd.dim_platform_store",
+        "pco_dwd.dwd_prod_amazon_listing_di",
+        "pco_dwd.v_src_amazon_listing_mapped"
+      ],
+      "relationship_ids": [
+        "rel::pco_dwd.dim_amazon_store_mapping::pco_dwd.dwd_prod_amazon_listing_di::marketplace_id.marketplace_id|platform_code.platform_code|source_store_id.source_store_id",
+        "rel::pco_dwd.dim_platform_store::pco_dwd.v_src_amazon_listing_mapped::source_store_id.odoo_store_id",
+        "rel::pco_dwd.dwd_prod_amazon_listing_di::pco_dwd.v_src_amazon_listing_mapped::listing_key.listing_key"
+      ]
+    },
+    {
+      "bi_id": "pco_ads.v_sa_ir_sales",
+      "technical_type": "VIEW",
+      "direct_source_entity_ids": [],
+      "terminal_source_entity_ids": [
+        "pco_dwd.dim_platform_store",
+        "pco_dws.dws_sa_ir_sales_1d"
+      ],
+      "upstream_view_ids": [
+        "pco_dws.v_sa_ir_sales_enriched"
+      ],
+      "source_entity_ids": [
+        "pco_dwd.dim_platform_store",
+        "pco_dws.dws_sa_ir_sales_1d"
+      ],
+      "relationship_ids": [
+        "rel::pco_dwd.dim_platform_store::pco_dws.dws_sa_ir_sales_1d::store_key.store_key"
+      ]
+    },
+    {
+      "bi_id": "pco_ads.v_sa_sku_sales",
+      "technical_type": "VIEW",
+      "direct_source_entity_ids": [],
+      "terminal_source_entity_ids": [
+        "pco_dwd.dim_amazon_store_mapping",
+        "pco_dwd.dim_platform_listing",
+        "pco_dwd.dim_platform_store",
+        "pco_dwd.dwd_prod_amazon_listing_di",
+        "pco_dws.dws_sa_sku_sales_1d"
+      ],
+      "upstream_view_ids": [
+        "pco_dwd.v_src_amazon_listing_mapped",
+        "pco_dws.v_sa_sku_sales_enriched"
+      ],
+      "source_entity_ids": [
+        "pco_dwd.dim_amazon_store_mapping",
+        "pco_dwd.dim_platform_listing",
+        "pco_dwd.dim_platform_store",
+        "pco_dwd.dwd_prod_amazon_listing_di",
+        "pco_dws.dws_sa_sku_sales_1d"
+      ],
+      "relationship_ids": [
+        "rel::pco_dwd.dim_amazon_store_mapping::pco_dwd.dwd_prod_amazon_listing_di::marketplace_id.marketplace_id|platform_code.platform_code|source_store_id.source_store_id",
+        "rel::pco_dwd.dim_platform_listing::pco_dws.dws_sa_sku_sales_1d::seller_sku.seller_sku|store_key.store_key",
+        "rel::pco_dwd.dim_platform_store::pco_dws.dws_sa_sku_sales_1d::store_key.store_key"
+      ]
+    },
+    {
+      "bi_id": "pco_ads.v_sa_store_sales",
+      "technical_type": "VIEW",
+      "direct_source_entity_ids": [],
+      "terminal_source_entity_ids": [
+        "pco_dwd.dim_platform_store",
+        "pco_dws.dws_sa_store_sales_1d"
+      ],
+      "upstream_view_ids": [
+        "pco_dws.v_sa_store_sales_enriched"
+      ],
+      "source_entity_ids": [
+        "pco_dwd.dim_platform_store",
+        "pco_dws.dws_sa_store_sales_1d"
+      ],
+      "relationship_ids": [
+        "rel::pco_dwd.dim_platform_store::pco_dws.dws_sa_store_sales_1d::store_key.store_key"
+      ]
+    },
+    {
+      "bi_id": "pco_dwd.v_src_amazon_listing_mapped",
+      "technical_type": "VIEW",
+      "direct_source_entity_ids": [
+        "pco_dwd.dim_amazon_store_mapping",
+        "pco_dwd.dim_platform_store",
+        "pco_dwd.dwd_prod_amazon_listing_di"
+      ],
+      "terminal_source_entity_ids": [
+        "pco_dwd.dim_amazon_store_mapping",
+        "pco_dwd.dim_platform_store",
+        "pco_dwd.dwd_prod_amazon_listing_di"
+      ],
+      "upstream_view_ids": [],
+      "source_entity_ids": [
+        "pco_dwd.dim_amazon_store_mapping",
+        "pco_dwd.dim_platform_store",
+        "pco_dwd.dwd_prod_amazon_listing_di"
+      ],
+      "relationship_ids": [
+        "rel::pco_dwd.dim_amazon_store_mapping::pco_dwd.dwd_prod_amazon_listing_di::marketplace_id.marketplace_id|platform_code.platform_code|source_store_id.source_store_id"
+      ]
+    },
+    {
+      "bi_id": "pco_dwd.v_src_listing",
+      "technical_type": "VIEW",
+      "direct_source_entity_ids": [
+        "amazon_product_ept"
+      ],
+      "terminal_source_entity_ids": [
+        "amazon_product_asin",
+        "amazon_product_ept",
+        "amazon_product_sku",
+        "cwzy_bundle_sku",
+        "pco_dwd.dim_amazon_store_mapping",
+        "pco_dwd.dim_platform_store",
+        "pco_dwd.dwd_prod_amazon_listing_di",
+        "res_currency",
+        "sale_order",
+        "sale_order_line"
+      ],
+      "upstream_view_ids": [
+        "pco_dwd.v_src_amazon_listing_mapped",
+        "pco_dwd.v_src_listing_candidate",
+        "pco_dwd.v_src_order"
+      ],
+      "source_entity_ids": [
+        "amazon_product_asin",
+        "amazon_product_ept",
+        "amazon_product_sku",
+        "cwzy_bundle_sku",
+        "pco_dwd.dim_amazon_store_mapping",
+        "pco_dwd.dim_platform_store",
+        "pco_dwd.dwd_prod_amazon_listing_di",
+        "res_currency",
+        "sale_order",
+        "sale_order_line"
+      ],
+      "relationship_ids": [
+        "rel::amazon_product_asin::amazon_product_sku::id.product_asin_id",
+        "rel::amazon_product_sku::sale_order_line::id.product_sku",
+        "rel::cwzy_bundle_sku::sale_order_line::id.bundle_sku_id",
+        "rel::pco_dwd.dim_amazon_store_mapping::pco_dwd.dwd_prod_amazon_listing_di::marketplace_id.marketplace_id|platform_code.platform_code|source_store_id.source_store_id",
+        "rel::res_currency::sale_order_line::id.currency_id",
+        "rel::sale_order::sale_order_line::id.order_id"
+      ]
+    },
+    {
+      "bi_id": "pco_dwd.v_src_listing_candidate",
+      "technical_type": "VIEW",
+      "direct_source_entity_ids": [
+        "amazon_product_asin",
+        "amazon_product_sku"
+      ],
+      "terminal_source_entity_ids": [
+        "amazon_product_asin",
+        "amazon_product_sku"
+      ],
+      "upstream_view_ids": [],
+      "source_entity_ids": [
+        "amazon_product_asin",
+        "amazon_product_sku"
+      ],
+      "relationship_ids": [
+        "rel::amazon_product_asin::amazon_product_sku::id.product_asin_id"
+      ]
+    },
+    {
+      "bi_id": "pco_dwd.v_src_listing_relation",
+      "technical_type": "VIEW",
+      "direct_source_entity_ids": [
+        "amazon_custom_optionvalue_v3_3",
+        "amazon_custom_v3_3",
+        "amazon_product_sku",
+        "cwzy_bundle_sku",
+        "cwzy_bundle_sku_lines"
+      ],
+      "terminal_source_entity_ids": [
+        "amazon_custom_optionvalue_v3_3",
+        "amazon_custom_v3_3",
+        "amazon_product_sku",
+        "cwzy_bundle_sku",
+        "cwzy_bundle_sku_lines",
+        "res_currency",
+        "sale_order",
+        "sale_order_line"
+      ],
+      "upstream_view_ids": [
+        "pco_dwd.v_src_order"
+      ],
+      "source_entity_ids": [
+        "amazon_custom_optionvalue_v3_3",
+        "amazon_custom_v3_3",
+        "amazon_product_sku",
+        "cwzy_bundle_sku",
+        "cwzy_bundle_sku_lines",
+        "pco_dwd.v_src_order",
+        "res_currency",
+        "sale_order",
+        "sale_order_line"
+      ],
+      "relationship_ids": [
+        "rel::amazon_custom_v3_3::amazon_product_sku::amazon_product_sku_id.id",
+        "rel::amazon_product_sku::sale_order_line::id.product_sku",
+        "rel::cwzy_bundle_sku::cwzy_bundle_sku_lines::id.bundle_sku_id",
+        "rel::cwzy_bundle_sku::pco_dwd.v_src_order::id.bundle_sku_id|name.seller_sku",
+        "rel::cwzy_bundle_sku::sale_order_line::id.bundle_sku_id",
+        "rel::res_currency::sale_order_line::id.currency_id",
+        "rel::sale_order::sale_order_line::id.order_id"
+      ]
+    },
+    {
+      "bi_id": "pco_dwd.v_src_order",
+      "technical_type": "VIEW",
+      "direct_source_entity_ids": [
+        "amazon_product_sku",
+        "cwzy_bundle_sku",
+        "res_currency",
+        "sale_order",
+        "sale_order_line"
+      ],
+      "terminal_source_entity_ids": [
+        "amazon_product_sku",
+        "cwzy_bundle_sku",
+        "res_currency",
+        "sale_order",
+        "sale_order_line"
+      ],
+      "upstream_view_ids": [],
+      "source_entity_ids": [
+        "amazon_product_sku",
+        "cwzy_bundle_sku",
+        "res_currency",
+        "sale_order",
+        "sale_order_line"
+      ],
+      "relationship_ids": [
+        "rel::amazon_product_sku::sale_order_line::id.product_sku",
+        "rel::cwzy_bundle_sku::sale_order_line::id.bundle_sku_id",
+        "rel::res_currency::sale_order_line::id.currency_id",
+        "rel::sale_order::sale_order_line::id.order_id"
+      ]
+    },
+    {
+      "bi_id": "pco_dwd.v_src_product",
+      "technical_type": "VIEW",
+      "direct_source_entity_ids": [
+        "product_brand",
+        "product_category",
+        "product_product",
+        "product_template"
+      ],
+      "terminal_source_entity_ids": [
+        "product_brand",
+        "product_category",
+        "product_product",
+        "product_template"
+      ],
+      "upstream_view_ids": [],
+      "source_entity_ids": [
+        "product_brand",
+        "product_category",
+        "product_product",
+        "product_template"
+      ],
+      "relationship_ids": [
+        "rel::product_brand::product_template::id.product_brand_id",
+        "rel::product_product::product_template::product_tmpl_id.id"
+      ]
+    },
+    {
+      "bi_id": "pco_dwd.v_src_product_attribute",
+      "technical_type": "VIEW",
+      "direct_source_entity_ids": [
+        "product_attribute",
+        "product_attribute_line",
+        "product_attribute_line_product_attribute_value_rel",
+        "product_attribute_value",
+        "product_product"
+      ],
+      "terminal_source_entity_ids": [
+        "product_attribute",
+        "product_attribute_line",
+        "product_attribute_line_product_attribute_value_rel",
+        "product_attribute_value",
+        "product_product"
+      ],
+      "upstream_view_ids": [],
+      "source_entity_ids": [
+        "product_attribute",
+        "product_attribute_line",
+        "product_attribute_line_product_attribute_value_rel",
+        "product_attribute_value",
+        "product_product"
+      ],
+      "relationship_ids": [
+        "rel::product_attribute::product_attribute_line::id.attribute_id",
+        "rel::product_attribute_line::product_attribute_line_product_attribute_value_rel::id.product_attribute_line_id",
+        "rel::product_attribute_line::product_product::product_tmpl_id.product_tmpl_id"
+      ]
+    },
+    {
+      "bi_id": "pco_dwd.v_src_settlement",
+      "technical_type": "VIEW",
+      "direct_source_entity_ids": [
+        "settlement_report_info"
+      ],
+      "terminal_source_entity_ids": [
+        "settlement_report_info"
+      ],
+      "upstream_view_ids": [],
+      "source_entity_ids": [
+        "settlement_report_info"
+      ],
+      "relationship_ids": []
+    },
+    {
+      "bi_id": "pco_dwd.v_src_store",
+      "technical_type": "VIEW",
+      "direct_source_entity_ids": [
+        "amazon_instance_ept",
+        "amazon_marketplace_ept",
+        "amazon_seller_ept",
+        "res_country",
+        "res_currency"
+      ],
+      "terminal_source_entity_ids": [
+        "amazon_instance_ept",
+        "amazon_marketplace_ept",
+        "amazon_seller_ept",
+        "res_country",
+        "res_currency"
+      ],
+      "upstream_view_ids": [],
+      "source_entity_ids": [
+        "amazon_instance_ept",
+        "amazon_marketplace_ept",
+        "amazon_seller_ept",
+        "res_country",
+        "res_currency"
+      ],
+      "relationship_ids": [
+        "rel::amazon_instance_ept::amazon_marketplace_ept::marketplace_id.id",
+        "rel::amazon_instance_ept::amazon_seller_ept::seller_id.id",
+        "rel::amazon_marketplace_ept::res_country::country_id.id",
+        "rel::amazon_marketplace_ept::res_currency::currency_id.id"
+      ]
+    },
+    {
+      "bi_id": "pco_dwd.v_src_warehouse",
+      "technical_type": "VIEW",
+      "direct_source_entity_ids": [
+        "stock_warehouse"
+      ],
+      "terminal_source_entity_ids": [
+        "stock_warehouse"
+      ],
+      "upstream_view_ids": [],
+      "source_entity_ids": [
+        "stock_warehouse"
+      ],
+      "relationship_ids": []
+    },
+    {
+      "bi_id": "pco_dwd.vw_listing_product",
+      "technical_type": "VIEW",
+      "direct_source_entity_ids": [
+        "pco_dwd.bridge_listing_product",
+        "pco_dwd.dim_platform_listing",
+        "pco_dwd.dim_product"
+      ],
+      "terminal_source_entity_ids": [
+        "pco_dwd.bridge_listing_product",
+        "pco_dwd.dim_platform_listing",
+        "pco_dwd.dim_product"
+      ],
+      "upstream_view_ids": [],
+      "source_entity_ids": [
+        "pco_dwd.bridge_listing_product",
+        "pco_dwd.dim_platform_listing",
+        "pco_dwd.dim_product"
+      ],
+      "relationship_ids": [
+        "rel::pco_dwd.bridge_listing_product::pco_dwd.dim_platform_listing::listing_key.listing_key",
+        "rel::pco_dwd.bridge_listing_product::pco_dwd.dim_product::product_key.product_key"
+      ]
+    },
+    {
+      "bi_id": "pco_dws.v_prod_listing_health",
+      "technical_type": "VIEW",
+      "direct_source_entity_ids": [
+        "pco_dwd.dim_platform_listing",
+        "pco_dwd.dim_platform_store",
+        "pco_dwd.dwd_prod_amazon_listing_di"
+      ],
+      "terminal_source_entity_ids": [
+        "pco_dwd.dim_amazon_store_mapping",
+        "pco_dwd.dim_platform_listing",
+        "pco_dwd.dim_platform_store",
+        "pco_dwd.dwd_prod_amazon_listing_di"
+      ],
+      "upstream_view_ids": [
+        "pco_dwd.v_src_amazon_listing_mapped"
+      ],
+      "source_entity_ids": [
+        "pco_dwd.dim_amazon_store_mapping",
+        "pco_dwd.dim_platform_listing",
+        "pco_dwd.dim_platform_store",
+        "pco_dwd.dwd_prod_amazon_listing_di",
+        "pco_dwd.v_src_amazon_listing_mapped"
+      ],
+      "relationship_ids": [
+        "rel::pco_dwd.dim_amazon_store_mapping::pco_dwd.dwd_prod_amazon_listing_di::marketplace_id.marketplace_id|platform_code.platform_code|source_store_id.source_store_id",
+        "rel::pco_dwd.dim_platform_store::pco_dwd.v_src_amazon_listing_mapped::source_store_id.odoo_store_id",
+        "rel::pco_dwd.dwd_prod_amazon_listing_di::pco_dwd.v_src_amazon_listing_mapped::listing_key.listing_key"
+      ]
+    },
+    {
+      "bi_id": "pco_dws.v_sa_ir_sales_enriched",
+      "technical_type": "VIEW",
+      "direct_source_entity_ids": [
+        "pco_dwd.dim_platform_store",
+        "pco_dws.dws_sa_ir_sales_1d"
+      ],
+      "terminal_source_entity_ids": [
+        "pco_dwd.dim_platform_store",
+        "pco_dws.dws_sa_ir_sales_1d"
+      ],
+      "upstream_view_ids": [],
+      "source_entity_ids": [
+        "pco_dwd.dim_platform_store",
+        "pco_dws.dws_sa_ir_sales_1d"
+      ],
+      "relationship_ids": [
+        "rel::pco_dwd.dim_platform_store::pco_dws.dws_sa_ir_sales_1d::store_key.store_key"
+      ]
+    },
+    {
+      "bi_id": "pco_dws.v_sa_sku_sales_enriched",
+      "technical_type": "VIEW",
+      "direct_source_entity_ids": [
+        "pco_dwd.dim_platform_listing",
+        "pco_dwd.dim_platform_store",
+        "pco_dws.dws_sa_sku_sales_1d"
+      ],
+      "terminal_source_entity_ids": [
+        "pco_dwd.dim_amazon_store_mapping",
+        "pco_dwd.dim_platform_listing",
+        "pco_dwd.dim_platform_store",
+        "pco_dwd.dwd_prod_amazon_listing_di",
+        "pco_dws.dws_sa_sku_sales_1d"
+      ],
+      "upstream_view_ids": [
+        "pco_dwd.v_src_amazon_listing_mapped"
+      ],
+      "source_entity_ids": [
+        "pco_dwd.dim_amazon_store_mapping",
+        "pco_dwd.dim_platform_listing",
+        "pco_dwd.dim_platform_store",
+        "pco_dwd.dwd_prod_amazon_listing_di",
+        "pco_dws.dws_sa_sku_sales_1d"
+      ],
+      "relationship_ids": [
+        "rel::pco_dwd.dim_amazon_store_mapping::pco_dwd.dwd_prod_amazon_listing_di::marketplace_id.marketplace_id|platform_code.platform_code|source_store_id.source_store_id",
+        "rel::pco_dwd.dim_platform_listing::pco_dws.dws_sa_sku_sales_1d::seller_sku.seller_sku|store_key.store_key",
+        "rel::pco_dwd.dim_platform_store::pco_dws.dws_sa_sku_sales_1d::store_key.store_key"
+      ]
+    },
+    {
+      "bi_id": "pco_dws.v_sa_store_sales_enriched",
+      "technical_type": "VIEW",
+      "direct_source_entity_ids": [
+        "pco_dwd.dim_platform_store",
+        "pco_dws.dws_sa_store_sales_1d"
+      ],
+      "terminal_source_entity_ids": [
+        "pco_dwd.dim_platform_store",
+        "pco_dws.dws_sa_store_sales_1d"
+      ],
+      "upstream_view_ids": [],
+      "source_entity_ids": [
+        "pco_dwd.dim_platform_store",
+        "pco_dws.dws_sa_store_sales_1d"
+      ],
+      "relationship_ids": [
+        "rel::pco_dwd.dim_platform_store::pco_dws.dws_sa_store_sales_1d::store_key.store_key"
+      ]
     }
   ],
   "entity_usage": [
     {
+      "entity_id": "amazon_custom_optionvalue_v3_3",
+      "direct_bi_ids": [
+        "pco_dwd.v_src_listing_relation"
+      ],
+      "transitive_bi_ids": [
+        "pco_dwd.v_src_listing_relation"
+      ]
+    },
+    {
       "entity_id": "amazon_custom_v3_3",
       "direct_bi_ids": [
-        "bi.ba_mv_profit_order_line_and_ad_info"
+        "bi.ba_mv_profit_order_line_and_ad_info",
+        "pco_dwd.v_src_listing_relation"
       ],
       "transitive_bi_ids": [
         "bi.ba_bfcm_hourly_ads_data_by_product_line",
@@ -4671,14 +5329,16 @@
         "bi.ba_mv_dm_weekly_report_by_dm",
         "bi.ba_mv_profit_order_line_and_ad_info",
         "bi.ba_pm_daily_sales_inventory_info",
-        "bi.lenovo_sales_statistics_last_week"
+        "bi.lenovo_sales_statistics_last_week",
+        "pco_dwd.v_src_listing_relation"
       ]
     },
     {
       "entity_id": "amazon_instance_ept",
       "direct_bi_ids": [
         "bi.ba_so_mp_store",
-        "bi.ba_store_commission"
+        "bi.ba_store_commission",
+        "pco_dwd.v_src_store"
       ],
       "transitive_bi_ids": [
         "bi.ba_bfcm_all_channel_daily_sales",
@@ -4703,14 +5363,25 @@
         "bi.ba_store_commission",
         "bi.correct_bundle_promotion_shipping_fee",
         "bi.lenovo_sales_statistics_last_week",
-        "bi.pm_marketplace_order_line_report_hourly"
+        "bi.pm_marketplace_order_line_report_hourly",
+        "pco_dwd.v_src_store"
+      ]
+    },
+    {
+      "entity_id": "amazon_marketplace_ept",
+      "direct_bi_ids": [
+        "pco_dwd.v_src_store"
+      ],
+      "transitive_bi_ids": [
+        "pco_dwd.v_src_store"
       ]
     },
     {
       "entity_id": "amazon_product_asin",
       "direct_bi_ids": [
         "bi.ba_report_order_line",
-        "bi.bi_pm_sku_ir_marketplace_mapping"
+        "bi.bi_pm_sku_ir_marketplace_mapping",
+        "pco_dwd.v_src_listing_candidate"
       ],
       "transitive_bi_ids": [
         "bi.ba_bfcm_all_channel_daily_sales",
@@ -4731,13 +5402,16 @@
         "bi.ba_pm_daily_sales_inventory_info",
         "bi.ba_report_order_line",
         "bi.bi_pm_sku_ir_marketplace_mapping",
-        "bi.lenovo_sales_statistics_last_week"
+        "bi.lenovo_sales_statistics_last_week",
+        "pco_dwd.v_src_listing",
+        "pco_dwd.v_src_listing_candidate"
       ]
     },
     {
       "entity_id": "amazon_product_ept",
       "direct_bi_ids": [
-        "bi.bi_pm_sku_ir_marketplace_mapping"
+        "bi.bi_pm_sku_ir_marketplace_mapping",
+        "pco_dwd.v_src_listing"
       ],
       "transitive_bi_ids": [
         "bi.ba_bfcm_all_channel_daily_sales",
@@ -4757,7 +5431,8 @@
         "bi.ba_mv_profit_order_line_and_ad_info",
         "bi.ba_pm_daily_sales_inventory_info",
         "bi.bi_pm_sku_ir_marketplace_mapping",
-        "bi.lenovo_sales_statistics_last_week"
+        "bi.lenovo_sales_statistics_last_week",
+        "pco_dwd.v_src_listing"
       ]
     },
     {
@@ -4769,7 +5444,10 @@
         "bi.ba_no_dm_ir_list",
         "bi.ba_order_line_info",
         "bi.ba_report_order_line",
-        "bi.bi_pm_sku_ir_marketplace_mapping"
+        "bi.bi_pm_sku_ir_marketplace_mapping",
+        "pco_dwd.v_src_listing_candidate",
+        "pco_dwd.v_src_listing_relation",
+        "pco_dwd.v_src_order"
       ],
       "transitive_bi_ids": [
         "bi.ba_ad_spend",
@@ -4797,7 +5475,11 @@
         "bi.ba_report_order_line",
         "bi.bi_pm_sku_ir_marketplace_mapping",
         "bi.correct_bundle_promotion_shipping_fee",
-        "bi.lenovo_sales_statistics_last_week"
+        "bi.lenovo_sales_statistics_last_week",
+        "pco_dwd.v_src_listing",
+        "pco_dwd.v_src_listing_candidate",
+        "pco_dwd.v_src_listing_relation",
+        "pco_dwd.v_src_order"
       ]
     },
     {
@@ -4807,6 +5489,15 @@
       ],
       "transitive_bi_ids": [
         "bi.ba_mv_outbound_order_return_data"
+      ]
+    },
+    {
+      "entity_id": "amazon_seller_ept",
+      "direct_bi_ids": [
+        "pco_dwd.v_src_store"
+      ],
+      "transitive_bi_ids": [
+        "pco_dwd.v_src_store"
       ]
     },
     {
@@ -5129,7 +5820,9 @@
       "direct_bi_ids": [
         "bi.ba_order_line_info",
         "bi.bi_pm_sku_ir_marketplace_mapping",
-        "bi.bundle_sku_primary_product"
+        "bi.bundle_sku_primary_product",
+        "pco_dwd.v_src_listing_relation",
+        "pco_dwd.v_src_order"
       ],
       "transitive_bi_ids": [
         "bi.ba_ad_spend",
@@ -5156,7 +5849,10 @@
         "bi.bi_pm_sku_ir_marketplace_mapping",
         "bi.bundle_sku_primary_product",
         "bi.correct_bundle_promotion_shipping_fee",
-        "bi.lenovo_sales_statistics_last_week"
+        "bi.lenovo_sales_statistics_last_week",
+        "pco_dwd.v_src_listing",
+        "pco_dwd.v_src_listing_relation",
+        "pco_dwd.v_src_order"
       ]
     },
     {
@@ -5168,7 +5864,8 @@
         "bi.ba_profit_order_line_info",
         "bi.bi_pm_sku_ir_marketplace_mapping",
         "bi.bundle_sku_primary_product",
-        "bi.correct_bundle_promotion_shipping_fee"
+        "bi.correct_bundle_promotion_shipping_fee",
+        "pco_dwd.v_src_listing_relation"
       ],
       "transitive_bi_ids": [
         "bi.ba_ad_spend",
@@ -5197,7 +5894,8 @@
         "bi.bi_pm_sku_ir_marketplace_mapping",
         "bi.bundle_sku_primary_product",
         "bi.correct_bundle_promotion_shipping_fee",
-        "bi.lenovo_sales_statistics_last_week"
+        "bi.lenovo_sales_statistics_last_week",
+        "pco_dwd.v_src_listing_relation"
       ]
     },
     {
@@ -5332,14 +6030,28 @@
       "direct_bi_ids": [
         "bi.ba_bfcm_ads_perf_rank_change_by_campaign",
         "bi.ba_bfcm_hourly_ads_data_bigevent",
+        "bi.ba_bfcm_hourly_ads_data_by_campaign",
         "bi.ba_bfcm_hourly_ads_data_by_product_line",
         "bi.ba_bfcm_hourly_ads_data_total"
       ],
       "transitive_bi_ids": [
         "bi.ba_bfcm_ads_perf_rank_change_by_campaign",
         "bi.ba_bfcm_hourly_ads_data_bigevent",
+        "bi.ba_bfcm_hourly_ads_data_by_campaign",
         "bi.ba_bfcm_hourly_ads_data_by_product_line",
-        "bi.ba_bfcm_hourly_ads_data_total"
+        "bi.ba_bfcm_hourly_ads_data_total",
+        "bi.promo_campaign_alert",
+        "bi.promo_targeting_alert"
+      ]
+    },
+    {
+      "entity_id": "datas.ads_console_targeting_report",
+      "direct_bi_ids": [
+        "bi.ba_bfcm_hourly_ads_data_by_targeting"
+      ],
+      "transitive_bi_ids": [
+        "bi.ba_bfcm_hourly_ads_data_by_targeting",
+        "bi.promo_targeting_alert"
       ]
     },
     {
@@ -5419,15 +6131,6 @@
       ]
     },
     {
-      "entity_id": "datas.pm_buybox_ir",
-      "direct_bi_ids": [
-        "bi.ba_bfcm_buybox_info_by_sku"
-      ],
-      "transitive_bi_ids": [
-        "bi.ba_bfcm_buybox_info_by_sku"
-      ]
-    },
-    {
       "entity_id": "datas.pm_origin_amazon_sku_listing_inventory_report",
       "direct_bi_ids": [
         "bi.ba_bfcm_buybox_info_by_sku",
@@ -5435,15 +6138,6 @@
       ],
       "transitive_bi_ids": [
         "bi.ba_bfcm_buybox_info_by_sku",
-        "bi.ba_bfcm_rank_info_by_asin"
-      ]
-    },
-    {
-      "entity_id": "datas.pm_rank_ir",
-      "direct_bi_ids": [
-        "bi.ba_bfcm_rank_info_by_asin"
-      ],
-      "transitive_bi_ids": [
         "bi.ba_bfcm_rank_info_by_asin"
       ]
     },
@@ -5473,7 +6167,9 @@
         "bi.ba_ad_low_efficiency_st_daily",
         "bi.ba_bfcm_ads_perf_rank_change_by_campaign",
         "bi.ba_bfcm_hourly_ads_data_bigevent",
+        "bi.ba_bfcm_hourly_ads_data_by_campaign",
         "bi.ba_bfcm_hourly_ads_data_by_product_line",
+        "bi.ba_bfcm_hourly_ads_data_by_targeting",
         "bi.ba_bfcm_hourly_ads_placement_by_portfolio",
         "bi.ba_budget_recommendation",
         "bi.ba_dm_weekly_report_by_dm",
@@ -5488,11 +6184,46 @@
         "bi.ba_ad_low_efficiency_st_daily",
         "bi.ba_bfcm_ads_perf_rank_change_by_campaign",
         "bi.ba_bfcm_hourly_ads_data_bigevent",
+        "bi.ba_bfcm_hourly_ads_data_by_campaign",
         "bi.ba_bfcm_hourly_ads_data_by_product_line",
+        "bi.ba_bfcm_hourly_ads_data_by_targeting",
         "bi.ba_bfcm_hourly_ads_placement_by_portfolio",
         "bi.ba_budget_recommendation",
         "bi.ba_dm_weekly_report_by_dm",
-        "bi.budget_usage"
+        "bi.budget_usage",
+        "bi.promo_campaign_alert",
+        "bi.promo_targeting_alert"
+      ]
+    },
+    {
+      "entity_id": "datas.promo_alert_parameters",
+      "direct_bi_ids": [
+        "bi.promo_campaign_alert",
+        "bi.promo_targeting_alert"
+      ],
+      "transitive_bi_ids": [
+        "bi.promo_campaign_alert",
+        "bi.promo_targeting_alert"
+      ]
+    },
+    {
+      "entity_id": "datas.promo_alert_rule_parameters",
+      "direct_bi_ids": [
+        "bi.promo_campaign_alert",
+        "bi.promo_targeting_alert"
+      ],
+      "transitive_bi_ids": [
+        "bi.promo_campaign_alert",
+        "bi.promo_targeting_alert"
+      ]
+    },
+    {
+      "entity_id": "datas.promo_portfolio_baseline",
+      "direct_bi_ids": [
+        "bi.promo_targeting_alert"
+      ],
+      "transitive_bi_ids": [
+        "bi.promo_targeting_alert"
       ]
     },
     {
@@ -5714,6 +6445,7 @@
         "bi.ba_bfcm_ads_perf_rank_change_by_campaign",
         "bi.ba_bfcm_daily_profit_by_sku",
         "bi.ba_bfcm_hourly_ads_data_bigevent",
+        "bi.ba_bfcm_hourly_ads_data_by_campaign",
         "bi.ba_bfcm_hourly_ads_data_by_product_line",
         "bi.ba_dm_weekly_report_by_dm",
         "bi.ba_dm_weekly_report_total",
@@ -5726,6 +6458,7 @@
         "bi.ba_bfcm_ads_perf_rank_change_by_campaign",
         "bi.ba_bfcm_daily_profit_by_sku",
         "bi.ba_bfcm_hourly_ads_data_bigevent",
+        "bi.ba_bfcm_hourly_ads_data_by_campaign",
         "bi.ba_bfcm_hourly_ads_data_by_product_line",
         "bi.ba_bfcm_hourly_ads_data_total",
         "bi.ba_bfcm_hourly_sales_by_ir",
@@ -5738,7 +6471,9 @@
         "bi.ba_mv_profit_order_line_and_ad_info",
         "bi.ba_no_dm_ir_list",
         "bi.ba_pm_daily_sales_inventory_info",
-        "bi.lenovo_sales_statistics_last_week"
+        "bi.lenovo_sales_statistics_last_week",
+        "bi.promo_campaign_alert",
+        "bi.promo_targeting_alert"
       ]
     },
     {
@@ -5828,6 +6563,27 @@
         "bi.ba_bfcm_hourly_ads_placement_by_portfolio",
         "bi.ba_budget_recommendation",
         "bi.budget_usage"
+      ]
+    },
+    {
+      "entity_id": "datas.walmart_snapshot_aditem",
+      "direct_bi_ids": [
+        "bi.ba_ad_spend_daily"
+      ],
+      "transitive_bi_ids": [
+        "bi.ba_ad_spend_daily",
+        "bi.ba_bfcm_hourly_ads_data_by_product_line",
+        "bi.ba_bfcm_hourly_ads_data_total",
+        "bi.ba_bfcm_hourly_sales_by_ir",
+        "bi.ba_bfcm_hourly_ttl_sales_by_marketplace",
+        "bi.ba_bfcm_lead_time_daily_ads_data_total",
+        "bi.ba_bfcm_unit_change_rank_by_origin_ir",
+        "bi.ba_dm_weekly_report_by_dm",
+        "bi.ba_dm_weekly_report_total",
+        "bi.ba_mv_dm_weekly_report_by_dm",
+        "bi.ba_mv_profit_order_line_and_ad_info",
+        "bi.ba_pm_daily_sales_inventory_info",
+        "bi.lenovo_sales_statistics_last_week"
       ]
     },
     {
@@ -6040,12 +6796,142 @@
       ]
     },
     {
+      "entity_id": "pco_dwd.bridge_listing_product",
+      "direct_bi_ids": [
+        "pco_dwd.vw_listing_product"
+      ],
+      "transitive_bi_ids": [
+        "pco_dwd.vw_listing_product"
+      ]
+    },
+    {
+      "entity_id": "pco_dwd.dim_amazon_store_mapping",
+      "direct_bi_ids": [
+        "pco_dwd.v_src_amazon_listing_mapped"
+      ],
+      "transitive_bi_ids": [
+        "pco_ads.v_prod_listing_health",
+        "pco_ads.v_sa_sku_sales",
+        "pco_dwd.v_src_amazon_listing_mapped",
+        "pco_dwd.v_src_listing",
+        "pco_dws.v_prod_listing_health",
+        "pco_dws.v_sa_sku_sales_enriched"
+      ]
+    },
+    {
+      "entity_id": "pco_dwd.dim_platform_listing",
+      "direct_bi_ids": [
+        "pco_dwd.vw_listing_product",
+        "pco_dws.v_prod_listing_health",
+        "pco_dws.v_sa_sku_sales_enriched"
+      ],
+      "transitive_bi_ids": [
+        "pco_ads.v_prod_listing_health",
+        "pco_ads.v_sa_sku_sales",
+        "pco_dwd.vw_listing_product",
+        "pco_dws.v_prod_listing_health",
+        "pco_dws.v_sa_sku_sales_enriched"
+      ]
+    },
+    {
+      "entity_id": "pco_dwd.dim_platform_store",
+      "direct_bi_ids": [
+        "pco_dwd.v_src_amazon_listing_mapped",
+        "pco_dws.v_prod_listing_health",
+        "pco_dws.v_sa_ir_sales_enriched",
+        "pco_dws.v_sa_sku_sales_enriched",
+        "pco_dws.v_sa_store_sales_enriched"
+      ],
+      "transitive_bi_ids": [
+        "pco_ads.v_prod_listing_health",
+        "pco_ads.v_sa_ir_sales",
+        "pco_ads.v_sa_sku_sales",
+        "pco_ads.v_sa_store_sales",
+        "pco_dwd.v_src_amazon_listing_mapped",
+        "pco_dwd.v_src_listing",
+        "pco_dws.v_prod_listing_health",
+        "pco_dws.v_sa_ir_sales_enriched",
+        "pco_dws.v_sa_sku_sales_enriched",
+        "pco_dws.v_sa_store_sales_enriched"
+      ]
+    },
+    {
+      "entity_id": "pco_dwd.dim_product",
+      "direct_bi_ids": [
+        "pco_dwd.vw_listing_product"
+      ],
+      "transitive_bi_ids": [
+        "pco_dwd.vw_listing_product"
+      ]
+    },
+    {
+      "entity_id": "pco_dwd.dwd_prod_amazon_listing_di",
+      "direct_bi_ids": [
+        "pco_dwd.v_src_amazon_listing_mapped",
+        "pco_dws.v_prod_listing_health"
+      ],
+      "transitive_bi_ids": [
+        "pco_ads.v_prod_listing_health",
+        "pco_ads.v_sa_sku_sales",
+        "pco_dwd.v_src_amazon_listing_mapped",
+        "pco_dwd.v_src_listing",
+        "pco_dws.v_prod_listing_health",
+        "pco_dws.v_sa_sku_sales_enriched"
+      ]
+    },
+    {
+      "entity_id": "pco_dwd.v_src_amazon_listing_mapped",
+      "direct_bi_ids": [],
+      "transitive_bi_ids": [
+        "pco_ads.v_prod_listing_health",
+        "pco_dws.v_prod_listing_health"
+      ]
+    },
+    {
+      "entity_id": "pco_dwd.v_src_order",
+      "direct_bi_ids": [],
+      "transitive_bi_ids": [
+        "pco_dwd.v_src_listing_relation"
+      ]
+    },
+    {
+      "entity_id": "pco_dws.dws_sa_ir_sales_1d",
+      "direct_bi_ids": [
+        "pco_dws.v_sa_ir_sales_enriched"
+      ],
+      "transitive_bi_ids": [
+        "pco_ads.v_sa_ir_sales",
+        "pco_dws.v_sa_ir_sales_enriched"
+      ]
+    },
+    {
+      "entity_id": "pco_dws.dws_sa_sku_sales_1d",
+      "direct_bi_ids": [
+        "pco_dws.v_sa_sku_sales_enriched"
+      ],
+      "transitive_bi_ids": [
+        "pco_ads.v_sa_sku_sales",
+        "pco_dws.v_sa_sku_sales_enriched"
+      ]
+    },
+    {
+      "entity_id": "pco_dws.dws_sa_store_sales_1d",
+      "direct_bi_ids": [
+        "pco_dws.v_sa_store_sales_enriched"
+      ],
+      "transitive_bi_ids": [
+        "pco_ads.v_sa_store_sales",
+        "pco_dws.v_sa_store_sales_enriched"
+      ]
+    },
+    {
       "entity_id": "product_attribute",
       "direct_bi_ids": [
         "bi.ba_product_attribute_info",
         "bi.ba_warranty_warehouse_sn_stock",
         "bi.lenovo_sales_statistics_last_week",
-        "datas.v_pm_product_line_mapping_system_source"
+        "datas.v_pm_product_line_mapping_system_source",
+        "pco_dwd.v_src_product_attribute"
       ],
       "transitive_bi_ids": [
         "bi.ba_bfcm_all_channel_daily_sales",
@@ -6069,7 +6955,8 @@
         "bi.ba_product_attribute_info",
         "bi.ba_warranty_warehouse_sn_stock",
         "bi.lenovo_sales_statistics_last_week",
-        "datas.v_pm_product_line_mapping_system_source"
+        "datas.v_pm_product_line_mapping_system_source",
+        "pco_dwd.v_src_product_attribute"
       ]
     },
     {
@@ -6078,7 +6965,8 @@
         "bi.ba_product_attribute_info",
         "bi.ba_warranty_warehouse_sn_stock",
         "bi.lenovo_sales_statistics_last_week",
-        "datas.v_pm_product_line_mapping_system_source"
+        "datas.v_pm_product_line_mapping_system_source",
+        "pco_dwd.v_src_product_attribute"
       ],
       "transitive_bi_ids": [
         "bi.ba_bfcm_all_channel_daily_sales",
@@ -6102,7 +6990,8 @@
         "bi.ba_product_attribute_info",
         "bi.ba_warranty_warehouse_sn_stock",
         "bi.lenovo_sales_statistics_last_week",
-        "datas.v_pm_product_line_mapping_system_source"
+        "datas.v_pm_product_line_mapping_system_source",
+        "pco_dwd.v_src_product_attribute"
       ]
     },
     {
@@ -6111,7 +7000,8 @@
         "bi.ba_product_attribute_info",
         "bi.ba_warranty_warehouse_sn_stock",
         "bi.lenovo_sales_statistics_last_week",
-        "datas.v_pm_product_line_mapping_system_source"
+        "datas.v_pm_product_line_mapping_system_source",
+        "pco_dwd.v_src_product_attribute"
       ],
       "transitive_bi_ids": [
         "bi.ba_bfcm_all_channel_daily_sales",
@@ -6135,7 +7025,8 @@
         "bi.ba_product_attribute_info",
         "bi.ba_warranty_warehouse_sn_stock",
         "bi.lenovo_sales_statistics_last_week",
-        "datas.v_pm_product_line_mapping_system_source"
+        "datas.v_pm_product_line_mapping_system_source",
+        "pco_dwd.v_src_product_attribute"
       ]
     },
     {
@@ -6144,7 +7035,8 @@
         "bi.ba_product_attribute_info",
         "bi.ba_warranty_warehouse_sn_stock",
         "bi.lenovo_sales_statistics_last_week",
-        "datas.v_pm_product_line_mapping_system_source"
+        "datas.v_pm_product_line_mapping_system_source",
+        "pco_dwd.v_src_product_attribute"
       ],
       "transitive_bi_ids": [
         "bi.ba_bfcm_all_channel_daily_sales",
@@ -6168,7 +7060,8 @@
         "bi.ba_product_attribute_info",
         "bi.ba_warranty_warehouse_sn_stock",
         "bi.lenovo_sales_statistics_last_week",
-        "datas.v_pm_product_line_mapping_system_source"
+        "datas.v_pm_product_line_mapping_system_source",
+        "pco_dwd.v_src_product_attribute"
       ]
     },
     {
@@ -6183,7 +7076,8 @@
         "bi.ba_warranty_warehouse_sn_stock",
         "bi.ba_warranty_warehouse_sn_stock_v2",
         "bi.ba_warranty_warehouse_stock_move_history",
-        "bi.ba_warranty_warehouse_stock_move_history_v2"
+        "bi.ba_warranty_warehouse_stock_move_history_v2",
+        "pco_dwd.v_src_product"
       ],
       "transitive_bi_ids": [
         "bi.ba_bfcm_all_channel_daily_sales",
@@ -6218,7 +7112,8 @@
         "bi.ba_warranty_warehouse_stock_move_history",
         "bi.ba_warranty_warehouse_stock_move_history_v2",
         "bi.correct_bundle_promotion_shipping_fee",
-        "bi.lenovo_sales_statistics_last_week"
+        "bi.lenovo_sales_statistics_last_week",
+        "pco_dwd.v_src_product"
       ]
     },
     {
@@ -6237,7 +7132,8 @@
         "bi.ba_warranty_warehouse_sn_stock_v2",
         "bi.ba_warranty_warehouse_stock_move_history",
         "bi.ba_warranty_warehouse_stock_move_history_v2",
-        "datas.v_pm_product_line_mapping_system_source"
+        "datas.v_pm_product_line_mapping_system_source",
+        "pco_dwd.v_src_product"
       ],
       "transitive_bi_ids": [
         "bi.ba_bfcm_all_channel_daily_sales",
@@ -6275,7 +7171,8 @@
         "bi.ba_warranty_warehouse_stock_move_history_v2",
         "bi.correct_bundle_promotion_shipping_fee",
         "bi.lenovo_sales_statistics_last_week",
-        "datas.v_pm_product_line_mapping_system_source"
+        "datas.v_pm_product_line_mapping_system_source",
+        "pco_dwd.v_src_product"
       ]
     },
     {
@@ -6305,7 +7202,9 @@
         "bi.ba_warranty_warehouse_stock_move_history_v2",
         "bi.bi_pm_sku_ir_marketplace_mapping",
         "bi.bundle_sku_primary_product",
-        "datas.v_pm_product_line_mapping_system_source"
+        "datas.v_pm_product_line_mapping_system_source",
+        "pco_dwd.v_src_product",
+        "pco_dwd.v_src_product_attribute"
       ],
       "transitive_bi_ids": [
         "bi.ba_ad_spend",
@@ -6351,7 +7250,9 @@
         "bi.bundle_sku_primary_product",
         "bi.correct_bundle_promotion_shipping_fee",
         "bi.lenovo_sales_statistics_last_week",
-        "datas.v_pm_product_line_mapping_system_source"
+        "datas.v_pm_product_line_mapping_system_source",
+        "pco_dwd.v_src_product",
+        "pco_dwd.v_src_product_attribute"
       ]
     },
     {
@@ -6376,7 +7277,8 @@
         "bi.ba_warranty_warehouse_stock_move_history_v2",
         "bi.bi_pm_sku_ir_marketplace_mapping",
         "bi.lenovo_sales_statistics_last_week",
-        "datas.v_pm_product_line_mapping_system_source"
+        "datas.v_pm_product_line_mapping_system_source",
+        "pco_dwd.v_src_product"
       ],
       "transitive_bi_ids": [
         "bi.ba_bfcm_all_channel_daily_sales",
@@ -6417,7 +7319,8 @@
         "bi.bi_pm_sku_ir_marketplace_mapping",
         "bi.correct_bundle_promotion_shipping_fee",
         "bi.lenovo_sales_statistics_last_week",
-        "datas.v_pm_product_line_mapping_system_source"
+        "datas.v_pm_product_line_mapping_system_source",
+        "pco_dwd.v_src_product"
       ]
     },
     {
@@ -6493,10 +7396,12 @@
     {
       "entity_id": "res_country",
       "direct_bi_ids": [
-        "bi.ba_report_order_line"
+        "bi.ba_report_order_line",
+        "pco_dwd.v_src_store"
       ],
       "transitive_bi_ids": [
-        "bi.ba_report_order_line"
+        "bi.ba_report_order_line",
+        "pco_dwd.v_src_store"
       ]
     },
     {
@@ -6506,6 +7411,19 @@
       ],
       "transitive_bi_ids": [
         "bi.ba_report_order_line"
+      ]
+    },
+    {
+      "entity_id": "res_currency",
+      "direct_bi_ids": [
+        "pco_dwd.v_src_order",
+        "pco_dwd.v_src_store"
+      ],
+      "transitive_bi_ids": [
+        "pco_dwd.v_src_listing",
+        "pco_dwd.v_src_listing_relation",
+        "pco_dwd.v_src_order",
+        "pco_dwd.v_src_store"
       ]
     },
     {
@@ -6611,7 +7529,8 @@
         "bi.ba_report_order_line",
         "bi.ba_sale_purchased",
         "bi.ba_ship_invoice_tracking_without_order",
-        "bi.ba_so_mp_store"
+        "bi.ba_so_mp_store",
+        "pco_dwd.v_src_order"
       ],
       "transitive_bi_ids": [
         "bi.ba_bfcm_daily_profit_by_sku",
@@ -6639,7 +7558,10 @@
         "bi.ba_ship_invoice_tracking_without_order",
         "bi.ba_so_mp_store",
         "bi.correct_bundle_promotion_shipping_fee",
-        "bi.lenovo_sales_statistics_last_week"
+        "bi.lenovo_sales_statistics_last_week",
+        "pco_dwd.v_src_listing",
+        "pco_dwd.v_src_listing_relation",
+        "pco_dwd.v_src_order"
       ]
     },
     {
@@ -6653,7 +7575,8 @@
         "bi.ba_order_line_tob_rc_info",
         "bi.ba_overstock_product_info",
         "bi.ba_report_order_line",
-        "bi.ba_sale_purchased"
+        "bi.ba_sale_purchased",
+        "pco_dwd.v_src_order"
       ],
       "transitive_bi_ids": [
         "bi.ba_bfcm_daily_profit_by_sku",
@@ -6678,7 +7601,10 @@
         "bi.ba_report_order_line",
         "bi.ba_sale_purchased",
         "bi.correct_bundle_promotion_shipping_fee",
-        "bi.lenovo_sales_statistics_last_week"
+        "bi.lenovo_sales_statistics_last_week",
+        "pco_dwd.v_src_listing",
+        "pco_dwd.v_src_listing_relation",
+        "pco_dwd.v_src_order"
       ]
     },
     {
@@ -6719,7 +7645,8 @@
       "direct_bi_ids": [
         "bi.ba_mv_abnormal_tracking_status_order",
         "bi.ba_order_line_shipping_cost",
-        "bi.ba_order_line_shipping_cost_organized"
+        "bi.ba_order_line_shipping_cost_organized",
+        "pco_dwd.v_src_settlement"
       ],
       "transitive_bi_ids": [
         "bi.ba_bfcm_hourly_ads_data_by_product_line",
@@ -6739,7 +7666,8 @@
         "bi.ba_pm_daily_sales_inventory_info",
         "bi.ba_profit_order_line_info",
         "bi.correct_bundle_promotion_shipping_fee",
-        "bi.lenovo_sales_statistics_last_week"
+        "bi.lenovo_sales_statistics_last_week",
+        "pco_dwd.v_src_settlement"
       ]
     },
     {
@@ -6813,10 +7741,12 @@
     {
       "entity_id": "stock_warehouse",
       "direct_bi_ids": [
-        "bi.ba_mv_abnormal_tracking_status_order"
+        "bi.ba_mv_abnormal_tracking_status_order",
+        "pco_dwd.v_src_warehouse"
       ],
       "transitive_bi_ids": [
-        "bi.ba_mv_abnormal_tracking_status_order"
+        "bi.ba_mv_abnormal_tracking_status_order",
+        "pco_dwd.v_src_warehouse"
       ]
     },
     {
@@ -6854,9 +7784,11 @@
     {
       "entity_id": "walmart_sku",
       "direct_bi_ids": [
+        "bi.ba_ad_spend_daily",
         "bi.pm_marketplace_order_line_report_hourly"
       ],
       "transitive_bi_ids": [
+        "bi.ba_ad_spend_daily",
         "bi.ba_bfcm_all_channel_daily_sales",
         "bi.ba_bfcm_daily_accu_sales_by_sku",
         "bi.ba_bfcm_daily_profit_by_sku",
@@ -6866,6 +7798,12 @@
         "bi.ba_bfcm_hourly_ttl_sales_by_marketplace",
         "bi.ba_bfcm_lead_time_daily_ads_data_total",
         "bi.ba_bfcm_unit_change_rank_by_origin_ir",
+        "bi.ba_dm_weekly_report_by_dm",
+        "bi.ba_dm_weekly_report_total",
+        "bi.ba_mv_dm_weekly_report_by_dm",
+        "bi.ba_mv_profit_order_line_and_ad_info",
+        "bi.ba_pm_daily_sales_inventory_info",
+        "bi.lenovo_sales_statistics_last_week",
         "bi.pm_marketplace_order_line_report_hourly"
       ]
     }
@@ -6885,7 +7823,8 @@
         "bi.ba_mv_dm_weekly_report_by_dm",
         "bi.ba_mv_profit_order_line_and_ad_info",
         "bi.ba_pm_daily_sales_inventory_info",
-        "bi.lenovo_sales_statistics_last_week"
+        "bi.lenovo_sales_statistics_last_week",
+        "pco_dwd.v_src_listing_relation"
       ]
     },
     {
@@ -6903,6 +7842,18 @@
         "bi.ba_mv_profit_order_line_and_ad_info",
         "bi.ba_pm_daily_sales_inventory_info",
         "bi.lenovo_sales_statistics_last_week"
+      ]
+    },
+    {
+      "relationship_id": "rel::amazon_instance_ept::amazon_marketplace_ept::marketplace_id.id",
+      "bi_ids": [
+        "pco_dwd.v_src_store"
+      ]
+    },
+    {
+      "relationship_id": "rel::amazon_instance_ept::amazon_seller_ept::seller_id.id",
+      "bi_ids": [
+        "pco_dwd.v_src_store"
       ]
     },
     {
@@ -6930,6 +7881,18 @@
       ]
     },
     {
+      "relationship_id": "rel::amazon_marketplace_ept::res_country::country_id.id",
+      "bi_ids": [
+        "pco_dwd.v_src_store"
+      ]
+    },
+    {
+      "relationship_id": "rel::amazon_marketplace_ept::res_currency::currency_id.id",
+      "bi_ids": [
+        "pco_dwd.v_src_store"
+      ]
+    },
+    {
       "relationship_id": "rel::amazon_product_asin::amazon_product_sku::id.product_asin_id",
       "bi_ids": [
         "bi.ba_bfcm_all_channel_daily_sales",
@@ -6950,7 +7913,9 @@
         "bi.ba_pm_daily_sales_inventory_info",
         "bi.ba_report_order_line",
         "bi.bi_pm_sku_ir_marketplace_mapping",
-        "bi.lenovo_sales_statistics_last_week"
+        "bi.lenovo_sales_statistics_last_week",
+        "pco_dwd.v_src_listing",
+        "pco_dwd.v_src_listing_candidate"
       ]
     },
     {
@@ -7060,7 +8025,10 @@
         "bi.ba_profit_order_line_info",
         "bi.ba_report_order_line",
         "bi.correct_bundle_promotion_shipping_fee",
-        "bi.lenovo_sales_statistics_last_week"
+        "bi.lenovo_sales_statistics_last_week",
+        "pco_dwd.v_src_listing",
+        "pco_dwd.v_src_listing_relation",
+        "pco_dwd.v_src_order"
       ]
     },
     {
@@ -7430,7 +8398,14 @@
         "bi.bi_pm_sku_ir_marketplace_mapping",
         "bi.bundle_sku_primary_product",
         "bi.correct_bundle_promotion_shipping_fee",
-        "bi.lenovo_sales_statistics_last_week"
+        "bi.lenovo_sales_statistics_last_week",
+        "pco_dwd.v_src_listing_relation"
+      ]
+    },
+    {
+      "relationship_id": "rel::cwzy_bundle_sku::pco_dwd.v_src_order::id.bundle_sku_id|name.seller_sku",
+      "bi_ids": [
+        "pco_dwd.v_src_listing_relation"
       ]
     },
     {
@@ -7451,7 +8426,10 @@
         "bi.ba_pm_daily_sales_inventory_info",
         "bi.ba_profit_order_line_info",
         "bi.correct_bundle_promotion_shipping_fee",
-        "bi.lenovo_sales_statistics_last_week"
+        "bi.lenovo_sales_statistics_last_week",
+        "pco_dwd.v_src_listing",
+        "pco_dwd.v_src_listing_relation",
+        "pco_dwd.v_src_order"
       ]
     },
     {
@@ -7566,7 +8544,17 @@
       "bi_ids": [
         "bi.ba_bfcm_ads_perf_rank_change_by_campaign",
         "bi.ba_bfcm_hourly_ads_data_bigevent",
-        "bi.ba_bfcm_hourly_ads_data_by_product_line"
+        "bi.ba_bfcm_hourly_ads_data_by_campaign",
+        "bi.ba_bfcm_hourly_ads_data_by_product_line",
+        "bi.promo_campaign_alert",
+        "bi.promo_targeting_alert"
+      ]
+    },
+    {
+      "relationship_id": "rel::datas.ads_console_targeting_report::datas.portfolio_id_name::portfolioId.portfolio_id",
+      "bi_ids": [
+        "bi.ba_bfcm_hourly_ads_data_by_targeting",
+        "bi.promo_targeting_alert"
       ]
     },
     {
@@ -7623,8 +8611,11 @@
       "bi_ids": [
         "bi.ba_bfcm_ads_perf_rank_change_by_campaign",
         "bi.ba_bfcm_hourly_ads_data_bigevent",
+        "bi.ba_bfcm_hourly_ads_data_by_campaign",
         "bi.ba_bfcm_hourly_ads_data_by_product_line",
-        "bi.ba_dm_weekly_report_by_dm"
+        "bi.ba_dm_weekly_report_by_dm",
+        "bi.promo_campaign_alert",
+        "bi.promo_targeting_alert"
       ]
     },
     {
@@ -7643,6 +8634,13 @@
         "bi.ba_bfcm_hourly_ads_placement_by_portfolio",
         "bi.ba_budget_recommendation",
         "bi.budget_usage"
+      ]
+    },
+    {
+      "relationship_id": "rel::datas.promo_alert_parameters::datas.promo_alert_rule_parameters::promo_code.promo_code",
+      "bi_ids": [
+        "bi.promo_campaign_alert",
+        "bi.promo_targeting_alert"
       ]
     },
     {
@@ -7888,6 +8886,71 @@
       ]
     },
     {
+      "relationship_id": "rel::pco_dwd.bridge_listing_product::pco_dwd.dim_platform_listing::listing_key.listing_key",
+      "bi_ids": [
+        "pco_dwd.vw_listing_product"
+      ]
+    },
+    {
+      "relationship_id": "rel::pco_dwd.bridge_listing_product::pco_dwd.dim_product::product_key.product_key",
+      "bi_ids": [
+        "pco_dwd.vw_listing_product"
+      ]
+    },
+    {
+      "relationship_id": "rel::pco_dwd.dim_amazon_store_mapping::pco_dwd.dwd_prod_amazon_listing_di::marketplace_id.marketplace_id|platform_code.platform_code|source_store_id.source_store_id",
+      "bi_ids": [
+        "pco_ads.v_prod_listing_health",
+        "pco_ads.v_sa_sku_sales",
+        "pco_dwd.v_src_amazon_listing_mapped",
+        "pco_dwd.v_src_listing",
+        "pco_dws.v_prod_listing_health",
+        "pco_dws.v_sa_sku_sales_enriched"
+      ]
+    },
+    {
+      "relationship_id": "rel::pco_dwd.dim_platform_listing::pco_dws.dws_sa_sku_sales_1d::seller_sku.seller_sku|store_key.store_key",
+      "bi_ids": [
+        "pco_ads.v_sa_sku_sales",
+        "pco_dws.v_sa_sku_sales_enriched"
+      ]
+    },
+    {
+      "relationship_id": "rel::pco_dwd.dim_platform_store::pco_dwd.v_src_amazon_listing_mapped::source_store_id.odoo_store_id",
+      "bi_ids": [
+        "pco_ads.v_prod_listing_health",
+        "pco_dws.v_prod_listing_health"
+      ]
+    },
+    {
+      "relationship_id": "rel::pco_dwd.dim_platform_store::pco_dws.dws_sa_ir_sales_1d::store_key.store_key",
+      "bi_ids": [
+        "pco_ads.v_sa_ir_sales",
+        "pco_dws.v_sa_ir_sales_enriched"
+      ]
+    },
+    {
+      "relationship_id": "rel::pco_dwd.dim_platform_store::pco_dws.dws_sa_sku_sales_1d::store_key.store_key",
+      "bi_ids": [
+        "pco_ads.v_sa_sku_sales",
+        "pco_dws.v_sa_sku_sales_enriched"
+      ]
+    },
+    {
+      "relationship_id": "rel::pco_dwd.dim_platform_store::pco_dws.dws_sa_store_sales_1d::store_key.store_key",
+      "bi_ids": [
+        "pco_ads.v_sa_store_sales",
+        "pco_dws.v_sa_store_sales_enriched"
+      ]
+    },
+    {
+      "relationship_id": "rel::pco_dwd.dwd_prod_amazon_listing_di::pco_dwd.v_src_amazon_listing_mapped::listing_key.listing_key",
+      "bi_ids": [
+        "pco_ads.v_prod_listing_health",
+        "pco_dws.v_prod_listing_health"
+      ]
+    },
+    {
       "relationship_id": "rel::product_attribute::product_attribute_line::id.attribute_id",
       "bi_ids": [
         "bi.ba_bfcm_all_channel_daily_sales",
@@ -7911,7 +8974,8 @@
         "bi.ba_product_attribute_info",
         "bi.ba_warranty_warehouse_sn_stock",
         "bi.lenovo_sales_statistics_last_week",
-        "datas.v_pm_product_line_mapping_system_source"
+        "datas.v_pm_product_line_mapping_system_source",
+        "pco_dwd.v_src_product_attribute"
       ]
     },
     {
@@ -7938,7 +9002,14 @@
         "bi.ba_product_attribute_info",
         "bi.ba_warranty_warehouse_sn_stock",
         "bi.lenovo_sales_statistics_last_week",
-        "datas.v_pm_product_line_mapping_system_source"
+        "datas.v_pm_product_line_mapping_system_source",
+        "pco_dwd.v_src_product_attribute"
+      ]
+    },
+    {
+      "relationship_id": "rel::product_attribute_line::product_product::product_tmpl_id.product_tmpl_id",
+      "bi_ids": [
+        "pco_dwd.v_src_product_attribute"
       ]
     },
     {
@@ -8022,7 +9093,8 @@
         "bi.ba_warranty_warehouse_stock_move_history",
         "bi.ba_warranty_warehouse_stock_move_history_v2",
         "bi.correct_bundle_promotion_shipping_fee",
-        "bi.lenovo_sales_statistics_last_week"
+        "bi.lenovo_sales_statistics_last_week",
+        "pco_dwd.v_src_product"
       ]
     },
     {
@@ -8097,7 +9169,8 @@
         "bi.bi_pm_sku_ir_marketplace_mapping",
         "bi.correct_bundle_promotion_shipping_fee",
         "bi.lenovo_sales_statistics_last_week",
-        "datas.v_pm_product_line_mapping_system_source"
+        "datas.v_pm_product_line_mapping_system_source",
+        "pco_dwd.v_src_product"
       ]
     },
     {
@@ -8188,6 +9261,14 @@
       ]
     },
     {
+      "relationship_id": "rel::res_currency::sale_order_line::id.currency_id",
+      "bi_ids": [
+        "pco_dwd.v_src_listing",
+        "pco_dwd.v_src_listing_relation",
+        "pco_dwd.v_src_order"
+      ]
+    },
+    {
       "relationship_id": "rel::res_partner::sale_order::id.partner_shipping_id",
       "bi_ids": [
         "bi.ba_report_order_line"
@@ -8256,7 +9337,10 @@
         "bi.ba_report_order_line",
         "bi.ba_sale_purchased",
         "bi.correct_bundle_promotion_shipping_fee",
-        "bi.lenovo_sales_statistics_last_week"
+        "bi.lenovo_sales_statistics_last_week",
+        "pco_dwd.v_src_listing",
+        "pco_dwd.v_src_listing_relation",
+        "pco_dwd.v_src_order"
       ]
     },
     {
@@ -8376,8 +9460,8 @@
     }
   ],
   "diagnostics": {
-    "bi_count": 62,
-    "entity_with_bi_usage_count": 98,
-    "relationship_with_bi_usage_count": 113
+    "bi_count": 85,
+    "entity_with_bi_usage_count": 116,
+    "relationship_with_bi_usage_count": 131
   }
 }
