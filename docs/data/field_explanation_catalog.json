@@ -112,7 +112,7 @@
         "result_overview": "最终形成当前字段 bi.ba_ad_spend.bundle_sku_id。现有内部文档尚未说明它在业务报表中的完整口径。",
         "source_overview": "最初来自绑定销售主产品与配件配置中的bundle_sku_id。"
       },
-      "lineage_hash": "34c4d992b81f37faf27606ebd60bd927489100a072cc96a5e882c611ed301e2f",
+      "lineage_hash": "cc37f53b6c9df9be8829ccfed60a27f396ab1e613dbe2ea3e2e09d0571ff121f",
       "object_id": "bi.ba_ad_spend",
       "path_count": 1
     },
@@ -146,7 +146,7 @@
         "result_overview": "最终形成当前字段 bi.ba_ad_spend.ir。现有内部文档尚未说明它在业务报表中的完整口径。",
         "source_overview": "最初来自绑定销售主产品与配件配置中的default_code；product_product中的default_code。"
       },
-      "lineage_hash": "d48cb845f99093b79e818a4989586983d3101aff6867989a5b658cbe869ee16e",
+      "lineage_hash": "464c59d60bf6165cbb25a2f5839d61fcea77311745af6f21fe31ea89a73838cc",
       "object_id": "bi.ba_ad_spend",
       "path_count": 2
     },
@@ -185,7 +185,7 @@
         "result_overview": "最终形成当前字段 bi.ba_ad_spend.main_ir。现有内部文档尚未说明它在业务报表中的完整口径。",
         "source_overview": "最初来自product_product中的default_code。"
       },
-      "lineage_hash": "3189c5015804e81ea9d9b3c15d4575341ff1eb7406ae16418c6c447a0d4da725",
+      "lineage_hash": "8a81f24e874efc0fab22283cf3d07a78e19fdc849ab77bf40207e05c3ba91d12",
       "object_id": "bi.ba_ad_spend",
       "path_count": 4
     },
@@ -296,11 +296,11 @@
         "branch_differences": [],
         "key_processing": [],
         "result_overview": "最终形成当前字段 bi.ba_ad_spend_daily.ad_date。现有内部文档尚未说明它在业务报表中的完整口径。",
-        "source_overview": "最初来自Newegg 广告报表中的date；Amazon Sponsored Display 广告商品报表中的date；Amazon Sponsored Display 商品广告报表中的date；Amazon Sponsored Products 广告报表中的date。"
+        "source_overview": "最初来自Newegg 广告报表中的date；Amazon Sponsored Display 广告商品报表中的date；Amazon Sponsored Display 商品广告报表中的date；Amazon Sponsored Products 广告报表中的date；datas.walmart_snapshot_aditem中的report_date。"
       },
-      "lineage_hash": "5548b7e9ae2a987dcc2f4b28171dda08147da80b582d9a45905f08a4c7028a41",
+      "lineage_hash": "a2472f63993d93cac4e1ed75cd8ee2ceb56d19e1d8a6d6ee71b328da75488637",
       "object_id": "bi.ba_ad_spend_daily",
-      "path_count": 4
+      "path_count": 5
     },
     {
       "business_explanation": {
@@ -365,11 +365,11 @@
           }
         ],
         "result_overview": "最终在 bi.ba_ad_spend_daily 中形成 ad_spend：当前字段表示商品和日期粒度的日广告花费，用于 Profit with Ads、Profit with Ads & Ship 和 TACOS。",
-        "source_overview": "最初来自Newegg 广告报表中的广告花费；Amazon Sponsored Display 广告商品报表中的广告花费；Amazon Sponsored Display 商品广告报表中的广告花费；Amazon Sponsored Products 广告报表中的广告花费。"
+        "source_overview": "最初来自Newegg 广告报表中的广告花费；Amazon Sponsored Display 广告商品报表中的广告花费；Amazon Sponsored Display 商品广告报表中的广告花费；Amazon Sponsored Products 广告报表中的广告花费；datas.walmart_snapshot_aditem中的ad_spend。"
       },
-      "lineage_hash": "a636fc82e312babc876697f28ecf27aa913ee6a6a551e8a2b991ceb7d075f12e",
+      "lineage_hash": "bdaf569144edb5509d24fd25d27bb6456f9512505483d9d996e65a0e4c32c8c4",
       "object_id": "bi.ba_ad_spend_daily",
-      "path_count": 4
+      "path_count": 5
     },
     {
       "business_explanation": {
@@ -401,7 +401,7 @@
         "result_overview": "最终形成当前字段 bi.ba_ad_spend_daily.bundle_sku_id。现有内部文档尚未说明它在业务报表中的完整口径。",
         "source_overview": "最初来自绑定销售主产品与配件配置中的bundle_sku_id。"
       },
-      "lineage_hash": "45e4f79af05774c331a442236221e0c77a1be3d7cb70b150580923422fc525ba",
+      "lineage_hash": "7a75caad837ceb5c7658abf8dfb0448f37c6306453dcb0bc0454c57770964e03",
       "object_id": "bi.ba_ad_spend_daily",
       "path_count": 1
     },
@@ -435,7 +435,7 @@
         "result_overview": "最终形成当前字段 bi.ba_ad_spend_daily.ir。现有内部文档尚未说明它在业务报表中的完整口径。",
         "source_overview": "最初来自绑定销售主产品与配件配置中的default_code；product_product中的default_code。"
       },
-      "lineage_hash": "b14104814bd1f44e556bf20bb3fcb2adf1a60436d3f0994c1006f80ba2344eb7",
+      "lineage_hash": "a585ff1d5320f70b32b816503a7d39391400d52e88eb407911d03dd7d36ce49e",
       "object_id": "bi.ba_ad_spend_daily",
       "path_count": 2
     },
@@ -474,7 +474,7 @@
         "result_overview": "最终形成当前字段 bi.ba_ad_spend_daily.main_ir。现有内部文档尚未说明它在业务报表中的完整口径。",
         "source_overview": "最初来自product_product中的default_code。"
       },
-      "lineage_hash": "104353676eec888a567c7c47337d7eb1f62159d7aa448c19292a8d1ac21e7bd9",
+      "lineage_hash": "a7902f645237181c8f5aaa5f18ab489417eb8398b0ce5050183521e7b85fc000",
       "object_id": "bi.ba_ad_spend_daily",
       "path_count": 4
     },
@@ -505,7 +505,8 @@
       "formation_summary": {
         "branch_differences": [
           "第一类业务记录、第三类业务记录、第二类业务记录：查询直接写入固定值 Amazon，业务用途待确认。",
-          "第四类业务记录：查询直接写入固定值 Newegg，业务用途待确认。"
+          "第四类业务记录：查询直接写入固定值 Newegg，业务用途待确认。",
+          "branch_5：查询直接写入固定值 Walmart，业务用途待确认。"
         ],
         "key_processing": [
           {
@@ -514,11 +515,11 @@
           }
         ],
         "result_overview": "最终形成当前字段 bi.ba_ad_spend_daily.market_place。现有内部文档尚未说明它在业务报表中的完整口径。",
-        "source_overview": "没有可继续追溯的业务源字段；当前值来自固定填充 Amazon, Newegg。"
+        "source_overview": "没有可继续追溯的业务源字段；当前值来自固定填充 Amazon, Newegg, Walmart。"
       },
-      "lineage_hash": "0085c4bd61431da49bfdc15cf88e1d7b016cebd0f7ff2199a4035799d5256bf3",
+      "lineage_hash": "a10ecc7daef1f05c39d2a27ebfb0dde0636bc97dcfeef4e5b379cd1b5816f338",
       "object_id": "bi.ba_ad_spend_daily",
-      "path_count": 4
+      "path_count": 5
     },
     {
       "business_explanation": {
@@ -549,7 +550,8 @@
           "第二类业务记录：保留来自 Amazon Sponsored Display 商品广告报表 的业务值。",
           "第三类业务记录：保留来自 Amazon Sponsored Display 广告商品报表 的业务值。",
           "第一类业务记录：保留来自 Amazon Sponsored Products 广告报表 的业务值。",
-          "第四类业务记录：保留来自 datas.newegg_item_report 的业务值。"
+          "第四类业务记录：保留来自 datas.newegg_item_report 的业务值。",
+          "branch_5：保留来自 datas.walmart_snapshot_aditem 的业务值。"
         ],
         "key_processing": [
           {
@@ -561,11 +563,11 @@
           }
         ],
         "result_overview": "最终形成当前字段 bi.ba_ad_spend_daily.sku。现有内部文档尚未说明它在业务报表中的完整口径。",
-        "source_overview": "最初来自datas.newegg_item_report中的seller_part_number；Amazon Sponsored Display 广告商品报表中的promotedSku；Amazon Sponsored Display 商品广告报表中的sku；Amazon Sponsored Products 广告报表中的advertisedSku。"
+        "source_overview": "最初来自datas.newegg_item_report中的seller_part_number；Amazon Sponsored Display 广告商品报表中的promotedSku；Amazon Sponsored Display 商品广告报表中的sku；Amazon Sponsored Products 广告报表中的advertisedSku；datas.walmart_snapshot_aditem中的sku_id。"
       },
-      "lineage_hash": "f2e71c679472ef3f9c35286b7271dcc19c6fd8a650f0ce95a8b324f384c20677",
+      "lineage_hash": "2e192c6dc448f1f775fa4d55bf29e8c5b6a5d10a82a793d3db4be63330d21306",
       "object_id": "bi.ba_ad_spend_daily",
-      "path_count": 4
+      "path_count": 5
     },
     {
       "business_explanation": {
@@ -594,7 +596,8 @@
       "formation_summary": {
         "branch_differences": [
           "第一类业务记录、第三类业务记录、第二类业务记录：查询直接写入固定值 PCOnline US_AMZ，业务用途待确认。",
-          "第四类业务记录：查询直接写入固定值 PCOnline US_NE，业务用途待确认。"
+          "第四类业务记录：查询直接写入固定值 PCOnline US_NE，业务用途待确认。",
+          "branch_5：查询直接写入固定值 PCOnline US_WM，业务用途待确认。"
         ],
         "key_processing": [
           {
@@ -603,11 +606,11 @@
           }
         ],
         "result_overview": "最终形成当前字段 bi.ba_ad_spend_daily.store。现有内部文档尚未说明它在业务报表中的完整口径。",
-        "source_overview": "没有可继续追溯的业务源字段；当前值来自固定填充 PCOnline US_AMZ, PCOnline US_NE。"
+        "source_overview": "没有可继续追溯的业务源字段；当前值来自固定填充 PCOnline US_AMZ, PCOnline US_NE, PCOnline US_WM。"
       },
-      "lineage_hash": "4217d1a93db6d6ef89956847686126bd58196f1e0c54a2f74fa4afaac3d2c4fd",
+      "lineage_hash": "24369ec7facb2cb920f6347086ceb735feee1ac1079f6e5a276829b693fdbeec",
       "object_id": "bi.ba_ad_spend_daily",
-      "path_count": 4
+      "path_count": 5
     },
     {
       "business_explanation": {
@@ -639,7 +642,7 @@
         "result_overview": "最终形成当前字段 bi.ba_ad_spend_daily.upc。现有内部文档尚未说明它在业务报表中的完整口径。",
         "source_overview": "最初来自product_product中的barcode。"
       },
-      "lineage_hash": "d2b0bb1a03d5eddc6d636dda4865f8593baae204bfe5af4bad972ba5b36693fa",
+      "lineage_hash": "8e75e22fb081e96c7454c2b4364731d26fb76122235e233e78bf72b6ca687541",
       "object_id": "bi.ba_ad_spend_daily",
       "path_count": 1
     },
@@ -673,7 +676,7 @@
         "result_overview": "最终形成当前字段 bi.ba_main_product_info.brand。现有内部文档尚未说明它在业务报表中的完整口径。",
         "source_overview": "最初来自product_brand中的name。"
       },
-      "lineage_hash": "eb7d9ffccd97e8cbc3f36840eac917c45e94282153ec15d854c6c068bab4fb42",
+      "lineage_hash": "79cc9b332943bd3a2679e071f4f1a22fd73e1f735c3d656fe61e453b1397d21a",
       "object_id": "bi.ba_main_product_info",
       "path_count": 1
     },
@@ -707,7 +710,7 @@
         "result_overview": "最终形成当前字段 bi.ba_main_product_info.category。现有内部文档尚未说明它在业务报表中的完整口径。",
         "source_overview": "最初来自product_category中的name。"
       },
-      "lineage_hash": "a99afabc4190c64e91f76b0e789f3f02fb9f22df16087d0f988bcb010d03c0d8",
+      "lineage_hash": "1dd473651624cc7b24eee40d9e37d617fff84fd46f913180ea7d3f2cea94b2b7",
       "object_id": "bi.ba_main_product_info",
       "path_count": 1
     },
@@ -746,7 +749,7 @@
         "result_overview": "最终形成当前字段 bi.ba_main_product_info.dm_follower。现有内部文档尚未说明它在业务报表中的完整口径。",
         "source_overview": "最初来自hr_department中的name；resource_resource中的name。"
       },
-      "lineage_hash": "1ae53ccf786a9739e2fd834505c42885e63bcb772e47f123898eeb5444127222",
+      "lineage_hash": "ebd4d7ca28489b4eb42395eb916c48017979411510ecefef22b54b3663e58332",
       "object_id": "bi.ba_main_product_info",
       "path_count": 2
     },
@@ -780,7 +783,7 @@
         "result_overview": "最终形成当前字段 bi.ba_main_product_info.ir。现有内部文档尚未说明它在业务报表中的完整口径。",
         "source_overview": "最初来自product_product中的default_code。"
       },
-      "lineage_hash": "801f1f0e6f3b06aac1ea1497426037663be5696e405588f58765ca8b270c6e94",
+      "lineage_hash": "74c8a95f4fd68ac357b99e383a98c52f23f5d755f53d0d567342ef126ee3e8cd",
       "object_id": "bi.ba_main_product_info",
       "path_count": 1
     },
@@ -824,7 +827,7 @@
         "result_overview": "最终形成当前字段 bi.ba_main_product_info.pm_follower。现有内部文档尚未说明它在业务报表中的完整口径。",
         "source_overview": "最初来自hr_department中的name；resource_resource中的name。"
       },
-      "lineage_hash": "7cb9137d2272c4d98a66cf4bead02682cac33541daf66745f921a8e8f88d8203",
+      "lineage_hash": "bc4058fd3e013a01841111ae814187ffaeaf70f665c679b9abb58b2b8b607b9d",
       "object_id": "bi.ba_main_product_info",
       "path_count": 2
     },
@@ -858,7 +861,7 @@
         "result_overview": "最终形成当前字段 bi.ba_main_product_info.upc。现有内部文档尚未说明它在业务报表中的完整口径。",
         "source_overview": "最初来自product_product中的barcode。"
       },
-      "lineage_hash": "7ea84225cba27897a6e1a231fd954078a0c2397339e61bef9020a922b47ae18b",
+      "lineage_hash": "59275f7bbe7f30c24396c9ef8865522652314e5b6e56ebfa63ea4fd5ec380ee1",
       "object_id": "bi.ba_main_product_info",
       "path_count": 1
     },
@@ -916,7 +919,7 @@
         "result_overview": "最终在 bi.ba_mv_profit_order_line_and_ad_info 中形成 account_type：销售订单区分 New 与 Renewed；广告记录按当前规则标记为 New。",
         "source_overview": "最初来自销售订单中的amz_instance_id。部分广告记录使用明确的固定分类值 New。"
       },
-      "lineage_hash": "063975167fb3ebdcfd6b2309c730cfe827207b609a62d156eb5a3d7ac25741f1",
+      "lineage_hash": "a45571f39bbcd440e6a306cf7b3cc5241418465114b3d103afa7129dd99da8c7",
       "object_id": "bi.ba_mv_profit_order_line_and_ad_info",
       "path_count": 3
     },
@@ -995,11 +998,11 @@
           }
         ],
         "result_overview": "最终在 bi.ba_mv_profit_order_line_and_ad_info 中形成 ad_spend：当前字段表示商品和日期粒度的日广告花费，用于 Profit with Ads、Profit with Ads & Ship 和 TACOS。",
-        "source_overview": "最初来自Newegg 广告报表中的广告花费；Amazon Sponsored Display 广告商品报表中的广告花费；Amazon Sponsored Display 商品广告报表中的广告花费；Amazon Sponsored Products 广告报表中的广告花费。部分不适用的记录类型使用固定值 0。"
+        "source_overview": "最初来自Newegg 广告报表中的广告花费；Amazon Sponsored Display 广告商品报表中的广告花费；Amazon Sponsored Display 商品广告报表中的广告花费；Amazon Sponsored Products 广告报表中的广告花费；datas.walmart_snapshot_aditem中的ad_spend。部分不适用的记录类型使用固定值 0。"
       },
-      "lineage_hash": "b5b7f76a6dd3910ff175fbe3c6fc8db691a1943c05eff2a0f048496f9b3e9814",
+      "lineage_hash": "45bcb61c98ed9fe94ef63b11502bbca0b6ec5e00557e791ec5007047946c544b",
       "object_id": "bi.ba_mv_profit_order_line_and_ad_info",
-      "path_count": 6
+      "path_count": 7
     },
     {
       "business_explanation": {
@@ -1049,7 +1052,7 @@
         "result_overview": "最终在 bi.ba_mv_profit_order_line_and_ad_info 中形成 ad_spend_weekly：每周广告记录保留周广告花费，销售订单和每日广告记录为 0。",
         "source_overview": "最初来自广告报表中的广告花费；广告报表中的广告花费。部分不适用的记录类型使用固定值 0。"
       },
-      "lineage_hash": "4b83e6e283d55b164f0ec3b5780366ad563a8d3b4efc00c367e231d418c92dde",
+      "lineage_hash": "83e3cfe006a034d29547bcbaf0e91722870695a171a7cdb10f3f57a599930583",
       "object_id": "bi.ba_mv_profit_order_line_and_ad_info",
       "path_count": 4
     },
@@ -1103,7 +1106,7 @@
         "result_overview": "最终在 bi.ba_mv_profit_order_line_and_ad_info 中形成 attribute_processor_series：根据主产品属性资料补充 Processor Series 属性。",
         "source_overview": "最初来自product_attribute_value中的name。"
       },
-      "lineage_hash": "cc7db916029993027fd017f7fc29056556010ab9806cc407dd80d0742616f887",
+      "lineage_hash": "dda1eb997997d33f57e0fe6d74ea6e3a6572c834bac863bb103655e498bcb994",
       "object_id": "bi.ba_mv_profit_order_line_and_ad_info",
       "path_count": 1
     },
@@ -1157,7 +1160,7 @@
         "result_overview": "最终在 bi.ba_mv_profit_order_line_and_ad_info 中形成 attribute_screen_size：根据主产品属性资料补充 Screen Size 属性。",
         "source_overview": "最初来自product_attribute_value中的name。"
       },
-      "lineage_hash": "5de5261ca3ef0b81b72bb92099888e2bfb70cb1c2f340308ead7fde75daaf2da",
+      "lineage_hash": "a8d3a08b7bd7209db9c57b5d5d18f7dbc4a504dd4bf712f8a0c0b4c9ff1ec63f",
       "object_id": "bi.ba_mv_profit_order_line_and_ad_info",
       "path_count": 1
     },
@@ -1211,7 +1214,7 @@
         "result_overview": "最终在 bi.ba_mv_profit_order_line_and_ad_info 中形成 attribute_touch：根据主产品属性资料补充 Touch 属性。",
         "source_overview": "最初来自product_attribute_value中的name。"
       },
-      "lineage_hash": "86ff54cb0c97bf9b4ea609f109693deb716a68517d22876524ed0e36ccac78c1",
+      "lineage_hash": "adba3e21cc7b4bf209fc41b662cdf2782009151c9be2b4954a25cf86b26f1add",
       "object_id": "bi.ba_mv_profit_order_line_and_ad_info",
       "path_count": 1
     },
@@ -1265,7 +1268,7 @@
         "result_overview": "最终在 bi.ba_mv_profit_order_line_and_ad_info 中形成 attribute_use_for：根据主产品属性资料补充 Use For 属性。",
         "source_overview": "最初来自product_attribute_value中的name。"
       },
-      "lineage_hash": "4f67aca6a046f7eb31b55d89bfa2a1c18756e6ad48de00deb2263f6a6c2c4a9a",
+      "lineage_hash": "9753258221f4c6ac4a08eec82e13852b1906ea2c97f6350e74237bf1c2f6fcdd",
       "object_id": "bi.ba_mv_profit_order_line_and_ad_info",
       "path_count": 1
     },
@@ -1310,7 +1313,7 @@
         "result_overview": "最终在 bi.ba_mv_profit_order_line_and_ad_info 中形成 brand：根据主产品资料补充产品品牌。",
         "source_overview": "最初来自product_brand中的name。"
       },
-      "lineage_hash": "e87433f3d84c57e955c7c3e10ca8bd801adef047e3781dfeae47d70a7480c245",
+      "lineage_hash": "e411a35f613df0968fafce23082a1f2751651fd229e352080b4f92f1c6576065",
       "object_id": "bi.ba_mv_profit_order_line_and_ad_info",
       "path_count": 1
     },
@@ -1361,7 +1364,7 @@
         "result_overview": "最终在 bi.ba_mv_profit_order_line_and_ad_info 中形成 bundle_sku_id：统一记录订单或广告匹配到的绑定销售配置 ID。",
         "source_overview": "最初来自绑定销售主产品与配件配置中的bundle_sku_id；销售订单行中的bundle_sku_id。"
       },
-      "lineage_hash": "580120f9b070d06b3655ee63df5fcd0bd83f70b34fde36c33b884a144163d582",
+      "lineage_hash": "2abb9332a4668ee28ef433c01bf209885647517abc5c1825edb424f25151c87a",
       "object_id": "bi.ba_mv_profit_order_line_and_ad_info",
       "path_count": 3
     },
@@ -1406,7 +1409,7 @@
         "result_overview": "最终在 bi.ba_mv_profit_order_line_and_ad_info 中形成 category：根据主产品资料补充产品分类。",
         "source_overview": "最初来自product_category中的name。"
       },
-      "lineage_hash": "e61274577fd2ecfcbafa26e916f55815f9b842b013bd3c660141919423994776",
+      "lineage_hash": "3710e471a8f47cfdff1e43151c4efe812a608cfd946fe423a888047d4fa10eb0",
       "object_id": "bi.ba_mv_profit_order_line_and_ad_info",
       "path_count": 1
     },
@@ -1578,7 +1581,7 @@
         "result_overview": "最终在 bi.ba_mv_profit_order_line_and_ad_info 中形成 commission：当前字段在普通订单中表示平台佣金；在绑定销售中的配件情形中表示为了利润归零而设置的管理调整值；每周和每日广告记录中为 0。",
         "source_overview": "销售订单佣金可能来自 Walmart 或 Newegg/NeweggBusiness 平台结算，也可能由订单行销售额扣除促销后乘店铺佣金率计算；绑定销售配件还使用商品单价和单位产品成本形成管理佣金。每周和每日广告记录不提供佣金，记录为 0。"
       },
-      "lineage_hash": "13007369228b53b355ab36e0607aca2541b1f0c3a7722ae1918176aca715acf6",
+      "lineage_hash": "c64bdd0e92a2ea4c4a471e39d3225be32a3d7482d0c092cd42e5a9c6719b331e",
       "object_id": "bi.ba_mv_profit_order_line_and_ad_info",
       "path_count": 21
     },
@@ -1629,7 +1632,7 @@
         "result_overview": "最终形成当前字段 bi.ba_mv_profit_order_line_and_ad_info.condition。现有内部文档尚未说明它在业务报表中的完整口径。",
         "source_overview": "最初来自amazon_product_ept中的condition；amazon_product_sku中的name；cwzy_bundle_sku中的name、source；绑定销售主产品与配件配置中的default_code；cwzy_shipstation_sku中的condition、sku；其他店铺佣金设置中的name；其他 3 类来源。"
       },
-      "lineage_hash": "b3055214d2a13c709056a996c8819068a7140b220da21b6cf0ed22d432b177fe",
+      "lineage_hash": "5a47a87a9243569aa3e9861f87680246402ce62d3704eb99c70cf9cdb33affcb",
       "object_id": "bi.ba_mv_profit_order_line_and_ad_info",
       "path_count": 22
     },
@@ -1682,11 +1685,11 @@
           }
         ],
         "result_overview": "最终在 bi.ba_mv_profit_order_line_and_ad_info 中形成 date_order：统一记录订单日期或广告报表日期。",
-        "source_overview": "最初来自广告报表中的ad_date；广告报表中的ad_date；Newegg 广告报表中的date；Amazon Sponsored Display 广告商品报表中的date；Amazon Sponsored Display 商品广告报表中的date；Amazon Sponsored Products 广告报表中的date；其他 1 类来源。"
+        "source_overview": "最初来自广告报表中的ad_date；广告报表中的ad_date；Newegg 广告报表中的date；Amazon Sponsored Display 广告商品报表中的date；Amazon Sponsored Display 商品广告报表中的date；Amazon Sponsored Products 广告报表中的date；其他 2 类来源。"
       },
-      "lineage_hash": "adf6770a6537a98db5bf8335100216742862f3bb0035078c00e5ae3a8579d441",
+      "lineage_hash": "36a4050825abec4f7286ff62181d28bc3b69ee860bb31aa03eeea91e87433f79",
       "object_id": "bi.ba_mv_profit_order_line_and_ad_info",
-      "path_count": 7
+      "path_count": 8
     },
     {
       "business_explanation": {
@@ -1738,7 +1741,7 @@
         "result_overview": "最终在 bi.ba_mv_profit_order_line_and_ad_info 中形成 follower：根据主产品资料补充产品负责人。",
         "source_overview": "最初来自hr_department中的name；resource_resource中的name。"
       },
-      "lineage_hash": "be04d8d375256612fb3a0a15d5685fe406f96b923b94189bf7b7be24d0223514",
+      "lineage_hash": "1bdd60acaf83010121a39c62545de397159a71c24a760373a19b6c00bd1df6ae",
       "object_id": "bi.ba_mv_profit_order_line_and_ad_info",
       "path_count": 2
     },
@@ -1806,7 +1809,7 @@
         "result_overview": "最终在 bi.ba_mv_profit_order_line_and_ad_info 中形成 hardware_cost：当前字段表示销售商品额外加装硬件的成本，不是产品本体采购成本；每周和每日广告记录中为 0。",
         "source_overview": "最初来自销售订单行中的加装硬件成本。部分不适用的记录类型使用固定值 0。"
       },
-      "lineage_hash": "e8668bb271d62e5833a705a3ce1bf5d94374bf1b848006d3ae30d7d63fe782b4",
+      "lineage_hash": "3d8fa23e586b47c7ceaf8dfadea563bf68c82336381e3ef9be4f0ecce0951a65",
       "object_id": "bi.ba_mv_profit_order_line_and_ad_info",
       "path_count": 3
     },
@@ -1857,7 +1860,7 @@
         "result_overview": "最终在 bi.ba_mv_profit_order_line_and_ad_info 中形成 has_product_cost：销售订单表示单位产品成本是否大于 0；广告记录按当前规则固定为 TRUE。",
         "source_overview": "最初来自销售订单行中的单位产品成本。广告记录按当前查询规则固定使用 TRUE。"
       },
-      "lineage_hash": "0d3b6cd4723bed0bd66fb49662b954e39cc4e41db3a1414a951d08bd1858808a",
+      "lineage_hash": "7e8c769fcb228b8665f7ee6487415e82d4ec33ed37347904d8b7dc0122194ea0",
       "object_id": "bi.ba_mv_profit_order_line_and_ad_info",
       "path_count": 3
     },
@@ -1919,7 +1922,7 @@
         "result_overview": "最终在 bi.ba_mv_profit_order_line_and_ad_info 中形成 has_sale_price：销售订单表示商品单价是否大于 0；广告记录按当前规则固定为 TRUE。",
         "source_overview": "最初来自Walmart 结算对账中的结算金额；销售订单行中的商品销售额、商品数量。广告记录按当前查询规则固定使用 TRUE。"
       },
-      "lineage_hash": "29b459f1b26b5f3b66b4c2cbab5c59ca25d8bf1ec9c0b5cbb69b16cae30fc3f0",
+      "lineage_hash": "9bab16941dca9d89a49b07ab07d4ec8e6b4cbc86e2a0b3224705c831dd48e242",
       "object_id": "bi.ba_mv_profit_order_line_and_ad_info",
       "path_count": 5
     },
@@ -1970,7 +1973,7 @@
         "result_overview": "最终在 bi.ba_mv_profit_order_line_and_ad_info 中形成 ir：统一记录订单或广告匹配到的产品编码。",
         "source_overview": "最初来自绑定销售主产品与配件配置中的default_code；product_product中的default_code。"
       },
-      "lineage_hash": "9d3586e3bbf5455a246fb43edace8a25a1d1066bf1f7abf9187c47bca6e36001",
+      "lineage_hash": "64cd3c6478806750aa1c5d0a5452748ee6be2c9ff87f5760e66ae4928045abe4",
       "object_id": "bi.ba_mv_profit_order_line_and_ad_info",
       "path_count": 6
     },
@@ -2018,7 +2021,7 @@
         "result_overview": "最终在 bi.ba_mv_profit_order_line_and_ad_info 中形成 is_distribution：销售订单保留分销标记，广告记录为 NULL。",
         "source_overview": "最初来自销售订单行中的is_distribution。广告记录没有分销属性，因此使用 NULL。"
       },
-      "lineage_hash": "5d4ebfea7e2cffeb3b8bef0ca8fbb8dd3850ee5fb0a032ffe1ccffd2a39f9bce",
+      "lineage_hash": "62d8c8d78d9e67c9dd1ff2afb4b764efe4f6d1f4c86486a795878259f381bab4",
       "object_id": "bi.ba_mv_profit_order_line_and_ad_info",
       "path_count": 3
     },
@@ -2063,7 +2066,7 @@
         "result_overview": "最终在 bi.ba_mv_profit_order_line_and_ad_info 中形成 is_v3_3_sku：表示当前 SKU 是否存在于 V3.3 SKU 清单中。",
         "source_overview": "最初来自amazon_product_sku中的name。"
       },
-      "lineage_hash": "46b292eab10aff2b6b78c5a671970c28536f28a017f84026250c4abb48d99277",
+      "lineage_hash": "1cc39cf16a8f9a3de23fb529c60d73e5649e2c6e271322744b161a3dbe5890b2",
       "object_id": "bi.ba_mv_profit_order_line_and_ad_info",
       "path_count": 1
     },
@@ -2118,7 +2121,7 @@
         "result_overview": "最终在 bi.ba_mv_profit_order_line_and_ad_info 中形成 main_ir：统一记录订单或广告匹配到的主产品编码。",
         "source_overview": "最初来自product_product中的default_code。"
       },
-      "lineage_hash": "576f538c6dc7782ef9fb4245ea535be4d7ea460e75b84be644db756a8de22f4b",
+      "lineage_hash": "b3608ed3e4e662bf6c3a65bb7969b74852f75c16d1c2bf67a41ec0ada51ce739",
       "object_id": "bi.ba_mv_profit_order_line_and_ad_info",
       "path_count": 12
     },
@@ -2180,9 +2183,9 @@
         "result_overview": "最终在 bi.ba_mv_profit_order_line_and_ad_info 中形成 market_place：统一记录销售订单或广告所属的平台。",
         "source_overview": "最初来自bi.ba_so_mp_store中的market_place。部分广告记录使用明确的固定分类值 Amazon。"
       },
-      "lineage_hash": "8597d96cffa36640600393dc952287bcc1be5a05b1815c6186ddc4a293cc067a",
+      "lineage_hash": "bcecff5e4a2a8346603595089635d8767919b0e4a16e0ab16e1a45d754484ba7",
       "object_id": "bi.ba_mv_profit_order_line_and_ad_info",
-      "path_count": 6
+      "path_count": 7
     },
     {
       "business_explanation": {
@@ -2245,7 +2248,7 @@
         "result_overview": "最终在 bi.ba_mv_profit_order_line_and_ad_info 中形成 operation_cost：销售订单记录按平台采用商品销售额的 4% 或 8% 作为运营成本，广告记录为 0。",
         "source_overview": "最初来自销售订单行中的商品销售额。部分不适用的记录类型使用固定值 0。"
       },
-      "lineage_hash": "334838011af23ab9bb46fcbe521394699655bd0525e559ce3c7c34ba626f9924",
+      "lineage_hash": "3b06d8fa7dfebb88c861f95cb9c1ccabbe6a68145ce7825103782cda4dfd2fb7",
       "object_id": "bi.ba_mv_profit_order_line_and_ad_info",
       "path_count": 3
     },
@@ -2293,7 +2296,7 @@
         "result_overview": "最终在 bi.ba_mv_profit_order_line_and_ad_info 中形成 order_name：销售订单保留订单号，广告记录为空字符串。",
         "source_overview": "最初来自销售订单中的name。广告记录没有订单号，因此使用空字符串。"
       },
-      "lineage_hash": "09623dcbe4ec3c28d71d33b40533005be3b2cad0b0e847f8d0936afe4cfb0742",
+      "lineage_hash": "181639f38769585b6221af6c33ff6522ac3d642af8da048d022132d1fb25947e",
       "object_id": "bi.ba_mv_profit_order_line_and_ad_info",
       "path_count": 3
     },
@@ -2373,7 +2376,7 @@
         "result_overview": "最终在 bi.ba_mv_profit_order_line_and_ad_info 中形成 price_subtotal：当前字段表示订单行销售额加上符合条件的 Walmart 平台补贴；每周和每日广告记录中为 0。",
         "source_overview": "最初来自Walmart 结算对账中的结算金额；销售订单行中的商品销售额。部分不适用的记录类型使用固定值 0。"
       },
-      "lineage_hash": "a4155b8c755eae5fcef1093f8f87c9600aa65e8d4291f3e91a261a4452cd24d9",
+      "lineage_hash": "39b5070ac5faeadc4247aaa4983acb1ed61b0944ed8bf6861a11d3cd114c1090",
       "object_id": "bi.ba_mv_profit_order_line_and_ad_info",
       "path_count": 4
     },
@@ -2436,7 +2439,7 @@
         "result_overview": "最终在 bi.ba_mv_profit_order_line_and_ad_info 中形成 price_unit：销售订单表示包含适用 Walmart 补贴后的每件销售额，广告记录为 0。",
         "source_overview": "最初来自Walmart 结算对账中的结算金额；销售订单行中的商品销售额、商品数量。部分不适用的记录类型使用固定值 0。"
       },
-      "lineage_hash": "b2a6f2c8bbc312a897de2261e1411966e6bc33fd85815397239c7b6b449a44b9",
+      "lineage_hash": "b04e664a9f0619ec1a1c65f999135e209c1d0cd29f1f2fd4257f004d4fe9601a",
       "object_id": "bi.ba_mv_profit_order_line_and_ad_info",
       "path_count": 5
     },
@@ -2504,7 +2507,7 @@
         "result_overview": "最终在 bi.ba_mv_profit_order_line_and_ad_info 中形成 product_cost_unit：当前字段表示销售商品在利润计算中使用的单位产品成本基础；每周和每日广告记录中为 0。",
         "source_overview": "最初来自销售订单行中的单位产品成本。部分不适用的记录类型使用固定值 0。"
       },
-      "lineage_hash": "22bfbb123e2dc726e112ac0d4bb44363851d6583c3e96170b4a255c93c174377",
+      "lineage_hash": "1c282ae2e894e43ed041b7ae0b966ae5dfe8e60b88444e00df26a1d83801a961",
       "object_id": "bi.ba_mv_profit_order_line_and_ad_info",
       "path_count": 3
     },
@@ -2588,7 +2591,7 @@
         "result_overview": "最终在 bi.ba_mv_profit_order_line_and_ad_info 中形成 promotion：当前字段表示从 Gross Sales 中扣除的订单产品促销折扣，不包含 Amazon promotion fee；每周和每日广告记录中为 0。",
         "source_overview": "最初来自Amazon 商品促销中的商品促销折扣。部分不适用的记录类型使用固定值 0。"
       },
-      "lineage_hash": "e0bbd8cbb4c608ed063660137184693c7e1417f22792c5c38aa3bc63604a54cb",
+      "lineage_hash": "ced9a6bb4bb34934a286bc5d5eee97d28b624fa4edc5ab9d9b2b9daa97bd492b",
       "object_id": "bi.ba_mv_profit_order_line_and_ad_info",
       "path_count": 3
     },
@@ -2640,7 +2643,7 @@
         "result_overview": "最终在 bi.ba_mv_profit_order_line_and_ad_info 中形成 removed_hardware：销售订单保留拆除硬件价值，广告记录为 0。",
         "source_overview": "最初来自销售订单行中的removed_hardware。部分不适用的记录类型使用固定值 0。"
       },
-      "lineage_hash": "43a5f483e72a301dd83cd726c607137c60d6993bea68128ff4be2951e140814d",
+      "lineage_hash": "f54dd790925952eb5a3b909adb1a9976f30f525b89dec797fdd03419636802ad",
       "object_id": "bi.ba_mv_profit_order_line_and_ad_info",
       "path_count": 3
     },
@@ -2759,7 +2762,7 @@
         "result_overview": "最终在 bi.ba_mv_profit_order_line_and_ad_info 中形成 shipping_fee：当前字段表示订单行在利润分析中承担的配送或履约成本，可能是实际结算/账单，也可能是实际费用到达前的估算值；每周和每日广告记录中为 0。",
         "source_overview": "最初来自Walmart 结算对账中的结算金额；Amazon Shipping 运费账单中的含税实际运费；Amazon Shipping 调整账单中的含税运费调整；FedEx 运费账单中的实际运费金额；Temu 运费账单中的账单总运费；UPS 运费账单中的实际运费金额；其他 4 类来源。部分不适用的记录类型使用固定值 0。"
       },
-      "lineage_hash": "bf9af074d9d2ff4f67e14a9ba40dbc60fd9fb08fea509013c4a155f148f3142b",
+      "lineage_hash": "30b4351f35e8caae167db85f1f989c4a820b6a6909ca90e0a05794a3628e1f89",
       "object_id": "bi.ba_mv_profit_order_line_and_ad_info",
       "path_count": 38
     },
@@ -2834,11 +2837,11 @@
           }
         ],
         "result_overview": "最终在 bi.ba_mv_profit_order_line_and_ad_info 中形成 sku：统一记录销售订单、每周广告和每日广告使用的 SKU。",
-        "source_overview": "最初来自amazon_product_sku中的name；广告报表中的sku；广告报表中的sku；cwzy_bundle_sku中的name；datas.newegg_item_report中的seller_part_number；Amazon Sponsored Display 广告商品报表中的promotedSku；其他 3 类来源。"
+        "source_overview": "最初来自amazon_product_sku中的name；广告报表中的sku；广告报表中的sku；cwzy_bundle_sku中的name；datas.newegg_item_report中的seller_part_number；Amazon Sponsored Display 广告商品报表中的promotedSku；其他 4 类来源。"
       },
-      "lineage_hash": "b8cba8d5e4e2242f68fe88279d41fdf3efb01775275ad5e9d7278a02259ebe49",
+      "lineage_hash": "e4b0acc7d6bceafbff50315d178ef4a1db90815fb1dc0e2c4278bdafa899340e",
       "object_id": "bi.ba_mv_profit_order_line_and_ad_info",
-      "path_count": 9
+      "path_count": 10
     },
     {
       "business_explanation": {
@@ -2898,9 +2901,9 @@
         "result_overview": "最终在 bi.ba_mv_profit_order_line_and_ad_info 中形成 store：统一记录销售订单或广告所属的内部店铺代码。",
         "source_overview": "最初来自bi.ba_so_mp_store中的store。部分广告记录使用明确的固定分类值 PCOnline US_AMZ。"
       },
-      "lineage_hash": "ec382573bc54c0c5a62977b525457ac96e726c4a968b2a01c02059464a762ff4",
+      "lineage_hash": "efc52e757e3235a659016e18e68b064c77a2267b81a7e716398898e0e64dd999",
       "object_id": "bi.ba_mv_profit_order_line_and_ad_info",
-      "path_count": 6
+      "path_count": 7
     },
     {
       "business_explanation": {
@@ -2945,7 +2948,7 @@
         "result_overview": "最终在 bi.ba_mv_profit_order_line_and_ad_info 中形成 type：标识当前记录属于销售订单、每周广告或每日广告。",
         "source_overview": "该字段不读取上游业务字段，而是直接为三类记录写入 order、ad_weekly 或 ad_daily 标签。"
       },
-      "lineage_hash": "fb633afb26bfd408c7ca8ca09136efe0e00642e0575ec61021201c7f03313a0e",
+      "lineage_hash": "d68ffffb8f00ff71d8b16c71e41b0a069a6d598c9315a1e0040654f7940087d9",
       "object_id": "bi.ba_mv_profit_order_line_and_ad_info",
       "path_count": 3
     },
@@ -2993,7 +2996,7 @@
         "result_overview": "最终在 bi.ba_mv_profit_order_line_and_ad_info 中形成 units：销售订单保留商品数量，广告记录为 0。",
         "source_overview": "最初来自销售订单行中的商品数量。部分不适用的记录类型使用固定值 0。"
       },
-      "lineage_hash": "471153243050e10aa6ccc3cdc882a36575d572f665e5a2f392a7088fc2095aee",
+      "lineage_hash": "2fb978d602b25ed9de45ed3c90f6d8b7bcfc3d204abc2158eb8a08f9b9fa50cc",
       "object_id": "bi.ba_mv_profit_order_line_and_ad_info",
       "path_count": 3
     },
@@ -3049,7 +3052,7 @@
         "result_overview": "最终在 bi.ba_mv_profit_order_line_and_ad_info 中形成 upgrade_labor：销售订单保留按当前规则计算的升级人工费，广告记录为 0。",
         "source_overview": "最初来自product_product中的barcode。部分不适用的记录类型使用固定值 0。"
       },
-      "lineage_hash": "e0c7a68ad07d384e79e6666f78a686f1e774411bcea6901c4c87b76dcd2bd293",
+      "lineage_hash": "91e56bb39d2455e2f96c82f2b64a5455a5371ab4f96390845ed8d7a14c6fd210",
       "object_id": "bi.ba_mv_profit_order_line_and_ad_info",
       "path_count": 3
     },
@@ -3094,7 +3097,7 @@
         "result_overview": "最终形成当前字段 bi.ba_order_line_info.account_type。现有内部文档尚未说明它在业务报表中的完整口径。",
         "source_overview": "最初来自销售订单中的amz_instance_id。"
       },
-      "lineage_hash": "4f2bc354efae4c65b546fcd8b77c93cf1faa6ddf55384487892fc180d5bfd44a",
+      "lineage_hash": "d0fdb0aa1b6561c914804c244cdea0fb75db5690c92af33d15b9c70f37cf6ebc",
       "object_id": "bi.ba_order_line_info",
       "path_count": 1
     },
@@ -3128,7 +3131,7 @@
         "result_overview": "最终形成当前字段 bi.ba_order_line_info.brand。现有内部文档尚未说明它在业务报表中的完整口径。",
         "source_overview": "最初来自product_brand中的name。"
       },
-      "lineage_hash": "0e0f969c971cd7d9ac31d7b9b89413c911461fdf05ac9d2157f6ee4bdae15947",
+      "lineage_hash": "7aa0febb6f15ca5ea671cea491292f53cfd2b1bef3737631a363491102e72a6c",
       "object_id": "bi.ba_order_line_info",
       "path_count": 1
     },
@@ -3162,7 +3165,7 @@
         "result_overview": "最终形成当前字段 bi.ba_order_line_info.bundle_sku_id。现有内部文档尚未说明它在业务报表中的完整口径。",
         "source_overview": "最初来自销售订单行中的bundle_sku_id。"
       },
-      "lineage_hash": "df25a1c148ef32c4b7b4534d57a619fd4a9bf5211ab43417f69b1fe5bfae9712",
+      "lineage_hash": "8a2421ac1ce2738c5c9451146390d00347cdf838deba5e2f8c8a7b203c95dd36",
       "object_id": "bi.ba_order_line_info",
       "path_count": 1
     },
@@ -3196,7 +3199,7 @@
         "result_overview": "最终形成当前字段 bi.ba_order_line_info.bundle_sku_line_id。现有内部文档尚未说明它在业务报表中的完整口径。",
         "source_overview": "最初来自销售订单行中的bundle_sku_line_id。"
       },
-      "lineage_hash": "7a16bf642a4533f5522c6d654507dd1b10ef3cf3e4e5652fbe952d362eeb50c8",
+      "lineage_hash": "4acf2112566f6548680964aa3a46fd6187de751dfe56ce459f0cce6d65605773",
       "object_id": "bi.ba_order_line_info",
       "path_count": 1
     },
@@ -3230,7 +3233,7 @@
         "result_overview": "最终形成当前字段 bi.ba_order_line_info.category。现有内部文档尚未说明它在业务报表中的完整口径。",
         "source_overview": "最初来自product_category中的name。"
       },
-      "lineage_hash": "83557db133621ad15431064cc900b76b5ff792121718cabf580f0467762434d2",
+      "lineage_hash": "2de2c75858231f30f134fb310c33958f6dae04cc066ff4f3e9b6f95e7a7ce14d",
       "object_id": "bi.ba_order_line_info",
       "path_count": 1
     },
@@ -3264,7 +3267,7 @@
         "result_overview": "最终形成当前字段 bi.ba_order_line_info.category_id。现有内部文档尚未说明它在业务报表中的完整口径。",
         "source_overview": "最初来自product_category中的id。"
       },
-      "lineage_hash": "0f152cba3eeccbf37533a67790de7f944d2f274c4b48f9a1f4d3b74df0a53f1d",
+      "lineage_hash": "d47f9ea1445c05388992087d4557c3de563e77ebe3e1b823e58715ea74886896",
       "object_id": "bi.ba_order_line_info",
       "path_count": 1
     },
@@ -3298,7 +3301,7 @@
         "result_overview": "最终形成当前字段 bi.ba_order_line_info.category_parent_left。现有内部文档尚未说明它在业务报表中的完整口径。",
         "source_overview": "最初来自product_category中的parent_left。"
       },
-      "lineage_hash": "9294553f97c1c5939d393de12c379e5ad6de97d64e69fcde38182629031c2ec0",
+      "lineage_hash": "a00a22e8abf15409ca02480421f20a59dcb01c613ce09715275b2af30278c522",
       "object_id": "bi.ba_order_line_info",
       "path_count": 1
     },
@@ -3332,7 +3335,7 @@
         "result_overview": "最终形成当前字段 bi.ba_order_line_info.category_parent_right。现有内部文档尚未说明它在业务报表中的完整口径。",
         "source_overview": "最初来自product_category中的parent_right。"
       },
-      "lineage_hash": "e7b05ab5ab591b31fff5f5d5fa6ba1b6edbfa9f46a4377d8be57f5a46390fd0e",
+      "lineage_hash": "468fa16c75c67126fabde92e854897c8f2c6a8a484ff490bb9bc4360f605672d",
       "object_id": "bi.ba_order_line_info",
       "path_count": 1
     },
@@ -3366,7 +3369,7 @@
         "result_overview": "最终形成当前字段 bi.ba_order_line_info.date_order。现有内部文档尚未说明它在业务报表中的完整口径。",
         "source_overview": "最初来自销售订单中的date_order。"
       },
-      "lineage_hash": "f37e772da8bea57a671bbcd84bef259ce992f2b93761ab8027efe2927b23d7a5",
+      "lineage_hash": "5a22dc6a74cdf724514b1e31a9025ea2ff771ef01936f52a12cc5e2f99d392db",
       "object_id": "bi.ba_order_line_info",
       "path_count": 1
     },
@@ -3421,7 +3424,7 @@
         "result_overview": "最终在 bi.ba_order_line_info 中形成 hardware_cost：当前字段表示销售商品额外加装硬件的成本，不是产品本体采购成本。",
         "source_overview": "最初来自销售订单行中的加装硬件成本。"
       },
-      "lineage_hash": "8e6e3bfdb26a168e22785f6de69d6accc2e67ae7df34d8a28d685ca40c020793",
+      "lineage_hash": "6f2fb6ad3b855996051427e1fa2643eb10eec3f435e6dd21b71cc1240a065845",
       "object_id": "bi.ba_order_line_info",
       "path_count": 1
     },
@@ -3455,7 +3458,7 @@
         "result_overview": "最终形成当前字段 bi.ba_order_line_info.ir。现有内部文档尚未说明它在业务报表中的完整口径。",
         "source_overview": "最初来自product_product中的default_code。"
       },
-      "lineage_hash": "b922b86aef34ae04db32115e66c14b7422707702471f879913c626e28fae072c",
+      "lineage_hash": "0e2aab53bd063bd677dcef6e7301f9b966cd9196fc5fb33bf6b9bd42a67f71b7",
       "object_id": "bi.ba_order_line_info",
       "path_count": 1
     },
@@ -3489,7 +3492,7 @@
         "result_overview": "最终形成当前字段 bi.ba_order_line_info.is_distribution。现有内部文档尚未说明它在业务报表中的完整口径。",
         "source_overview": "最初来自销售订单行中的is_distribution。"
       },
-      "lineage_hash": "d86b5ea33de1bc19f054902f921c6db8a9835f5e933244102be838f5e2d35930",
+      "lineage_hash": "41909868195948b7c97df31466624f5f4151b6b63db42187929bbc5fa74f2945",
       "object_id": "bi.ba_order_line_info",
       "path_count": 1
     },
@@ -3528,7 +3531,7 @@
         "result_overview": "最终形成当前字段 bi.ba_order_line_info.main_ir。现有内部文档尚未说明它在业务报表中的完整口径。",
         "source_overview": "最初来自product_product中的default_code。"
       },
-      "lineage_hash": "0570e3fad88c70cb696a35f3c77fba3fd98be3025b3ab116aa9f93655ee4672f",
+      "lineage_hash": "d8033b1d15308c17ed7b9274fdfb07e17c772c344d03856a612445d692eb573a",
       "object_id": "bi.ba_order_line_info",
       "path_count": 2
     },
@@ -3567,7 +3570,7 @@
         "result_overview": "最终形成当前字段 bi.ba_order_line_info.main_product_id。现有内部文档尚未说明它在业务报表中的完整口径。",
         "source_overview": "最初来自product_product中的id。"
       },
-      "lineage_hash": "c712fb3cefd5d3fc45b258d5f07a72a115fb59a8d17bc8ade58825627e663a89",
+      "lineage_hash": "7026630bfe889d4c2f6fd78c5e6ce5e76075bbab765076804b436f988dbd5d9d",
       "object_id": "bi.ba_order_line_info",
       "path_count": 2
     },
@@ -3606,7 +3609,7 @@
         "result_overview": "最终形成当前字段 bi.ba_order_line_info.main_upc。现有内部文档尚未说明它在业务报表中的完整口径。",
         "source_overview": "最初来自product_product中的barcode。"
       },
-      "lineage_hash": "0abf202efc89a3e21399baa31f0890efec0cc3cefda9d1001d8b4231ef3ce1a0",
+      "lineage_hash": "ac094578ea335355c6818fc3653868d901c5ebb63fb65957a6ee5963a5b182f7",
       "object_id": "bi.ba_order_line_info",
       "path_count": 2
     },
@@ -3653,7 +3656,7 @@
         "result_overview": "最终形成当前字段 bi.ba_order_line_info.market_place。现有内部文档尚未说明它在业务报表中的完整口径。",
         "source_overview": "最初来自bi.ba_so_mp_store中的market_place。"
       },
-      "lineage_hash": "33457174301d413302aefea773ae49df45c736370a46cee54caa7d6eed590ec6",
+      "lineage_hash": "83653e63dc2fae5a3f28900b3c80d3e0cfc34d12a1c632e3fb29d11df191d700",
       "object_id": "bi.ba_order_line_info",
       "path_count": 1
     },
@@ -3687,7 +3690,7 @@
         "result_overview": "最终形成当前字段 bi.ba_order_line_info.order_line_id。现有内部文档尚未说明它在业务报表中的完整口径。",
         "source_overview": "最初来自销售订单行中的id。"
       },
-      "lineage_hash": "6aeb2a2768de6e5fb6059c7e739bd6975eb243c8f6d98af09668dab270ef2fc2",
+      "lineage_hash": "dbe6b5e6cdbc85c3e6b2177e2f5302ce831af7acd364beecd2450edc7b3dc456",
       "object_id": "bi.ba_order_line_info",
       "path_count": 1
     },
@@ -3721,7 +3724,7 @@
         "result_overview": "最终形成当前字段 bi.ba_order_line_info.order_name。现有内部文档尚未说明它在业务报表中的完整口径。",
         "source_overview": "最初来自销售订单中的name。"
       },
-      "lineage_hash": "aabb6eb2c4428ec3d6564775ffa71d2204afbef6d903aac711959424452e637a",
+      "lineage_hash": "f9953322c72923ef997110817f1ac07dda3354b4739b1372988b3b6ffe0c8236",
       "object_id": "bi.ba_order_line_info",
       "path_count": 1
     },
@@ -3760,7 +3763,7 @@
         "result_overview": "最终形成当前字段 bi.ba_order_line_info.price_subtotal。现有内部文档尚未说明它在业务报表中的完整口径。",
         "source_overview": "最初来自销售订单行中的商品销售额。"
       },
-      "lineage_hash": "75cfee03d984946abb112bb58f5a26eadb07b9b67b2b0fa8e2b01bce0b240143",
+      "lineage_hash": "534d834b450fdaffaa42fc8d4d817bdb9da1883dbf691416f3f8a031c07aaad9",
       "object_id": "bi.ba_order_line_info",
       "path_count": 1
     },
@@ -3794,7 +3797,7 @@
         "result_overview": "最终形成当前字段 bi.ba_order_line_info.price_unit。现有内部文档尚未说明它在业务报表中的完整口径。",
         "source_overview": "最初来自销售订单行中的商品单价。"
       },
-      "lineage_hash": "9005bf568dfad79e34a7caebdc4377368f269253c96fe6fb4ab9a2d1cec3f021",
+      "lineage_hash": "e44b55076742cd1f3c0a8b108a933ce74433d1d2363429060fdfe0f104cfa1e7",
       "object_id": "bi.ba_order_line_info",
       "path_count": 1
     },
@@ -3849,7 +3852,7 @@
         "result_overview": "最终在 bi.ba_order_line_info 中形成 product_cost_unit：当前字段表示销售商品在利润计算中使用的单位产品成本基础。",
         "source_overview": "最初来自销售订单行中的单位产品成本。"
       },
-      "lineage_hash": "85225bf6e08a9d3e05498fedb4504546da73db557bf4e57d60eb20cbdff0f044",
+      "lineage_hash": "82b226f72efb57455d1e39213fd2693d3b226dddc829ea45b5903c54bd44316e",
       "object_id": "bi.ba_order_line_info",
       "path_count": 1
     },
@@ -3883,7 +3886,7 @@
         "result_overview": "最终形成当前字段 bi.ba_order_line_info.product_id。现有内部文档尚未说明它在业务报表中的完整口径。",
         "source_overview": "最初来自product_product中的barcode。"
       },
-      "lineage_hash": "44a4e5d851e64ed062274663a07cca0dede5412a092c9e9d7d627e0a4eb92778",
+      "lineage_hash": "4878aa4ccb6a1c9efd85cfe1938767f217bf5311ef867f8533dd47b6330bdd0a",
       "object_id": "bi.ba_order_line_info",
       "path_count": 1
     },
@@ -3922,7 +3925,7 @@
         "result_overview": "最终形成当前字段 bi.ba_order_line_info.removed_hardware。现有内部文档尚未说明它在业务报表中的完整口径。",
         "source_overview": "最初来自销售订单行中的removed_hardware。"
       },
-      "lineage_hash": "ee9d83dbe477321c3cf66fb595f423a64e895865ed6c2935daaf2746e69ed2ca",
+      "lineage_hash": "7ac2c6460b6043842b86f0ff767419ed7b115779880551443109a3c3fcdf1452",
       "object_id": "bi.ba_order_line_info",
       "path_count": 1
     },
@@ -3969,7 +3972,7 @@
         "result_overview": "最终形成当前字段 bi.ba_order_line_info.sku。现有内部文档尚未说明它在业务报表中的完整口径。",
         "source_overview": "最初来自amazon_product_sku中的name；cwzy_bundle_sku中的name；销售订单行中的sku。"
       },
-      "lineage_hash": "3a76fa9d32f2094a6025875f400b3e5ec3e28009f278aed8c344048c430bfa34",
+      "lineage_hash": "95e8b780699e14e02ae9d6c538f96880b251eac43024be4de411ce7b46304c22",
       "object_id": "bi.ba_order_line_info",
       "path_count": 3
     },
@@ -4016,7 +4019,7 @@
         "result_overview": "最终形成当前字段 bi.ba_order_line_info.store。现有内部文档尚未说明它在业务报表中的完整口径。",
         "source_overview": "最初来自bi.ba_so_mp_store中的store。"
       },
-      "lineage_hash": "fef7224fe9132a84deffe0e693f8b49f928582c05f01e7d198edc764a1536573",
+      "lineage_hash": "2ae41cc24f747f957bbdd1f7bfb935926f665d47af535214f94d304ba28ffe4c",
       "object_id": "bi.ba_order_line_info",
       "path_count": 1
     },
@@ -4050,7 +4053,7 @@
         "result_overview": "最终形成当前字段 bi.ba_order_line_info.units。现有内部文档尚未说明它在业务报表中的完整口径。",
         "source_overview": "最初来自销售订单行中的商品数量。"
       },
-      "lineage_hash": "34674d5b7bb4fad0f40c158afdff2080e1afa894765195de8a4bdae038975c26",
+      "lineage_hash": "eb1bc7704d8e30d43114fcba9533b470d878c873e062594dbd5ef41d2acd1abb",
       "object_id": "bi.ba_order_line_info",
       "path_count": 1
     },
@@ -4084,7 +4087,7 @@
         "result_overview": "最终形成当前字段 bi.ba_order_line_info.upc。现有内部文档尚未说明它在业务报表中的完整口径。",
         "source_overview": "最初来自product_product中的barcode。"
       },
-      "lineage_hash": "420f3d79380f9d4c070cd59838ee82cb23452ead0d1a1b56aa589e76083fe495",
+      "lineage_hash": "ca56589e72754cd3df00488e1fdee92e83824c9c9de9c1434c96139ffa3c63c5",
       "object_id": "bi.ba_order_line_info",
       "path_count": 1
     },
@@ -4127,7 +4130,7 @@
         "result_overview": "最终形成当前字段 bi.ba_order_line_info.upgrade_labor。现有内部文档尚未说明它在业务报表中的完整口径。",
         "source_overview": "最初来自product_product中的barcode。"
       },
-      "lineage_hash": "efad657d9f5b32bf2bc9eb84d3ef84ffbfd4adeaf6efe83989d807081f7f053d",
+      "lineage_hash": "b75f651de2bcd91f04177b88e62be69e4ae81df9b43b4fb073f6d630b875594a",
       "object_id": "bi.ba_order_line_info",
       "path_count": 1
     },
@@ -4161,7 +4164,7 @@
         "result_overview": "最终形成当前字段 bi.ba_order_line_shipping_cost_organized.is_invoice_fee。现有内部文档尚未说明它在业务报表中的完整口径。",
         "source_overview": "最初来自Walmart 结算对账中的结算金额；Amazon Shipping 运费账单中的含税实际运费；Amazon Shipping 调整账单中的含税运费调整；FedEx 运费账单中的实际运费金额；Temu 运费账单中的账单总运费；UPS 运费账单中的实际运费金额；其他 2 类来源。"
       },
-      "lineage_hash": "7a5cb2ab6f3ed42bb57d2d53077e57bf9ba4091cdc6a18483fa3242b95c86f03",
+      "lineage_hash": "caa93782ec749e030063960118315c8cd4d364c6276e7cce09e14114292f6509",
       "object_id": "bi.ba_order_line_shipping_cost_organized",
       "path_count": 18
     },
@@ -4202,7 +4205,7 @@
         "result_overview": "最终形成当前字段 bi.ba_order_line_shipping_cost_organized.order_id。现有内部文档尚未说明它在业务报表中的完整口径。",
         "source_overview": "最初来自销售订单中的id。"
       },
-      "lineage_hash": "f083272b05b2a25c29309f01914cf4174449be9aab190f3513a8f33fcff435ac",
+      "lineage_hash": "c2fccce6bd53c0a900a23791b007b2bee512126f76c91b0002af4cddc840fe4a",
       "object_id": "bi.ba_order_line_shipping_cost_organized",
       "path_count": 2
     },
@@ -4243,7 +4246,7 @@
         "result_overview": "最终形成当前字段 bi.ba_order_line_shipping_cost_organized.sale_order_line_id。现有内部文档尚未说明它在业务报表中的完整口径。",
         "source_overview": "最初来自绑定销售主产品与配件配置中的是否为绑定销售中的主产品；销售订单行中的id。"
       },
-      "lineage_hash": "3fb777ee1192358e2bb62755ff50c79b79c03f979c33437398cd969dfc8e3ddd",
+      "lineage_hash": "1e1f54a5239160df2eb7e1c9a2b729c5a300670cece2c8d663b6036d314cf6a9",
       "object_id": "bi.ba_order_line_shipping_cost_organized",
       "path_count": 4
     },
@@ -4350,7 +4353,7 @@
         "result_overview": "最终在 bi.ba_order_line_shipping_cost_organized 中形成 shipping_fee：当前字段表示订单行在利润分析中承担的配送或履约成本，可能是实际结算/账单，也可能是实际费用到达前的估算值。",
         "source_overview": "最初来自Walmart 结算对账中的结算金额；Amazon Shipping 运费账单中的含税实际运费；Amazon Shipping 调整账单中的含税运费调整；FedEx 运费账单中的实际运费金额；Temu 运费账单中的账单总运费；UPS 运费账单中的实际运费金额；其他 4 类来源。"
       },
-      "lineage_hash": "edae1c5e506b18859887032348c73fb7d8be0b5a59726dff066ebfbd3608ad83",
+      "lineage_hash": "c029abf951432c6745d0085b15d22d5a60f3c5e65a8787cbbc1f61454167b24b",
       "object_id": "bi.ba_order_line_shipping_cost_organized",
       "path_count": 36
     },
@@ -4384,7 +4387,7 @@
         "result_overview": "最终形成当前字段 bi.ba_product_attribute_info.ir。现有内部文档尚未说明它在业务报表中的完整口径。",
         "source_overview": "最初来自product_template中的default_code。"
       },
-      "lineage_hash": "6fd929abe277f6e4457d9f112a4969266720a7e5b999e1d5d1873b82d27eefb5",
+      "lineage_hash": "ed81aaf19b736109a954419f0e8fdfb2d8a49d2fa391187587047d19962160be",
       "object_id": "bi.ba_product_attribute_info",
       "path_count": 1
     },
@@ -4428,7 +4431,7 @@
         "result_overview": "最终形成当前字段 bi.ba_product_attribute_info.processor_series。现有内部文档尚未说明它在业务报表中的完整口径。",
         "source_overview": "最初来自product_attribute_value中的name。"
       },
-      "lineage_hash": "690c460f5a58f769deab8a0910616b323a1dee89e792109a1ee83a9a38b5040c",
+      "lineage_hash": "5f67e428aa4d0b2108c4f39a5df00790e7aef505e7bb4f5a3c191840547b23a0",
       "object_id": "bi.ba_product_attribute_info",
       "path_count": 1
     },
@@ -4472,7 +4475,7 @@
         "result_overview": "最终形成当前字段 bi.ba_product_attribute_info.screen_size。现有内部文档尚未说明它在业务报表中的完整口径。",
         "source_overview": "最初来自product_attribute_value中的name。"
       },
-      "lineage_hash": "481e421d116a030e1853abd4fee2d07b8da794b639c19fca6645b5d3846eed2d",
+      "lineage_hash": "e172dab5a3ab15dabeaf5eb1c9654777c908ff8b854e06ff4954ec2750536ccb",
       "object_id": "bi.ba_product_attribute_info",
       "path_count": 1
     },
@@ -4516,7 +4519,7 @@
         "result_overview": "最终形成当前字段 bi.ba_product_attribute_info.touch。现有内部文档尚未说明它在业务报表中的完整口径。",
         "source_overview": "最初来自product_attribute_value中的name。"
       },
-      "lineage_hash": "f9566f463759e55e7e5573fd9f479ded248dcd7270e3b9f06fa3ffd536771e73",
+      "lineage_hash": "44e166fc493ce6af3664d127841e2cd0d6742710895d5efe0e2c0b1969dc9a3e",
       "object_id": "bi.ba_product_attribute_info",
       "path_count": 1
     },
@@ -4560,7 +4563,7 @@
         "result_overview": "最终形成当前字段 bi.ba_product_attribute_info.use_for。现有内部文档尚未说明它在业务报表中的完整口径。",
         "source_overview": "最初来自product_attribute_value中的name。"
       },
-      "lineage_hash": "9ef854969e09d522f9f4b5ad983aaba6b7a5d43ec14cb5df0bd4c60e331a6bef",
+      "lineage_hash": "3b18bb4f1c7f9b62bcd7c4bde39c291d506ad8440be8335deac7612d3aa47d73",
       "object_id": "bi.ba_product_attribute_info",
       "path_count": 1
     },
@@ -4605,7 +4608,7 @@
         "result_overview": "最终形成当前字段 bi.ba_profit_order_line_info.account_type。现有内部文档尚未说明它在业务报表中的完整口径。",
         "source_overview": "最初来自销售订单中的amz_instance_id。"
       },
-      "lineage_hash": "264c729be30f4f99b90bf8a6e9af4bee7435ea43f5ece4404f44027406a13a11",
+      "lineage_hash": "5bbc758ee18010affa7b0436e053a6a8bc0a95aae12997d551ff064bb00a751c",
       "object_id": "bi.ba_profit_order_line_info",
       "path_count": 1
     },
@@ -4639,7 +4642,7 @@
         "result_overview": "最终形成当前字段 bi.ba_profit_order_line_info.brand。现有内部文档尚未说明它在业务报表中的完整口径。",
         "source_overview": "最初来自product_brand中的name。"
       },
-      "lineage_hash": "267a585d59c16fac503dd94146f8ae41038d5e04ee5c09b3fe19252791bde842",
+      "lineage_hash": "32743e040d6ca092f7687ae309be713d9c3c068789ec2625d995d3e89f824f3b",
       "object_id": "bi.ba_profit_order_line_info",
       "path_count": 1
     },
@@ -4673,7 +4676,7 @@
         "result_overview": "最终形成当前字段 bi.ba_profit_order_line_info.bundle_sku_id。现有内部文档尚未说明它在业务报表中的完整口径。",
         "source_overview": "最初来自销售订单行中的bundle_sku_id。"
       },
-      "lineage_hash": "0a30fa132a8ed4ebfd9d2b307674f0fc0dc38986d517ceefe89da53b1331aa0e",
+      "lineage_hash": "3fc3f69bb7037a6bfd343654127489e249a67ab8f4ea9fb7e94903051f587eab",
       "object_id": "bi.ba_profit_order_line_info",
       "path_count": 1
     },
@@ -4707,7 +4710,7 @@
         "result_overview": "最终形成当前字段 bi.ba_profit_order_line_info.bundle_sku_line_id。现有内部文档尚未说明它在业务报表中的完整口径。",
         "source_overview": "最初来自销售订单行中的bundle_sku_line_id。"
       },
-      "lineage_hash": "c7a361e1298ec72f42c13a403f55e3d15e6a13b35fead8576a4394350469f4e3",
+      "lineage_hash": "e99f9e6232b0f7e2ae3e89c19fc18ebabb05027e12d07fadeda94bc0c1db45de",
       "object_id": "bi.ba_profit_order_line_info",
       "path_count": 1
     },
@@ -4741,7 +4744,7 @@
         "result_overview": "最终形成当前字段 bi.ba_profit_order_line_info.category。现有内部文档尚未说明它在业务报表中的完整口径。",
         "source_overview": "最初来自product_category中的name。"
       },
-      "lineage_hash": "49e172dc783d95ac5e6373e21edfae2fdcd66bc73690aa74df9a04cf5f077b04",
+      "lineage_hash": "d0a3d2139f04eaf0efab3a78ba863842ef75d82ecd388f1f9c438566f3c64fc2",
       "object_id": "bi.ba_profit_order_line_info",
       "path_count": 1
     },
@@ -4775,7 +4778,7 @@
         "result_overview": "最终形成当前字段 bi.ba_profit_order_line_info.category_id。现有内部文档尚未说明它在业务报表中的完整口径。",
         "source_overview": "最初来自product_category中的id。"
       },
-      "lineage_hash": "fa4347ad30cc719654b564fb682eec64c9537edadccf0a2dc05c3963c6628100",
+      "lineage_hash": "b8cb9a2453f516978951d72bbce9b6f37528e86354c7117aec073f66a7861a73",
       "object_id": "bi.ba_profit_order_line_info",
       "path_count": 1
     },
@@ -4809,7 +4812,7 @@
         "result_overview": "最终形成当前字段 bi.ba_profit_order_line_info.category_parent_left。现有内部文档尚未说明它在业务报表中的完整口径。",
         "source_overview": "最初来自product_category中的parent_left。"
       },
-      "lineage_hash": "e40bad2ce1b1635c2645016b4b60bb9b96f718b2ff735e54eb412cbf12dc46d7",
+      "lineage_hash": "07330fe0862ae6cec89705a048d065ca8b8c29f8b4a3613459f711a98db391a3",
       "object_id": "bi.ba_profit_order_line_info",
       "path_count": 1
     },
@@ -4843,7 +4846,7 @@
         "result_overview": "最终形成当前字段 bi.ba_profit_order_line_info.category_parent_right。现有内部文档尚未说明它在业务报表中的完整口径。",
         "source_overview": "最初来自product_category中的parent_right。"
       },
-      "lineage_hash": "ba0b693456e372d23f392a8353d37e2322bf59b8e13b9634045e483e64779740",
+      "lineage_hash": "15317d306603092cadec572dc6a4afe6da6c9196049b9db8537438e3b59d4386",
       "object_id": "bi.ba_profit_order_line_info",
       "path_count": 1
     },
@@ -5003,7 +5006,7 @@
         "result_overview": "最终在 bi.ba_profit_order_line_info 中形成 commission：当前字段在普通订单中表示平台佣金；在绑定销售中的配件情形中表示为了利润归零而设置的管理调整值。",
         "source_overview": "佣金金额可能来自 Walmart 或 Newegg/NeweggBusiness 平台结算，也可能由订单行销售额扣除促销后乘店铺佣金率计算；绑定销售配件还使用商品单价和单位产品成本形成管理佣金。"
       },
-      "lineage_hash": "13dbda793f9fb5e25ad0d463d8dbd19ce39afc220326475444a9c74236a3afce",
+      "lineage_hash": "0cc832fc89fce65086a84dad8042308795c896ab2ccd8411a94eb51ad76c7577",
       "object_id": "bi.ba_profit_order_line_info",
       "path_count": 19
     },
@@ -5037,7 +5040,7 @@
         "result_overview": "最终形成当前字段 bi.ba_profit_order_line_info.date_order。现有内部文档尚未说明它在业务报表中的完整口径。",
         "source_overview": "最初来自销售订单中的date_order。"
       },
-      "lineage_hash": "41a3b263f246a9217b34114c43ad56fdcfe1a0113943da6938bb547dba426e8c",
+      "lineage_hash": "2112665105d61019bdf29e49382baa0ef074991100aaaa9948f08c4cea12435c",
       "object_id": "bi.ba_profit_order_line_info",
       "path_count": 1
     },
@@ -5092,7 +5095,7 @@
         "result_overview": "最终在 bi.ba_profit_order_line_info 中形成 hardware_cost：当前字段表示销售商品额外加装硬件的成本，不是产品本体采购成本。",
         "source_overview": "最初来自销售订单行中的加装硬件成本。"
       },
-      "lineage_hash": "28871aefba9e4ee31bf642605cf3eeca4d9bb4bbd770eb39f91b466649119652",
+      "lineage_hash": "99140e1a5a54e91c1d84699695630abe18e9ea633f7f649885cf603852632e0d",
       "object_id": "bi.ba_profit_order_line_info",
       "path_count": 1
     },
@@ -5126,7 +5129,7 @@
         "result_overview": "最终形成当前字段 bi.ba_profit_order_line_info.ir。现有内部文档尚未说明它在业务报表中的完整口径。",
         "source_overview": "最初来自product_product中的default_code。"
       },
-      "lineage_hash": "7ec148c34fe2faf9e60b59542acbdf45b6cf08dd0c14520cdfde863d2b1ab057",
+      "lineage_hash": "ccdaa5f028993519f12557c57011ebc77287f2ee0eeb284b24730257aec82530",
       "object_id": "bi.ba_profit_order_line_info",
       "path_count": 1
     },
@@ -5160,7 +5163,7 @@
         "result_overview": "最终形成当前字段 bi.ba_profit_order_line_info.is_distribution。现有内部文档尚未说明它在业务报表中的完整口径。",
         "source_overview": "最初来自销售订单行中的is_distribution。"
       },
-      "lineage_hash": "ebf56a42773e71f5f09c7421a11f4a3d578426502898d7bfefcf138bee49afd0",
+      "lineage_hash": "4da08fc6272e18b11993b2ca607fcf239d477a56da88fcd34be10537c2c633c9",
       "object_id": "bi.ba_profit_order_line_info",
       "path_count": 1
     },
@@ -5199,7 +5202,7 @@
         "result_overview": "最终形成当前字段 bi.ba_profit_order_line_info.main_ir。现有内部文档尚未说明它在业务报表中的完整口径。",
         "source_overview": "最初来自product_product中的default_code。"
       },
-      "lineage_hash": "311aea3eed740002395b45388e2abf41b82985401e914432eb2fd0f4f121d979",
+      "lineage_hash": "fbd8d6a1e9491c12f7378924624322d30586307bd386d1674a5b0f1568530c95",
       "object_id": "bi.ba_profit_order_line_info",
       "path_count": 2
     },
@@ -5238,7 +5241,7 @@
         "result_overview": "最终形成当前字段 bi.ba_profit_order_line_info.main_product_id。现有内部文档尚未说明它在业务报表中的完整口径。",
         "source_overview": "最初来自product_product中的id。"
       },
-      "lineage_hash": "958e69983718911c35120f239a49aa9878a93a495713d3b4627592105b0f6228",
+      "lineage_hash": "158f78a64a919af3882b8a926d875c7073222bac911f6924710accca5b70b248",
       "object_id": "bi.ba_profit_order_line_info",
       "path_count": 2
     },
@@ -5277,7 +5280,7 @@
         "result_overview": "最终形成当前字段 bi.ba_profit_order_line_info.main_upc。现有内部文档尚未说明它在业务报表中的完整口径。",
         "source_overview": "最初来自product_product中的barcode。"
       },
-      "lineage_hash": "ceae788294f6e02b38b8f2a8bfbced02d1f47dc3fd7293e87c954bddd13bf048",
+      "lineage_hash": "ad1ffac48d58aaf7cc8a4ba9f5366a5e1320999e1f7ace4d746d9bcc273f141c",
       "object_id": "bi.ba_profit_order_line_info",
       "path_count": 2
     },
@@ -5324,7 +5327,7 @@
         "result_overview": "最终形成当前字段 bi.ba_profit_order_line_info.market_place。现有内部文档尚未说明它在业务报表中的完整口径。",
         "source_overview": "最初来自bi.ba_so_mp_store中的market_place。"
       },
-      "lineage_hash": "432856aa33da4b1189dd3b9620aeccce1cf6f8e119043c70cea70e1b5369a819",
+      "lineage_hash": "edbbc0e53214372e68c078b9af591af2c93737d80d19d8ec0b152f8aaa8397da",
       "object_id": "bi.ba_profit_order_line_info",
       "path_count": 1
     },
@@ -5376,7 +5379,7 @@
         "result_overview": "最终在 bi.ba_profit_order_line_info 中形成 operation_cost：销售订单行按平台采用商品销售额的 4% 或 8% 形成运营成本。",
         "source_overview": "最初来自销售订单行中的商品销售额。"
       },
-      "lineage_hash": "1110eef7db8e281f91eaeae5cd333704aea7e9de5b62d61a0767d6ede79eed67",
+      "lineage_hash": "0af7b74d38e71e74ca02637cef01cf60493039fa683ae280dfbc4000b92fa121",
       "object_id": "bi.ba_profit_order_line_info",
       "path_count": 1
     },
@@ -5410,7 +5413,7 @@
         "result_overview": "最终形成当前字段 bi.ba_profit_order_line_info.order_line_id。现有内部文档尚未说明它在业务报表中的完整口径。",
         "source_overview": "最初来自销售订单行中的id。"
       },
-      "lineage_hash": "16fa6d6425f4577bddb53df7853431ad30621ce4ab53c2bbc264c0c72b6bdee1",
+      "lineage_hash": "74f3076b9a64b4586bd40c7e8f24af9ce34c9b4f201b57ea6df45d97de921eaf",
       "object_id": "bi.ba_profit_order_line_info",
       "path_count": 1
     },
@@ -5483,7 +5486,7 @@
         "result_overview": "最终形成当前字段 bi.ba_profit_order_line_info.order_line_total_shipping_fee。现有内部文档尚未说明它在业务报表中的完整口径。",
         "source_overview": "最初来自Walmart 结算对账中的结算金额；Amazon Shipping 运费账单中的含税实际运费；Amazon Shipping 调整账单中的含税运费调整；FedEx 运费账单中的实际运费金额；Temu 运费账单中的账单总运费；UPS 运费账单中的实际运费金额；其他 4 类来源。"
       },
-      "lineage_hash": "a9e976eea318ec352a82fd4f6ba6c64c93fc2a68d365e33d99ddc1abfc134219",
+      "lineage_hash": "9866460aac1d980e65f7d0a2f962d1c55b5afc84c9e7b08e3c9d7129c9214b94",
       "object_id": "bi.ba_profit_order_line_info",
       "path_count": 36
     },
@@ -5517,7 +5520,7 @@
         "result_overview": "最终形成当前字段 bi.ba_profit_order_line_info.order_line_unit。现有内部文档尚未说明它在业务报表中的完整口径。",
         "source_overview": "最初来自销售订单行中的商品数量。"
       },
-      "lineage_hash": "d61038c031c67e68d21ed80c44e5acb25b9cd7b3ef1d59876124b96e9544ba62",
+      "lineage_hash": "c93238a9c468872998f52ca35a9dba1d8c88b99c8ad7eb3ead23745e0027de50",
       "object_id": "bi.ba_profit_order_line_info",
       "path_count": 1
     },
@@ -5551,7 +5554,7 @@
         "result_overview": "最终形成当前字段 bi.ba_profit_order_line_info.order_name。现有内部文档尚未说明它在业务报表中的完整口径。",
         "source_overview": "最初来自销售订单中的name。"
       },
-      "lineage_hash": "2599743fcc04831b393909b802f1bc352e6c95dd13e973bdc5c3481270abe4ef",
+      "lineage_hash": "936e653f42d3ecc34c44c1fdc7fbbcd17ba2c8153ee5be22400ba5ac7224e5ce",
       "object_id": "bi.ba_profit_order_line_info",
       "path_count": 1
     },
@@ -5618,7 +5621,7 @@
         "result_overview": "最终在 bi.ba_profit_order_line_info 中形成 price_subtotal：当前字段表示订单行销售额加上符合条件的 Walmart 平台补贴。",
         "source_overview": "最初来自Walmart 结算对账中的结算金额；销售订单行中的商品销售额。"
       },
-      "lineage_hash": "3ec2e91ca5aa9cf9ee5dd25b707c35332364438c29094b60140babb990aca155",
+      "lineage_hash": "142c7dc70e57637eebcd674425388850795bd1293c14e34a389a291b0c914e32",
       "object_id": "bi.ba_profit_order_line_info",
       "path_count": 2
     },
@@ -5668,7 +5671,7 @@
         "result_overview": "最终形成当前字段 bi.ba_profit_order_line_info.price_unit。现有内部文档尚未说明它在业务报表中的完整口径。",
         "source_overview": "最初来自Walmart 结算对账中的结算金额；销售订单行中的商品销售额、商品数量。"
       },
-      "lineage_hash": "8f21a9066ecabf084276fd2ed7a1003b528b65e35a9ecdd7faec752cea9e0ea7",
+      "lineage_hash": "54d458089a5b30fb811b7843837fb8c3559ee3d48065f58a7f8c69e46af00670",
       "object_id": "bi.ba_profit_order_line_info",
       "path_count": 3
     },
@@ -5723,7 +5726,7 @@
         "result_overview": "最终在 bi.ba_profit_order_line_info 中形成 product_cost_unit：当前字段表示销售商品在利润计算中使用的单位产品成本基础。",
         "source_overview": "最初来自销售订单行中的单位产品成本。"
       },
-      "lineage_hash": "1b51711624f97bb4c9e36857ed1c4726f01f8cbb202f50829a54f2586b78a51a",
+      "lineage_hash": "88fddd91d686a077bac021d8134cff758db86bfa111214d55027b22539b5350a",
       "object_id": "bi.ba_profit_order_line_info",
       "path_count": 1
     },
@@ -5757,7 +5760,7 @@
         "result_overview": "最终形成当前字段 bi.ba_profit_order_line_info.product_id。现有内部文档尚未说明它在业务报表中的完整口径。",
         "source_overview": "最初来自product_product中的barcode。"
       },
-      "lineage_hash": "a1264d363cf9a675ee21129f82e6c24cfc332b2efef10acefd477dc211c32f9d",
+      "lineage_hash": "579ccffa12e6876c04635a5b550ed5fdbc9102830d0618a2d20da23af86891c7",
       "object_id": "bi.ba_profit_order_line_info",
       "path_count": 1
     },
@@ -5828,7 +5831,7 @@
         "result_overview": "最终在 bi.ba_profit_order_line_info 中形成 promotion：当前字段表示从 Gross Sales 中扣除的订单产品促销折扣，不包含 Amazon promotion fee。",
         "source_overview": "最初来自Amazon 商品促销中的商品促销折扣。"
       },
-      "lineage_hash": "8b6f496c16785aed6f48faf4820976423f9fa58d6f842bcf9985ea178f6f332c",
+      "lineage_hash": "6a059adc1d9239fe1535fb43b12122076f31cc01491a2b608e3fa9977816437d",
       "object_id": "bi.ba_profit_order_line_info",
       "path_count": 1
     },
@@ -5867,7 +5870,7 @@
         "result_overview": "最终形成当前字段 bi.ba_profit_order_line_info.removed_hardware。现有内部文档尚未说明它在业务报表中的完整口径。",
         "source_overview": "最初来自销售订单行中的removed_hardware。"
       },
-      "lineage_hash": "07fe1705fa43b3d9dc46d34db3a78d2aee29e1db3f6e4d8e683ccb20570bd2d5",
+      "lineage_hash": "9aac48457145c857af238bd68423600442665e1a4dc17f75af68f489f8c28d74",
       "object_id": "bi.ba_profit_order_line_info",
       "path_count": 1
     },
@@ -5914,7 +5917,7 @@
         "result_overview": "最终形成当前字段 bi.ba_profit_order_line_info.sku。现有内部文档尚未说明它在业务报表中的完整口径。",
         "source_overview": "最初来自amazon_product_sku中的name；cwzy_bundle_sku中的name；销售订单行中的sku。"
       },
-      "lineage_hash": "84d839968efc9a457c17f8cbb14374db95c827e60454c2decfaacc74dca424fd",
+      "lineage_hash": "b4b00990239f28526636587466b7843721f2217278a7471c752fcf12e31bf410",
       "object_id": "bi.ba_profit_order_line_info",
       "path_count": 3
     },
@@ -5961,7 +5964,7 @@
         "result_overview": "最终形成当前字段 bi.ba_profit_order_line_info.store。现有内部文档尚未说明它在业务报表中的完整口径。",
         "source_overview": "最初来自bi.ba_so_mp_store中的store。"
       },
-      "lineage_hash": "0a147137949e4510918cc6e366c1c5ca1b8b3836e80997ba6e15c9fc7d85e164",
+      "lineage_hash": "532767f34380cf37722c31531894c631fc242d7c6ca9e8fca5a78f9a8b1e8d39",
       "object_id": "bi.ba_profit_order_line_info",
       "path_count": 1
     },
@@ -5995,7 +5998,7 @@
         "result_overview": "最终形成当前字段 bi.ba_profit_order_line_info.units。现有内部文档尚未说明它在业务报表中的完整口径。",
         "source_overview": "最初来自销售订单行中的商品数量。"
       },
-      "lineage_hash": "8456837fcbb6b052eece96f246c18b355c3ebe34fec08908989c682337d8fe96",
+      "lineage_hash": "8760eac7dedb2ec178e2e04d7473ad180cf3af00cb7df04c4ceab808f6a0a926",
       "object_id": "bi.ba_profit_order_line_info",
       "path_count": 1
     },
@@ -6029,7 +6032,7 @@
         "result_overview": "最终形成当前字段 bi.ba_profit_order_line_info.upc。现有内部文档尚未说明它在业务报表中的完整口径。",
         "source_overview": "最初来自product_product中的barcode。"
       },
-      "lineage_hash": "35b2a6b5d4341065bb3b4311fbbc04e48c58abcb439fc1517da4e9e14da4f51c",
+      "lineage_hash": "1858720880fa330f9722bdb8b8051e0624c1d54dd3ce343b055a1a6c6960a28d",
       "object_id": "bi.ba_profit_order_line_info",
       "path_count": 1
     },
@@ -6072,7 +6075,7 @@
         "result_overview": "最终形成当前字段 bi.ba_profit_order_line_info.upgrade_labor。现有内部文档尚未说明它在业务报表中的完整口径。",
         "source_overview": "最初来自product_product中的barcode。"
       },
-      "lineage_hash": "891c58d79bbfa83e8dd0081f45766a3dc5d48399caf875ddc8e9096f7f332223",
+      "lineage_hash": "2fd7a41abbe64fdf9868936b682381a30e692774559947e2303bbeeca320a692",
       "object_id": "bi.ba_profit_order_line_info",
       "path_count": 1
     },
@@ -6153,7 +6156,7 @@
         "result_overview": "最终形成当前字段 bi.ba_so_mp_store.order_id。现有内部文档尚未说明它在业务报表中的完整口径。",
         "source_overview": "最初来自销售订单中的id。"
       },
-      "lineage_hash": "795fe30809362bed0064ccccda5a469ff011db9afb6d3f5a3523186e755e07b5",
+      "lineage_hash": "f931564a6db1517300706f6395641ab9e3afcaa874a8f7c40858b34ca7a523a0",
       "object_id": "bi.ba_so_mp_store",
       "path_count": 1
     },
@@ -6265,7 +6268,7 @@
         "result_overview": "最终在 bi.ba_store_commission 中形成 commission_rate：将不同平台、店铺及生效期间的佣金率配置整理为统一字段，供销售订单匹配使用。",
         "source_overview": "佣金率配置来自 Amazon、Walmart、Newegg 和其他店铺配置；Newegg 在 2024-07-01 以前还使用按生效期间定义的 10%、8% 和 5% 历史固定佣金率。"
       },
-      "lineage_hash": "b81277b50cc08f553fce50d8aecd84bf2b7211ca7b234a714e2789ceeb7463b8",
+      "lineage_hash": "6801c862623ee5e1fee9576135e08cd8a41e6aae1bca8f2f593b6ecb225145d2",
       "object_id": "bi.ba_store_commission",
       "path_count": 11
     },
@@ -6309,7 +6312,7 @@
         "result_overview": "最终形成当前字段 bi.ba_store_commission.end_date。现有内部文档尚未说明它在业务报表中的完整口径。",
         "source_overview": "没有可继续追溯的业务源字段；当前值来自固定填充 2023-10-31, 2023-11-30, 2024-06-30, NULL。"
       },
-      "lineage_hash": "0a23de23a04d4a862ac4ae29597e2b73e05a233ae7c66f9bec9958c858690be0",
+      "lineage_hash": "2605368f05ac0084ea6ee18122d4766116b8f0754d49fe629f54f0258d39dc79",
       "object_id": "bi.ba_store_commission",
       "path_count": 7
     },
@@ -6351,7 +6354,7 @@
         "result_overview": "最终形成当前字段 bi.ba_store_commission.origin。现有内部文档尚未说明它在业务报表中的完整口径。",
         "source_overview": "没有可继续追溯的业务源字段；当前值来自固定填充 amazon, newegg, shipstation, walmart。"
       },
-      "lineage_hash": "a323f4c67af6baad160017d5e97d4a82e43d929a82e3cc023281312f904c372b",
+      "lineage_hash": "f20ec005d765f2be2d1e6245811871cf8cfde31c122f9287cb2c2cf836d6ecf0",
       "object_id": "bi.ba_store_commission",
       "path_count": 4
     },
@@ -6395,7 +6398,7 @@
         "result_overview": "最终形成当前字段 bi.ba_store_commission.start_date。现有内部文档尚未说明它在业务报表中的完整口径。",
         "source_overview": "没有可继续追溯的业务源字段；当前值来自固定填充 2023-11-01, 2023-12-01, 2024-07-01, NULL。"
       },
-      "lineage_hash": "d6d36a83946e7c93f9df65daae39c113d57ace52a0f66323aa064517a510ee02",
+      "lineage_hash": "00d5554781f41114d14533ec903ef9aae63bc78bfb4c2ba42e8a017317a783d7",
       "object_id": "bi.ba_store_commission",
       "path_count": 7
     },
@@ -6443,7 +6446,7 @@
         "result_overview": "最终形成当前字段 bi.ba_store_commission.store。现有内部文档尚未说明它在业务报表中的完整口径。",
         "source_overview": "最初来自Amazon 店铺佣金设置中的id；其他店铺佣金设置中的id；Newegg 店铺佣金设置中的id；Walmart 店铺佣金设置中的id。"
       },
-      "lineage_hash": "ebf1ad57ab676a896907837f9138cde87842cb130f865258ba80ecbb04811ace",
+      "lineage_hash": "6487b6e81578634a9d5ae48120243fb2da16bfc32da14644b4baafa99f4131bb",
       "object_id": "bi.ba_store_commission",
       "path_count": 4
     },
@@ -6488,7 +6491,7 @@
         "result_overview": "最终形成当前字段 bi.ba_store_commission.store_id。现有内部文档尚未说明它在业务报表中的完整口径。",
         "source_overview": "最初来自Amazon 店铺佣金设置中的id；其他店铺佣金设置中的id；Newegg 店铺佣金设置中的id；Walmart 店铺佣金设置中的id。"
       },
-      "lineage_hash": "45080effbc9a2be3a25a88672888b4658d8ea89d5391db92f89799564eca9718",
+      "lineage_hash": "141bbf5c1fb322cecc47573e9ec54f24b40d74891e2ee2fcdc74d68fe8a25f7a",
       "object_id": "bi.ba_store_commission",
       "path_count": 4
     },
@@ -6536,7 +6539,7 @@
         "result_overview": "最终形成当前字段 bi.bi_pm_sku_ir_marketplace_mapping.asin。现有内部文档尚未说明它在业务报表中的完整口径。",
         "source_overview": "最初来自amazon_product_asin中的name；其他店铺佣金设置中的name；public.newegg_sku中的name。部分不适用的记录类型使用固定值 Amazon, NULL, Walmart。"
       },
-      "lineage_hash": "4c58e40d54e93465ffd9b598cf5a5f3bcf6941006f194f687595d0f4c540c3c8",
+      "lineage_hash": "a47c88109e376d99def212b50b009f382d89b8f32e9d6cf357f4d952d126eb50",
       "object_id": "bi.bi_pm_sku_ir_marketplace_mapping",
       "path_count": 9
     },
@@ -6587,7 +6590,7 @@
         "result_overview": "最终形成当前字段 bi.bi_pm_sku_ir_marketplace_mapping.condition。现有内部文档尚未说明它在业务报表中的完整口径。",
         "source_overview": "最初来自amazon_product_ept中的condition；amazon_product_sku中的name；cwzy_bundle_sku中的name、source；绑定销售主产品与配件配置中的default_code；cwzy_shipstation_sku中的condition、sku；其他店铺佣金设置中的name；其他 3 类来源。部分不适用的记录类型使用固定值 Amazon, Walmart, new。"
       },
-      "lineage_hash": "c5ab183f55024b3a83afbb926abacac81293715255ca0c499d34336303ad2e05",
+      "lineage_hash": "bf7845ef07c2c896d0248d5c8c61b597bc011c6c2991768ae6a21bc5b4b127b7",
       "object_id": "bi.bi_pm_sku_ir_marketplace_mapping",
       "path_count": 22
     },
@@ -6629,7 +6632,7 @@
         "result_overview": "最终形成当前字段 bi.bi_pm_sku_ir_marketplace_mapping.ir。现有内部文档尚未说明它在业务报表中的完整口径。",
         "source_overview": "最初来自绑定销售主产品与配件配置中的default_code；product_template中的default_code。"
       },
-      "lineage_hash": "f33d4d9df7ebfdbd5913afc67b981f36aa7e2d08ae58ee28db8e946c11275222",
+      "lineage_hash": "ee4c869e1021624bdbe8702b08684b306a0f019a5a652b3a0669f6ad1f179439",
       "object_id": "bi.bi_pm_sku_ir_marketplace_mapping",
       "path_count": 2
     },
@@ -6671,7 +6674,7 @@
         "result_overview": "最终形成当前字段 bi.bi_pm_sku_ir_marketplace_mapping.is_bundle_sku。现有内部文档尚未说明它在业务报表中的完整口径。",
         "source_overview": "没有可继续追溯的业务源字段；当前值来自固定填充 0, 1。"
       },
-      "lineage_hash": "3b8d90dcdd0c570b7f3605096b1f456dac3576501171688c011fd1f8c115d0e4",
+      "lineage_hash": "2e684eec1417b0007dc830a3142326eb65a2b13ed316a22f2cf309950332c8c5",
       "object_id": "bi.bi_pm_sku_ir_marketplace_mapping",
       "path_count": 2
     },
@@ -6717,7 +6720,7 @@
         "result_overview": "最终形成当前字段 bi.bi_pm_sku_ir_marketplace_mapping.is_primary_product。现有内部文档尚未说明它在业务报表中的完整口径。",
         "source_overview": "最初来自绑定销售主产品与配件配置中的是否为绑定销售中的主产品。部分不适用的记录类型使用固定值 TRUE。"
       },
-      "lineage_hash": "85a82db5080cbfd68da145b4905b3623f6051fcdc36146d2b978fc4972786929",
+      "lineage_hash": "cfdfa1e10ffefa531791a7243a01be5a8550b2d16f444d259123028fa9fd429c",
       "object_id": "bi.bi_pm_sku_ir_marketplace_mapping",
       "path_count": 2
     },
@@ -6759,7 +6762,7 @@
         "result_overview": "最终形成当前字段 bi.bi_pm_sku_ir_marketplace_mapping.marketplace。现有内部文档尚未说明它在业务报表中的完整口径。",
         "source_overview": "最初来自cwzy_bundle_sku中的source；其他店铺佣金设置中的name；public.newegg_sku中的name。部分不适用的记录类型使用固定值 Amazon, Walmart。"
       },
-      "lineage_hash": "8ed099e4ac505e90169d3dceacbd73659118ed9d4bd0bd342cb8fbd770f14da4",
+      "lineage_hash": "52cd84ae8611f944e05d190b72dd7af9f3efe2a5d19a8fe38f87a45e6099cd49",
       "object_id": "bi.bi_pm_sku_ir_marketplace_mapping",
       "path_count": 6
     },
@@ -6793,7 +6796,7 @@
         "result_overview": "最终形成当前字段 bi.bi_pm_sku_ir_marketplace_mapping.origin_ir。现有内部文档尚未说明它在业务报表中的完整口径。",
         "source_overview": "最初来自product_product中的default_code；product_template中的default_code。"
       },
-      "lineage_hash": "6c187dc3296c843748a09ed3db34f962412545acc58a88b6b41d18283a3699ed",
+      "lineage_hash": "f96aeca19341b70c0904e3372c00da21229aeaf4ee31006e3411b6e2383b3e26",
       "object_id": "bi.bi_pm_sku_ir_marketplace_mapping",
       "path_count": 4
     },
@@ -6838,7 +6841,7 @@
         "result_overview": "最终形成当前字段 bi.bi_pm_sku_ir_marketplace_mapping.sku。现有内部文档尚未说明它在业务报表中的完整口径。",
         "source_overview": "最初来自amazon_product_sku中的name；cwzy_bundle_sku中的name；cwzy_shipstation_sku中的sku；public.newegg_sku中的name；public.walmart_sku中的name。"
       },
-      "lineage_hash": "8d87f2505e86f4d46453c68c60d19edc68d7bb67672c87ec9893ee20987f20f6",
+      "lineage_hash": "ed9216906eb42b90bcd8aea549b2f8681e6ef996f7d3bb83c7ac1d9289212f94",
       "object_id": "bi.bi_pm_sku_ir_marketplace_mapping",
       "path_count": 5
     },
@@ -6872,7 +6875,7 @@
         "result_overview": "最终形成当前字段 bi.bundle_sku_primary_product.bundle_sku。现有内部文档尚未说明它在业务报表中的完整口径。",
         "source_overview": "最初来自cwzy_bundle_sku中的name。"
       },
-      "lineage_hash": "c00b67dffaf0b3b65c6ec842a329cdbea7316df228b4d1a63a23183e90a8e9dd",
+      "lineage_hash": "b884cab77a5c36051e46ec22cecee27ede60901ad55d9a063719c8c5cfe7e91d",
       "object_id": "bi.bundle_sku_primary_product",
       "path_count": 1
     },
@@ -6906,7 +6909,7 @@
         "result_overview": "最终形成当前字段 bi.bundle_sku_primary_product.bundle_sku_id。现有内部文档尚未说明它在业务报表中的完整口径。",
         "source_overview": "最初来自绑定销售主产品与配件配置中的bundle_sku_id。"
       },
-      "lineage_hash": "f1f9b6d4f38ffefbeed7dd9d830f3502886548607f3680a16ef4243145609cff",
+      "lineage_hash": "833ff232adc9dfe46bfda0b16e452dea469f838f8539e08599e5ea1180923007",
       "object_id": "bi.bundle_sku_primary_product",
       "path_count": 1
     },
@@ -6940,7 +6943,7 @@
         "result_overview": "最终形成当前字段 bi.bundle_sku_primary_product.bundle_sku_line_id。现有内部文档尚未说明它在业务报表中的完整口径。",
         "source_overview": "最初来自绑定销售主产品与配件配置中的id。"
       },
-      "lineage_hash": "3db393b6ce3e74314e840fca8caa7d009cdb8e6febe2ff9f38b84c9ee2187f73",
+      "lineage_hash": "980ac67d2daa589f266bab1b25edc2e33f3d5e96e43169defdc8c544a68185bd",
       "object_id": "bi.bundle_sku_primary_product",
       "path_count": 1
     },
@@ -6974,7 +6977,7 @@
         "result_overview": "最终形成当前字段 bi.bundle_sku_primary_product.bundle_sku_primary_ir。现有内部文档尚未说明它在业务报表中的完整口径。",
         "source_overview": "最初来自绑定销售主产品与配件配置中的default_code。"
       },
-      "lineage_hash": "237e8440d03c1d35c7c841beb2872a7c4b35033969b8942445e23eabfd856b1a",
+      "lineage_hash": "7572fcdd169fcf4bf6d21312d6dd50f8f078be0ee6a731e79de69126bac229c4",
       "object_id": "bi.bundle_sku_primary_product",
       "path_count": 1
     },
@@ -7013,7 +7016,7 @@
         "result_overview": "最终形成当前字段 bi.bundle_sku_primary_product.bundle_sku_primary_main_ir。现有内部文档尚未说明它在业务报表中的完整口径。",
         "source_overview": "最初来自product_product中的default_code。"
       },
-      "lineage_hash": "53a740772414ecbdf6ce829cf4acdb487662e644fc716332c730f27342314787",
+      "lineage_hash": "8635d267113636f6440dfd006ca5a3d046e5697cd0856b9f9c0ac852188f8a72",
       "object_id": "bi.bundle_sku_primary_product",
       "path_count": 2
     }
@@ -7021,6 +7024,98 @@
   "format_version": "exact-field-history-v3",
   "path_semantics": "VALUE_CONTRIBUTION_ONLY; CASE condition inputs remain SQL evidence, not value origins.",
   "quality_profile": "STRICT_EVIDENCE_MVP",
-  "scope_object_count": 58,
+  "scope_object_count": 60,
+  "suppressed_fields": [
+    {
+      "field_key": "bi.ba_bfcm_hourly_ads_data_by_campaign::total_impressions",
+      "reason": "SQL-equivalent business-display alias of accu_impressions; not used by the dashboard.",
+      "status": "PENDING_SOURCE_REMOVAL"
+    },
+    {
+      "field_key": "bi.ba_bfcm_hourly_ads_data_by_campaign::total_clicks",
+      "reason": "SQL-equivalent business-display alias of accu_clicks; not used by the dashboard.",
+      "status": "PENDING_SOURCE_REMOVAL"
+    },
+    {
+      "field_key": "bi.ba_bfcm_hourly_ads_data_by_campaign::total_cost",
+      "reason": "SQL-equivalent business-display alias of accu_cost; not used by the dashboard.",
+      "status": "PENDING_SOURCE_REMOVAL"
+    },
+    {
+      "field_key": "bi.ba_bfcm_hourly_ads_data_by_campaign::total_purchases",
+      "reason": "SQL-equivalent business-display alias of accu_ads_orders; not used by the dashboard.",
+      "status": "PENDING_SOURCE_REMOVAL"
+    },
+    {
+      "field_key": "bi.ba_bfcm_hourly_ads_data_by_campaign::total_sales",
+      "reason": "SQL-equivalent business-display alias of accu_ads_sales; not used by the dashboard.",
+      "status": "PENDING_SOURCE_REMOVAL"
+    },
+    {
+      "field_key": "bi.ba_bfcm_hourly_ads_data_by_campaign::total_units",
+      "reason": "SQL-equivalent business-display alias of accu_ads_units; not used by the dashboard.",
+      "status": "PENDING_SOURCE_REMOVAL"
+    },
+    {
+      "field_key": "bi.ba_bfcm_hourly_ads_data_by_campaign::hourly_purchases",
+      "reason": "SQL-equivalent business-display alias of hourly_ads_orders; not used by the dashboard.",
+      "status": "PENDING_SOURCE_REMOVAL"
+    },
+    {
+      "field_key": "bi.ba_bfcm_hourly_ads_data_by_campaign::hourly_sales",
+      "reason": "SQL-equivalent business-display alias of hourly_ads_sales; not used by the dashboard.",
+      "status": "PENDING_SOURCE_REMOVAL"
+    },
+    {
+      "field_key": "bi.ba_bfcm_hourly_ads_data_by_campaign::hourly_units",
+      "reason": "SQL-equivalent business-display alias of hourly_ads_units; not used by the dashboard.",
+      "status": "PENDING_SOURCE_REMOVAL"
+    },
+    {
+      "field_key": "bi.ba_bfcm_hourly_ads_data_by_targeting::total_impressions",
+      "reason": "SQL-equivalent business-display alias of accu_impressions; not used by the dashboard.",
+      "status": "PENDING_SOURCE_REMOVAL"
+    },
+    {
+      "field_key": "bi.ba_bfcm_hourly_ads_data_by_targeting::total_clicks",
+      "reason": "SQL-equivalent business-display alias of accu_clicks; not used by the dashboard.",
+      "status": "PENDING_SOURCE_REMOVAL"
+    },
+    {
+      "field_key": "bi.ba_bfcm_hourly_ads_data_by_targeting::total_cost",
+      "reason": "SQL-equivalent business-display alias of accu_cost; not used by the dashboard.",
+      "status": "PENDING_SOURCE_REMOVAL"
+    },
+    {
+      "field_key": "bi.ba_bfcm_hourly_ads_data_by_targeting::total_purchases",
+      "reason": "SQL-equivalent business-display alias of accu_ads_orders; not used by the dashboard.",
+      "status": "PENDING_SOURCE_REMOVAL"
+    },
+    {
+      "field_key": "bi.ba_bfcm_hourly_ads_data_by_targeting::total_sales",
+      "reason": "SQL-equivalent business-display alias of accu_ads_sales; not used by the dashboard.",
+      "status": "PENDING_SOURCE_REMOVAL"
+    },
+    {
+      "field_key": "bi.ba_bfcm_hourly_ads_data_by_targeting::total_units",
+      "reason": "SQL-equivalent business-display alias of accu_ads_units; not used by the dashboard.",
+      "status": "PENDING_SOURCE_REMOVAL"
+    },
+    {
+      "field_key": "bi.ba_bfcm_hourly_ads_data_by_targeting::hourly_purchases",
+      "reason": "SQL-equivalent business-display alias of hourly_ads_orders; not used by the dashboard.",
+      "status": "PENDING_SOURCE_REMOVAL"
+    },
+    {
+      "field_key": "bi.ba_bfcm_hourly_ads_data_by_targeting::hourly_sales",
+      "reason": "SQL-equivalent business-display alias of hourly_ads_sales; not used by the dashboard.",
+      "status": "PENDING_SOURCE_REMOVAL"
+    },
+    {
+      "field_key": "bi.ba_bfcm_hourly_ads_data_by_targeting::hourly_units",
+      "reason": "SQL-equivalent business-display alias of hourly_ads_units; not used by the dashboard.",
+      "status": "PENDING_SOURCE_REMOVAL"
+    }
+  ],
   "target_object": "bi.ba_mv_profit_order_line_and_ad_info"
 }

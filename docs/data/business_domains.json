@@ -46,6 +46,17 @@
   ],
   "assignments": [
     {
+      "entity_id": "amazon_custom_optionvalue_v3_3",
+      "primary_domain": "UNCLASSIFIED",
+      "related_domains": [],
+      "domain_ids": [
+        "UNCLASSIFIED"
+      ],
+      "entity_role": "CORE_BUSINESS_ENTITY",
+      "status": "CANDIDATE",
+      "basis": "ordered object-name pattern plus SQL relationship usage; requires business review"
+    },
+    {
       "entity_id": "amazon_custom_v3_3",
       "primary_domain": "UNCLASSIFIED",
       "related_domains": [],
@@ -64,6 +75,17 @@
         "PRODUCT_MASTER"
       ],
       "entity_role": "SHARED_MASTER_DATA",
+      "status": "CANDIDATE",
+      "basis": "ordered object-name pattern plus SQL relationship usage; requires business review"
+    },
+    {
+      "entity_id": "amazon_marketplace_ept",
+      "primary_domain": "UNCLASSIFIED",
+      "related_domains": [],
+      "domain_ids": [
+        "UNCLASSIFIED"
+      ],
+      "entity_role": "CORE_BUSINESS_ENTITY",
       "status": "CANDIDATE",
       "basis": "ordered object-name pattern plus SQL relationship usage; requires business review"
     },
@@ -106,6 +128,17 @@
       "related_domains": [],
       "domain_ids": [
         "ORDER_TRANSACTION"
+      ],
+      "entity_role": "CORE_BUSINESS_ENTITY",
+      "status": "CANDIDATE",
+      "basis": "ordered object-name pattern plus SQL relationship usage; requires business review"
+    },
+    {
+      "entity_id": "amazon_seller_ept",
+      "primary_domain": "UNCLASSIFIED",
+      "related_domains": [],
+      "domain_ids": [
+        "UNCLASSIFIED"
       ],
       "entity_role": "CORE_BUSINESS_ENTITY",
       "status": "CANDIDATE",
@@ -311,6 +344,17 @@
       "basis": "ordered object-name pattern plus SQL relationship usage; requires business review"
     },
     {
+      "entity_id": "bi.ba_bfcm_hourly_ads_data_by_campaign",
+      "primary_domain": "ADVERTISING",
+      "related_domains": [],
+      "domain_ids": [
+        "ADVERTISING"
+      ],
+      "entity_role": "DERIVED_VIEW",
+      "status": "CANDIDATE",
+      "basis": "ordered object-name pattern plus SQL relationship usage; requires business review"
+    },
+    {
       "entity_id": "bi.ba_bfcm_hourly_ads_data_by_product_line",
       "primary_domain": "ADVERTISING",
       "related_domains": [
@@ -319,6 +363,17 @@
       "domain_ids": [
         "ADVERTISING",
         "PRODUCT_MASTER"
+      ],
+      "entity_role": "DERIVED_VIEW",
+      "status": "CANDIDATE",
+      "basis": "ordered object-name pattern plus SQL relationship usage; requires business review"
+    },
+    {
+      "entity_id": "bi.ba_bfcm_hourly_ads_data_by_targeting",
+      "primary_domain": "ADVERTISING",
+      "related_domains": [],
+      "domain_ids": [
+        "ADVERTISING"
       ],
       "entity_role": "DERIVED_VIEW",
       "status": "CANDIDATE",
@@ -854,6 +909,28 @@
       "basis": "ordered object-name pattern plus SQL relationship usage; requires business review"
     },
     {
+      "entity_id": "bi.promo_campaign_alert",
+      "primary_domain": "ADVERTISING",
+      "related_domains": [],
+      "domain_ids": [
+        "ADVERTISING"
+      ],
+      "entity_role": "DERIVED_VIEW",
+      "status": "CANDIDATE",
+      "basis": "ordered object-name pattern plus SQL relationship usage; requires business review"
+    },
+    {
+      "entity_id": "bi.promo_targeting_alert",
+      "primary_domain": "ADVERTISING",
+      "related_domains": [],
+      "domain_ids": [
+        "ADVERTISING"
+      ],
+      "entity_role": "DERIVED_VIEW",
+      "status": "CANDIDATE",
+      "basis": "ordered object-name pattern plus SQL relationship usage; requires business review"
+    },
+    {
       "entity_id": "bi_pm_amazon_sku_ir_mapping",
       "primary_domain": "PRODUCT_MASTER",
       "related_domains": [],
@@ -978,6 +1055,17 @@
       "basis": "ordered object-name pattern plus SQL relationship usage; requires business review"
     },
     {
+      "entity_id": "datas.ads_console_targeting_report",
+      "primary_domain": "ADVERTISING",
+      "related_domains": [],
+      "domain_ids": [
+        "ADVERTISING"
+      ],
+      "entity_role": "EXTERNAL_RECONCILIATION_SOURCE",
+      "status": "CANDIDATE",
+      "basis": "ordered object-name pattern plus SQL relationship usage; requires business review"
+    },
+    {
       "entity_id": "datas.daily_product_info",
       "primary_domain": "PRODUCT_MASTER",
       "related_domains": [],
@@ -1052,6 +1140,28 @@
       "related_domains": [],
       "domain_ids": [
         "ADVERTISING"
+      ],
+      "entity_role": "EXTERNAL_RECONCILIATION_SOURCE",
+      "status": "CANDIDATE",
+      "basis": "ordered object-name pattern plus SQL relationship usage; requires business review"
+    },
+    {
+      "entity_id": "datas.promo_alert_parameters",
+      "primary_domain": "UNCLASSIFIED",
+      "related_domains": [],
+      "domain_ids": [
+        "UNCLASSIFIED"
+      ],
+      "entity_role": "EXTERNAL_RECONCILIATION_SOURCE",
+      "status": "CANDIDATE",
+      "basis": "ordered object-name pattern plus SQL relationship usage; requires business review"
+    },
+    {
+      "entity_id": "datas.promo_alert_rule_parameters",
+      "primary_domain": "UNCLASSIFIED",
+      "related_domains": [],
+      "domain_ids": [
+        "UNCLASSIFIED"
       ],
       "entity_role": "EXTERNAL_RECONCILIATION_SOURCE",
       "status": "CANDIDATE",
@@ -1243,6 +1353,17 @@
       "basis": "ordered object-name pattern plus SQL relationship usage; requires business review"
     },
     {
+      "entity_id": "datas.walmart_snapshot_aditem",
+      "primary_domain": "UNCLASSIFIED",
+      "related_domains": [],
+      "domain_ids": [
+        "UNCLASSIFIED"
+      ],
+      "entity_role": "EXTERNAL_RECONCILIATION_SOURCE",
+      "status": "CANDIDATE",
+      "basis": "ordered object-name pattern plus SQL relationship usage; requires business review"
+    },
+    {
       "entity_id": "fbm_return_sn_history",
       "primary_domain": "ORDER_TRANSACTION",
       "related_domains": [],
@@ -1355,6 +1476,317 @@
         "ORDER_TRANSACTION"
       ],
       "entity_role": "CORE_BUSINESS_ENTITY",
+      "status": "CANDIDATE",
+      "basis": "ordered object-name pattern plus SQL relationship usage; requires business review"
+    },
+    {
+      "entity_id": "pco_ads.v_prod_listing_health",
+      "primary_domain": "ADVERTISING",
+      "related_domains": [],
+      "domain_ids": [
+        "ADVERTISING"
+      ],
+      "entity_role": "DERIVED_VIEW",
+      "status": "CANDIDATE",
+      "basis": "ordered object-name pattern plus SQL relationship usage; requires business review"
+    },
+    {
+      "entity_id": "pco_ads.v_sa_ir_sales",
+      "primary_domain": "ADVERTISING",
+      "related_domains": [],
+      "domain_ids": [
+        "ADVERTISING"
+      ],
+      "entity_role": "DERIVED_VIEW",
+      "status": "CANDIDATE",
+      "basis": "ordered object-name pattern plus SQL relationship usage; requires business review"
+    },
+    {
+      "entity_id": "pco_ads.v_sa_sku_sales",
+      "primary_domain": "ADVERTISING",
+      "related_domains": [
+        "PRODUCT_MASTER"
+      ],
+      "domain_ids": [
+        "ADVERTISING",
+        "PRODUCT_MASTER"
+      ],
+      "entity_role": "DERIVED_VIEW",
+      "status": "CANDIDATE",
+      "basis": "ordered object-name pattern plus SQL relationship usage; requires business review"
+    },
+    {
+      "entity_id": "pco_ads.v_sa_store_sales",
+      "primary_domain": "ADVERTISING",
+      "related_domains": [],
+      "domain_ids": [
+        "ADVERTISING"
+      ],
+      "entity_role": "DERIVED_VIEW",
+      "status": "CANDIDATE",
+      "basis": "ordered object-name pattern plus SQL relationship usage; requires business review"
+    },
+    {
+      "entity_id": "pco_dwd.bridge_listing_product",
+      "primary_domain": "PRODUCT_MASTER",
+      "related_domains": [],
+      "domain_ids": [
+        "PRODUCT_MASTER"
+      ],
+      "entity_role": "SHARED_MASTER_DATA",
+      "status": "CANDIDATE",
+      "basis": "ordered object-name pattern plus SQL relationship usage; requires business review"
+    },
+    {
+      "entity_id": "pco_dwd.dim_amazon_store_mapping",
+      "primary_domain": "UNCLASSIFIED",
+      "related_domains": [],
+      "domain_ids": [
+        "UNCLASSIFIED"
+      ],
+      "entity_role": "CORE_BUSINESS_ENTITY",
+      "status": "CANDIDATE",
+      "basis": "ordered object-name pattern plus SQL relationship usage; requires business review"
+    },
+    {
+      "entity_id": "pco_dwd.dim_platform_listing",
+      "primary_domain": "UNCLASSIFIED",
+      "related_domains": [],
+      "domain_ids": [
+        "UNCLASSIFIED"
+      ],
+      "entity_role": "CORE_BUSINESS_ENTITY",
+      "status": "CANDIDATE",
+      "basis": "ordered object-name pattern plus SQL relationship usage; requires business review"
+    },
+    {
+      "entity_id": "pco_dwd.dim_platform_store",
+      "primary_domain": "UNCLASSIFIED",
+      "related_domains": [],
+      "domain_ids": [
+        "UNCLASSIFIED"
+      ],
+      "entity_role": "CORE_BUSINESS_ENTITY",
+      "status": "CANDIDATE",
+      "basis": "ordered object-name pattern plus SQL relationship usage; requires business review"
+    },
+    {
+      "entity_id": "pco_dwd.dim_product",
+      "primary_domain": "PRODUCT_MASTER",
+      "related_domains": [],
+      "domain_ids": [
+        "PRODUCT_MASTER"
+      ],
+      "entity_role": "SHARED_MASTER_DATA",
+      "status": "CANDIDATE",
+      "basis": "ordered object-name pattern plus SQL relationship usage; requires business review"
+    },
+    {
+      "entity_id": "pco_dwd.dwd_prod_amazon_listing_di",
+      "primary_domain": "UNCLASSIFIED",
+      "related_domains": [],
+      "domain_ids": [
+        "UNCLASSIFIED"
+      ],
+      "entity_role": "CORE_BUSINESS_ENTITY",
+      "status": "CANDIDATE",
+      "basis": "ordered object-name pattern plus SQL relationship usage; requires business review"
+    },
+    {
+      "entity_id": "pco_dwd.v_src_amazon_listing_mapped",
+      "primary_domain": "UNCLASSIFIED",
+      "related_domains": [],
+      "domain_ids": [
+        "UNCLASSIFIED"
+      ],
+      "entity_role": "DERIVED_VIEW",
+      "status": "CANDIDATE",
+      "basis": "ordered object-name pattern plus SQL relationship usage; requires business review"
+    },
+    {
+      "entity_id": "pco_dwd.v_src_listing",
+      "primary_domain": "UNCLASSIFIED",
+      "related_domains": [],
+      "domain_ids": [
+        "UNCLASSIFIED"
+      ],
+      "entity_role": "DERIVED_VIEW",
+      "status": "CANDIDATE",
+      "basis": "ordered object-name pattern plus SQL relationship usage; requires business review"
+    },
+    {
+      "entity_id": "pco_dwd.v_src_listing_candidate",
+      "primary_domain": "UNCLASSIFIED",
+      "related_domains": [],
+      "domain_ids": [
+        "UNCLASSIFIED"
+      ],
+      "entity_role": "DERIVED_VIEW",
+      "status": "CANDIDATE",
+      "basis": "ordered object-name pattern plus SQL relationship usage; requires business review"
+    },
+    {
+      "entity_id": "pco_dwd.v_src_listing_relation",
+      "primary_domain": "UNCLASSIFIED",
+      "related_domains": [],
+      "domain_ids": [
+        "UNCLASSIFIED"
+      ],
+      "entity_role": "DERIVED_VIEW",
+      "status": "CANDIDATE",
+      "basis": "ordered object-name pattern plus SQL relationship usage; requires business review"
+    },
+    {
+      "entity_id": "pco_dwd.v_src_order",
+      "primary_domain": "UNCLASSIFIED",
+      "related_domains": [],
+      "domain_ids": [
+        "UNCLASSIFIED"
+      ],
+      "entity_role": "DERIVED_VIEW",
+      "status": "CANDIDATE",
+      "basis": "ordered object-name pattern plus SQL relationship usage; requires business review"
+    },
+    {
+      "entity_id": "pco_dwd.v_src_product",
+      "primary_domain": "PRODUCT_MASTER",
+      "related_domains": [],
+      "domain_ids": [
+        "PRODUCT_MASTER"
+      ],
+      "entity_role": "DERIVED_VIEW",
+      "status": "CANDIDATE",
+      "basis": "ordered object-name pattern plus SQL relationship usage; requires business review"
+    },
+    {
+      "entity_id": "pco_dwd.v_src_product_attribute",
+      "primary_domain": "PRODUCT_MASTER",
+      "related_domains": [],
+      "domain_ids": [
+        "PRODUCT_MASTER"
+      ],
+      "entity_role": "DERIVED_VIEW",
+      "status": "CANDIDATE",
+      "basis": "ordered object-name pattern plus SQL relationship usage; requires business review"
+    },
+    {
+      "entity_id": "pco_dwd.v_src_settlement",
+      "primary_domain": "FINANCE_SETTLEMENT",
+      "related_domains": [],
+      "domain_ids": [
+        "FINANCE_SETTLEMENT"
+      ],
+      "entity_role": "DERIVED_VIEW",
+      "status": "CANDIDATE",
+      "basis": "ordered object-name pattern plus SQL relationship usage; requires business review"
+    },
+    {
+      "entity_id": "pco_dwd.v_src_store",
+      "primary_domain": "UNCLASSIFIED",
+      "related_domains": [],
+      "domain_ids": [
+        "UNCLASSIFIED"
+      ],
+      "entity_role": "DERIVED_VIEW",
+      "status": "CANDIDATE",
+      "basis": "ordered object-name pattern plus SQL relationship usage; requires business review"
+    },
+    {
+      "entity_id": "pco_dwd.v_src_warehouse",
+      "primary_domain": "UNCLASSIFIED",
+      "related_domains": [],
+      "domain_ids": [
+        "UNCLASSIFIED"
+      ],
+      "entity_role": "DERIVED_VIEW",
+      "status": "CANDIDATE",
+      "basis": "ordered object-name pattern plus SQL relationship usage; requires business review"
+    },
+    {
+      "entity_id": "pco_dwd.vw_listing_product",
+      "primary_domain": "PRODUCT_MASTER",
+      "related_domains": [],
+      "domain_ids": [
+        "PRODUCT_MASTER"
+      ],
+      "entity_role": "DERIVED_VIEW",
+      "status": "CANDIDATE",
+      "basis": "ordered object-name pattern plus SQL relationship usage; requires business review"
+    },
+    {
+      "entity_id": "pco_dws.dws_sa_ir_sales_1d",
+      "primary_domain": "UNCLASSIFIED",
+      "related_domains": [],
+      "domain_ids": [
+        "UNCLASSIFIED"
+      ],
+      "entity_role": "CORE_BUSINESS_ENTITY",
+      "status": "CANDIDATE",
+      "basis": "ordered object-name pattern plus SQL relationship usage; requires business review"
+    },
+    {
+      "entity_id": "pco_dws.dws_sa_sku_sales_1d",
+      "primary_domain": "PRODUCT_MASTER",
+      "related_domains": [],
+      "domain_ids": [
+        "PRODUCT_MASTER"
+      ],
+      "entity_role": "SHARED_MASTER_DATA",
+      "status": "CANDIDATE",
+      "basis": "ordered object-name pattern plus SQL relationship usage; requires business review"
+    },
+    {
+      "entity_id": "pco_dws.dws_sa_store_sales_1d",
+      "primary_domain": "UNCLASSIFIED",
+      "related_domains": [],
+      "domain_ids": [
+        "UNCLASSIFIED"
+      ],
+      "entity_role": "CORE_BUSINESS_ENTITY",
+      "status": "CANDIDATE",
+      "basis": "ordered object-name pattern plus SQL relationship usage; requires business review"
+    },
+    {
+      "entity_id": "pco_dws.v_prod_listing_health",
+      "primary_domain": "UNCLASSIFIED",
+      "related_domains": [],
+      "domain_ids": [
+        "UNCLASSIFIED"
+      ],
+      "entity_role": "DERIVED_VIEW",
+      "status": "CANDIDATE",
+      "basis": "ordered object-name pattern plus SQL relationship usage; requires business review"
+    },
+    {
+      "entity_id": "pco_dws.v_sa_ir_sales_enriched",
+      "primary_domain": "UNCLASSIFIED",
+      "related_domains": [],
+      "domain_ids": [
+        "UNCLASSIFIED"
+      ],
+      "entity_role": "DERIVED_VIEW",
+      "status": "CANDIDATE",
+      "basis": "ordered object-name pattern plus SQL relationship usage; requires business review"
+    },
+    {
+      "entity_id": "pco_dws.v_sa_sku_sales_enriched",
+      "primary_domain": "PRODUCT_MASTER",
+      "related_domains": [],
+      "domain_ids": [
+        "PRODUCT_MASTER"
+      ],
+      "entity_role": "DERIVED_VIEW",
+      "status": "CANDIDATE",
+      "basis": "ordered object-name pattern plus SQL relationship usage; requires business review"
+    },
+    {
+      "entity_id": "pco_dws.v_sa_store_sales_enriched",
+      "primary_domain": "UNCLASSIFIED",
+      "related_domains": [],
+      "domain_ids": [
+        "UNCLASSIFIED"
+      ],
+      "entity_role": "DERIVED_VIEW",
       "status": "CANDIDATE",
       "basis": "ordered object-name pattern plus SQL relationship usage; requires business review"
     },
@@ -1506,6 +1938,17 @@
     },
     {
       "entity_id": "res_country_state",
+      "primary_domain": "ORGANIZATION_SUPPORT",
+      "related_domains": [],
+      "domain_ids": [
+        "ORGANIZATION_SUPPORT"
+      ],
+      "entity_role": "SUPPORTING_REFERENCE",
+      "status": "CANDIDATE",
+      "basis": "ordered object-name pattern plus SQL relationship usage; requires business review"
+    },
+    {
+      "entity_id": "res_currency",
       "primary_domain": "ORGANIZATION_SUPPORT",
       "related_domains": [],
       "domain_ids": [
@@ -1698,6 +2141,26 @@
       "basis": "inherits candidate domains and roles from real ER endpoints; requires business review"
     },
     {
+      "relationship_id": "rel::amazon_instance_ept::amazon_marketplace_ept::marketplace_id.id",
+      "domain_ids": [
+        "PRODUCT_MASTER"
+      ],
+      "scope": "CROSS_DOMAIN",
+      "relationship_role": "MASTER_DATA_REFERENCE",
+      "status": "CANDIDATE",
+      "basis": "inherits candidate domains and roles from real ER endpoints; requires business review"
+    },
+    {
+      "relationship_id": "rel::amazon_instance_ept::amazon_seller_ept::seller_id.id",
+      "domain_ids": [
+        "PRODUCT_MASTER"
+      ],
+      "scope": "CROSS_DOMAIN",
+      "relationship_role": "MASTER_DATA_REFERENCE",
+      "status": "CANDIDATE",
+      "basis": "inherits candidate domains and roles from real ER endpoints; requires business review"
+    },
+    {
       "relationship_id": "rel::amazon_instance_ept::sale_order::id.amz_instance_id",
       "domain_ids": [
         "ORDER_TRANSACTION",
@@ -1705,6 +2168,26 @@
       ],
       "scope": "CROSS_DOMAIN",
       "relationship_role": "MASTER_DATA_REFERENCE",
+      "status": "CANDIDATE",
+      "basis": "inherits candidate domains and roles from real ER endpoints; requires business review"
+    },
+    {
+      "relationship_id": "rel::amazon_marketplace_ept::res_country::country_id.id",
+      "domain_ids": [
+        "ORGANIZATION_SUPPORT"
+      ],
+      "scope": "CROSS_DOMAIN",
+      "relationship_role": "CROSS_DOMAIN_BRIDGE",
+      "status": "CANDIDATE",
+      "basis": "inherits candidate domains and roles from real ER endpoints; requires business review"
+    },
+    {
+      "relationship_id": "rel::amazon_marketplace_ept::res_currency::currency_id.id",
+      "domain_ids": [
+        "ORGANIZATION_SUPPORT"
+      ],
+      "scope": "CROSS_DOMAIN",
+      "relationship_role": "CROSS_DOMAIN_BRIDGE",
       "status": "CANDIDATE",
       "basis": "inherits candidate domains and roles from real ER endpoints; requires business review"
     },
@@ -2167,6 +2650,16 @@
       "basis": "inherits candidate domains and roles from real ER endpoints; requires business review"
     },
     {
+      "relationship_id": "rel::cwzy_bundle_sku::pco_dwd.v_src_order::id.bundle_sku_id|name.seller_sku",
+      "domain_ids": [
+        "PRODUCT_MASTER"
+      ],
+      "scope": "CROSS_DOMAIN",
+      "relationship_role": "MASTER_DATA_REFERENCE",
+      "status": "CANDIDATE",
+      "basis": "inherits candidate domains and roles from real ER endpoints; requires business review"
+    },
+    {
       "relationship_id": "rel::cwzy_bundle_sku::sale_order_line::id.bundle_sku_id",
       "domain_ids": [
         "ORDER_TRANSACTION",
@@ -2272,6 +2765,16 @@
       "basis": "inherits candidate domains and roles from real ER endpoints; requires business review"
     },
     {
+      "relationship_id": "rel::datas.ads_console_targeting_report::datas.portfolio_id_name::portfolioId.portfolio_id",
+      "domain_ids": [
+        "ADVERTISING"
+      ],
+      "scope": "INTRA_DOMAIN",
+      "relationship_role": "EXTERNAL_RECONCILIATION",
+      "status": "CANDIDATE",
+      "basis": "inherits candidate domains and roles from real ER endpoints; requires business review"
+    },
+    {
       "relationship_id": "rel::datas.newegg_advertised_product_reports::datas.newegg_item_report::itemNumber.item_number",
       "domain_ids": [
         "ADVERTISING",
@@ -2329,6 +2832,16 @@
       "relationship_id": "rel::datas.portfolio_id_name::datas.sp_targeting_reports::portfolio_id.portfolioId",
       "domain_ids": [
         "ADVERTISING"
+      ],
+      "scope": "INTRA_DOMAIN",
+      "relationship_role": "EXTERNAL_RECONCILIATION",
+      "status": "CANDIDATE",
+      "basis": "inherits candidate domains and roles from real ER endpoints; requires business review"
+    },
+    {
+      "relationship_id": "rel::datas.promo_alert_parameters::datas.promo_alert_rule_parameters::promo_code.promo_code",
+      "domain_ids": [
+        "UNCLASSIFIED"
       ],
       "scope": "INTRA_DOMAIN",
       "relationship_role": "EXTERNAL_RECONCILIATION",
@@ -2525,6 +3038,96 @@
       "basis": "inherits candidate domains and roles from real ER endpoints; requires business review"
     },
     {
+      "relationship_id": "rel::pco_dwd.bridge_listing_product::pco_dwd.dim_platform_listing::listing_key.listing_key",
+      "domain_ids": [
+        "PRODUCT_MASTER"
+      ],
+      "scope": "CROSS_DOMAIN",
+      "relationship_role": "MASTER_DATA_REFERENCE",
+      "status": "CANDIDATE",
+      "basis": "inherits candidate domains and roles from real ER endpoints; requires business review"
+    },
+    {
+      "relationship_id": "rel::pco_dwd.bridge_listing_product::pco_dwd.dim_product::product_key.product_key",
+      "domain_ids": [
+        "PRODUCT_MASTER"
+      ],
+      "scope": "INTRA_DOMAIN",
+      "relationship_role": "MASTER_DATA_REFERENCE",
+      "status": "CANDIDATE",
+      "basis": "inherits candidate domains and roles from real ER endpoints; requires business review"
+    },
+    {
+      "relationship_id": "rel::pco_dwd.dim_amazon_store_mapping::pco_dwd.dwd_prod_amazon_listing_di::marketplace_id.marketplace_id|platform_code.platform_code|source_store_id.source_store_id",
+      "domain_ids": [
+        "UNCLASSIFIED"
+      ],
+      "scope": "INTRA_DOMAIN",
+      "relationship_role": "INTRA_DOMAIN_RELATION",
+      "status": "CANDIDATE",
+      "basis": "inherits candidate domains and roles from real ER endpoints; requires business review"
+    },
+    {
+      "relationship_id": "rel::pco_dwd.dim_platform_listing::pco_dws.dws_sa_sku_sales_1d::seller_sku.seller_sku|store_key.store_key",
+      "domain_ids": [
+        "PRODUCT_MASTER"
+      ],
+      "scope": "CROSS_DOMAIN",
+      "relationship_role": "MASTER_DATA_REFERENCE",
+      "status": "CANDIDATE",
+      "basis": "inherits candidate domains and roles from real ER endpoints; requires business review"
+    },
+    {
+      "relationship_id": "rel::pco_dwd.dim_platform_store::pco_dwd.v_src_amazon_listing_mapped::source_store_id.odoo_store_id",
+      "domain_ids": [
+        "UNCLASSIFIED"
+      ],
+      "scope": "INTRA_DOMAIN",
+      "relationship_role": "INTRA_DOMAIN_RELATION",
+      "status": "CANDIDATE",
+      "basis": "inherits candidate domains and roles from real ER endpoints; requires business review"
+    },
+    {
+      "relationship_id": "rel::pco_dwd.dim_platform_store::pco_dws.dws_sa_ir_sales_1d::store_key.store_key",
+      "domain_ids": [
+        "UNCLASSIFIED"
+      ],
+      "scope": "INTRA_DOMAIN",
+      "relationship_role": "INTRA_DOMAIN_RELATION",
+      "status": "CANDIDATE",
+      "basis": "inherits candidate domains and roles from real ER endpoints; requires business review"
+    },
+    {
+      "relationship_id": "rel::pco_dwd.dim_platform_store::pco_dws.dws_sa_sku_sales_1d::store_key.store_key",
+      "domain_ids": [
+        "PRODUCT_MASTER"
+      ],
+      "scope": "CROSS_DOMAIN",
+      "relationship_role": "MASTER_DATA_REFERENCE",
+      "status": "CANDIDATE",
+      "basis": "inherits candidate domains and roles from real ER endpoints; requires business review"
+    },
+    {
+      "relationship_id": "rel::pco_dwd.dim_platform_store::pco_dws.dws_sa_store_sales_1d::store_key.store_key",
+      "domain_ids": [
+        "UNCLASSIFIED"
+      ],
+      "scope": "INTRA_DOMAIN",
+      "relationship_role": "INTRA_DOMAIN_RELATION",
+      "status": "CANDIDATE",
+      "basis": "inherits candidate domains and roles from real ER endpoints; requires business review"
+    },
+    {
+      "relationship_id": "rel::pco_dwd.dwd_prod_amazon_listing_di::pco_dwd.v_src_amazon_listing_mapped::listing_key.listing_key",
+      "domain_ids": [
+        "UNCLASSIFIED"
+      ],
+      "scope": "INTRA_DOMAIN",
+      "relationship_role": "INTRA_DOMAIN_RELATION",
+      "status": "CANDIDATE",
+      "basis": "inherits candidate domains and roles from real ER endpoints; requires business review"
+    },
+    {
       "relationship_id": "rel::product_attribute::product_attribute_line::id.attribute_id",
       "domain_ids": [
         "PRODUCT_MASTER"
@@ -2536,6 +3139,16 @@
     },
     {
       "relationship_id": "rel::product_attribute_line::product_attribute_line_product_attribute_value_rel::id.product_attribute_line_id",
+      "domain_ids": [
+        "PRODUCT_MASTER"
+      ],
+      "scope": "INTRA_DOMAIN",
+      "relationship_role": "MASTER_DATA_REFERENCE",
+      "status": "CANDIDATE",
+      "basis": "inherits candidate domains and roles from real ER endpoints; requires business review"
+    },
+    {
+      "relationship_id": "rel::product_attribute_line::product_product::product_tmpl_id.product_tmpl_id",
       "domain_ids": [
         "PRODUCT_MASTER"
       ],
@@ -2701,6 +3314,17 @@
       ],
       "scope": "INTRA_DOMAIN",
       "relationship_role": "INTRA_DOMAIN_RELATION",
+      "status": "CANDIDATE",
+      "basis": "inherits candidate domains and roles from real ER endpoints; requires business review"
+    },
+    {
+      "relationship_id": "rel::res_currency::sale_order_line::id.currency_id",
+      "domain_ids": [
+        "ORDER_TRANSACTION",
+        "ORGANIZATION_SUPPORT"
+      ],
+      "scope": "CROSS_DOMAIN",
+      "relationship_role": "CROSS_DOMAIN_BRIDGE",
       "status": "CANDIDATE",
       "basis": "inherits candidate domains and roles from real ER endpoints; requires business review"
     },
