@@ -1,0 +1,71 @@
+.dashboard-impact{border:1px solid #ded8f6;border-radius:10px;background:#fbfaff;padding:12px;margin-top:14px}.dashboard-impact h3{font-size:13px;margin:0 0 8px;color:#48227c}.dashboard-impact-summary{display:flex;gap:6px;flex-wrap:wrap;margin:8px 0}.dashboard-impact-summary span,.dashboard-impact-report{font-size:11px;border-radius:999px;padding:4px 7px;background:#eee9fe;color:#5d36a3}.dashboard-impact-status{font-size:12px;margin:8px 0;color:#695780;line-height:1.45}.dashboard-impact-dataset{border-top:1px solid #e7e1f6;margin-top:10px;padding-top:10px}.dashboard-impact-dataset:first-of-type{border-top:0;margin-top:0;padding-top:0}.dashboard-impact-dataset strong{display:block;font-size:12px;color:#5b21b6;overflow-wrap:anywhere}.dashboard-impact-flow{font-size:11px;color:#78849a;margin:4px 0 7px}.dashboard-impact-widget{font-size:12px;color:#9d174d;margin-top:7px}.dashboard-impact-reports{display:flex;gap:5px;flex-wrap:wrap;margin:4px 0 0 10px}.dashboard-impact-empty{font-size:12px;color:#718096;margin:7px 0 0}.dashboard-impact details{margin-top:8px}.dashboard-impact summary{cursor:pointer;font-size:12px;color:#5d36a3}
+.detail-panel .dashboard-impact {
+  font-size: 12px;
+  line-height: 1.5;
+}
+.detail-panel .dashboard-impact h3 {
+  font-size: 10px;
+  letter-spacing: 1.2px;
+}
+.dashboard-impact-control {
+  border: 1px solid #ded8f6;
+  border-radius: 10px;
+  background: #fbfaff;
+  padding: 12px;
+  margin-top: 14px;
+}
+.dashboard-impact-control button {
+  width: 100%;
+  border: 1px solid #6d3cc5;
+  border-radius: 7px;
+  background: #6d3cc5;
+  color: #fff;
+  font: inherit;
+  font-size: 10px;
+  padding: 8px 6px;
+  cursor: pointer;
+}
+.dashboard-impact-control button:disabled {
+  opacity: .7;
+  cursor: wait;
+}
+.dashboard-impact-control p {
+  font-size: 13px;
+  color: #718096;
+  line-height: 1.6;
+  margin: 8px 0 0;
+}
+.dashboard-impact-control p:empty {
+  display: none;
+}
+.dashboard-search-wrap {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.dashboard-search-wrap input {
+  min-width: 0;
+  flex: 1;
+}
+.dashboard-search-wrap [hidden] {
+  display: none;
+}
+.dashboard-search-category {
+  flex: 0 0 auto;
+  max-width: 44%;
+  padding: 8px;
+  border: 1px solid #ded8f6;
+  border-radius: 7px;
+  color: #4e2d85;
+  background: #fbfaff;
+  font: inherit;
+  font-size: 12px;
+}
+.dashboard-search-results button {
+  width: 100%;
+  color: inherit;
+  background: none;
+  border: 0;
+  font: inherit;
+  text-align: left;
+}

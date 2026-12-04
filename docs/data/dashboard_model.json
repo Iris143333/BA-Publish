@@ -1,0 +1,3232 @@
+{
+  "nodes": [
+    {
+      "node_id": "DASHBOARD_DATASET::00691632222c42e7a6302184c3e677b5",
+      "node_type": "DASHBOARD_DATASET",
+      "label": "ba_bfcm_ads_perf_rank_change_by_campaign"
+    },
+    {
+      "node_id": "DASHBOARD_DATASET::021037c4a67f4b7d885f1ef47c4a0c6c",
+      "node_type": "DASHBOARD_DATASET",
+      "label": "ads_console_campaign_report"
+    },
+    {
+      "node_id": "DASHBOARD_DATASET::04596cb6892d4875b7698bc276058a24",
+      "node_type": "DASHBOARD_DATASET",
+      "label": "2026_PBDD_DM_KPI"
+    },
+    {
+      "node_id": "DASHBOARD_DATASET::0460de7755a746b2bf0a4c42590bc6e9",
+      "node_type": "DASHBOARD_DATASET",
+      "label": "ba_bfcm_hourly_sales_by_ir"
+    },
+    {
+      "node_id": "DASHBOARD_DATASET::084ae3437213437d9487a167334f6c65",
+      "node_type": "DASHBOARD_DATASET",
+      "label": "ba_bfcm_hourly_ads_data_by_targeting_alert"
+    },
+    {
+      "node_id": "DASHBOARD_DATASET::08e073cae26a492a9c849f94b58705d4",
+      "node_type": "DASHBOARD_DATASET",
+      "label": "新建数据集"
+    },
+    {
+      "node_id": "DASHBOARD_DATASET::0a182eeed665431dbf3eeb678d969471",
+      "node_type": "DASHBOARD_DATASET",
+      "label": "ba_bfcm_daily_profit_by_sku"
+    },
+    {
+      "node_id": "DASHBOARD_DATASET::0d0e8a062b6a45dcb56f09a7ba74f89e",
+      "node_type": "DASHBOARD_DATASET",
+      "label": "ba_bfcm_realtime_inventory_by_ir"
+    },
+    {
+      "node_id": "DASHBOARD_DATASET::0d44d518909c4c8db3a404680393e4ed",
+      "node_type": "DASHBOARD_DATASET",
+      "label": "finedb_fine_acceleration_query"
+    },
+    {
+      "node_id": "DASHBOARD_DATASET::0da62adc43864f2198a26d3748a50790",
+      "node_type": "DASHBOARD_DATASET",
+      "label": "pm_marketplace_order_line_report_hourly"
+    },
+    {
+      "node_id": "DASHBOARD_DATASET::0f38fb6039484a2d9712a0c2f138b091",
+      "node_type": "DASHBOARD_DATASET",
+      "label": "ba_bfcm_hourly_ttl_sales_by_marketplace"
+    },
+    {
+      "node_id": "DASHBOARD_DATASET::0f3d23f00f704580b799f30cfa9beaa5",
+      "node_type": "DASHBOARD_DATASET",
+      "label": "ads_console_targeting_report_kw_info"
+    },
+    {
+      "node_id": "DASHBOARD_DATASET::0f4d8ae2c21a4038a6b0919b546be4e0",
+      "node_type": "DASHBOARD_DATASET",
+      "label": "portfolio_id_name"
+    },
+    {
+      "node_id": "DASHBOARD_DATASET::12ce1f2a682a4bb796154725ba9545de",
+      "node_type": "DASHBOARD_DATASET",
+      "label": "ba_bfcm_hourly_ads_data_total1"
+    },
+    {
+      "node_id": "DASHBOARD_DATASET::135273e37b0041428b26b69738c466a0",
+      "node_type": "DASHBOARD_DATASET",
+      "label": "门店维表"
+    },
+    {
+      "node_id": "DASHBOARD_DATASET::155769b7dabc4a9b8fc12c8dade59907",
+      "node_type": "DASHBOARD_DATASET",
+      "label": "ba_bfcm_realtime_inventory_by_ir"
+    },
+    {
+      "node_id": "DASHBOARD_DATASET::16bc2eba32ea4676a3819e8dc7a814e9",
+      "node_type": "DASHBOARD_DATASET",
+      "label": "ba_bfcm_hourly_ads_data_by_product_line"
+    },
+    {
+      "node_id": "DASHBOARD_DATASET::16dbd18a82b5428490e9948dc2de70e5",
+      "node_type": "DASHBOARD_DATASET",
+      "label": "ba_bfcm_buybox_info_by_sku"
+    },
+    {
+      "node_id": "DASHBOARD_DATASET::16df739a304545f9a8d6943636994a73",
+      "node_type": "DASHBOARD_DATASET",
+      "label": "ba_bfcm_rank_info_by_asin"
+    },
+    {
+      "node_id": "DASHBOARD_DATASET::1733b7731ee6414489283b7582112c68",
+      "node_type": "DASHBOARD_DATASET",
+      "label": "ba_bfcm_unit_change_rank_by_origin_ir"
+    },
+    {
+      "node_id": "DASHBOARD_DATASET::17abfe9a67844c1c9b784c7effbdc033",
+      "node_type": "DASHBOARD_DATASET",
+      "label": "ba_daily_product_info"
+    },
+    {
+      "node_id": "DASHBOARD_DATASET::194152f0ef044a458813bdff37463a0f",
+      "node_type": "DASHBOARD_DATASET",
+      "label": "ba_bfcm_daily_accu_sales_by_sku"
+    },
+    {
+      "node_id": "DASHBOARD_DATASET::194d9dc6ad384fd8ab03b9b9a1e8afb1",
+      "node_type": "DASHBOARD_DATASET",
+      "label": "ba_bfcm_unit_change_rank_by_origin_ir"
+    },
+    {
+      "node_id": "DASHBOARD_DATASET::1a3ca4fa480941a1bff79513baa7d94f",
+      "node_type": "DASHBOARD_DATASET",
+      "label": "ba_bfcm_buybox_info_by_sku"
+    },
+    {
+      "node_id": "DASHBOARD_DATASET::1d789b73d4624aeea3a56f033341ba54",
+      "node_type": "DASHBOARD_DATASET",
+      "label": "ba_ad_low_efficiency_kw"
+    },
+    {
+      "node_id": "DASHBOARD_DATASET::1dad7a0d996049139b9e4d0ad9bcde0f",
+      "node_type": "DASHBOARD_DATASET",
+      "label": "Budget"
+    },
+    {
+      "node_id": "DASHBOARD_DATASET::223bac8dc7f94f459fc2ac5c5f16c86a",
+      "node_type": "DASHBOARD_DATASET",
+      "label": "pm_marketplace_order_line_report_hourly"
+    },
+    {
+      "node_id": "DASHBOARD_DATASET::2258948297fe4f3b9d59607e5d26af5e",
+      "node_type": "DASHBOARD_DATASET",
+      "label": "ads_console_campaign_report_1"
+    },
+    {
+      "node_id": "DASHBOARD_DATASET::2418a77395cb47039f14879d467fe501",
+      "node_type": "DASHBOARD_DATASET",
+      "label": "ba_bfcm_hourly_ads_data_by_product_line"
+    },
+    {
+      "node_id": "DASHBOARD_DATASET::24cf007d29fa44de8681699e0668f6e9",
+      "node_type": "DASHBOARD_DATASET",
+      "label": "ba_bfcm_hourly_sales_by_ir"
+    },
+    {
+      "node_id": "DASHBOARD_DATASET::258cae749c5a4bc1802aedd8ba011ebe",
+      "node_type": "DASHBOARD_DATASET",
+      "label": "Warranty Inventory Movement"
+    },
+    {
+      "node_id": "DASHBOARD_DATASET::25b207cc262f48dd8e17bee2710de588",
+      "node_type": "DASHBOARD_DATASET",
+      "label": "Campaign"
+    },
+    {
+      "node_id": "DASHBOARD_DATASET::27813e22ffde4746b8a1d524abe9b9f3",
+      "node_type": "DASHBOARD_DATASET",
+      "label": "01_首次上传_TEST_BATCH_1"
+    },
+    {
+      "node_id": "DASHBOARD_DATASET::28e2c7d57af94b6ba66fe8a766164155",
+      "node_type": "DASHBOARD_DATASET",
+      "label": "promo_campaign_alert"
+    },
+    {
+      "node_id": "DASHBOARD_DATASET::28f331a9320b4de2a2b546bcfd09d9fe",
+      "node_type": "DASHBOARD_DATASET",
+      "label": "Warranty Inventory Ratio"
+    },
+    {
+      "node_id": "DASHBOARD_DATASET::29416f9e57664b9a836952e16ea999e8",
+      "node_type": "DASHBOARD_DATASET",
+      "label": "data_line"
+    },
+    {
+      "node_id": "DASHBOARD_DATASET::2db403be543445dca627dbfa6a065b67",
+      "node_type": "DASHBOARD_DATASET",
+      "label": "ba_bfcm_hourly_ads_data_by_targeting"
+    },
+    {
+      "node_id": "DASHBOARD_DATASET::2ef777066bc84ea0b2ff63a8f13980e2",
+      "node_type": "DASHBOARD_DATASET",
+      "label": "ba_bfcm_hourly_ads_data_total"
+    },
+    {
+      "node_id": "DASHBOARD_DATASET::2fe7e1742bb346c0970fcefb15211d90",
+      "node_type": "DASHBOARD_DATASET",
+      "label": "分组汇总-月份门店维度"
+    },
+    {
+      "node_id": "DASHBOARD_DATASET::30078206c3ce4b758780437702aeb899",
+      "node_type": "DASHBOARD_DATASET",
+      "label": "ba_bfcm_realtime_inventory_by_ir_1"
+    },
+    {
+      "node_id": "DASHBOARD_DATASET::34663b923034444d8c39408bb102c6a5",
+      "node_type": "DASHBOARD_DATASET",
+      "label": "ba_bfcm_hourly_ads_data_by_campaign"
+    },
+    {
+      "node_id": "DASHBOARD_DATASET::354d84d3d25a4b128e6e6b9f6c226328",
+      "node_type": "DASHBOARD_DATASET",
+      "label": "ba_ad_low_efficiency_sku"
+    },
+    {
+      "node_id": "DASHBOARD_DATASET::35eb42fd62b944279657a2d25f10b8ef",
+      "node_type": "DASHBOARD_DATASET",
+      "label": "ba_bfcm_hourly_ads_data_by_product_line"
+    },
+    {
+      "node_id": "DASHBOARD_DATASET::3843ae2df7f14ea59f0177ff06e756e8",
+      "node_type": "DASHBOARD_DATASET",
+      "label": "budget_usage"
+    },
+    {
+      "node_id": "DASHBOARD_DATASET::38768a266c804302bb5fbc58a3a573f5",
+      "node_type": "DASHBOARD_DATASET",
+      "label": "Warranty Inventory Ratio"
+    },
+    {
+      "node_id": "DASHBOARD_DATASET::3902d0cd8e56456e890086cd9f334d69",
+      "node_type": "DASHBOARD_DATASET",
+      "label": "ba_warranty_warehouse_rate_v2"
+    },
+    {
+      "node_id": "DASHBOARD_DATASET::390c819799a548c98562ff930d4df4c2",
+      "node_type": "DASHBOARD_DATASET",
+      "label": "datawarehouse_bi_v3_product_sale_info"
+    },
+    {
+      "node_id": "DASHBOARD_DATASET::3a3fb85e866e4247a1640cd013b05810",
+      "node_type": "DASHBOARD_DATASET",
+      "label": "Budget"
+    },
+    {
+      "node_id": "DASHBOARD_DATASET::3b38d2ef1adc4122a8d460852dbbde27",
+      "node_type": "DASHBOARD_DATASET",
+      "label": "ba_ad_low_efficiency_kw"
+    },
+    {
+      "node_id": "DASHBOARD_DATASET::3d466ba9ae804074ab9fdd2bb869b304",
+      "node_type": "DASHBOARD_DATASET",
+      "label": "ba_bfcm_lead_time_daily_ads_data_total"
+    },
+    {
+      "node_id": "DASHBOARD_DATASET::401bbab75052450780454588d2e34306",
+      "node_type": "DASHBOARD_DATASET",
+      "label": "ba_bfcm_hourly_ads_data_by_targeting"
+    },
+    {
+      "node_id": "DASHBOARD_DATASET::43f8a0137b814480a7db4fd34e0ac8b4",
+      "node_type": "DASHBOARD_DATASET",
+      "label": "ba_warranty_warehouse_stock_move_history_v2"
+    },
+    {
+      "node_id": "DASHBOARD_DATASET::44f436b9d732451fad1e3f04c905595e",
+      "node_type": "DASHBOARD_DATASET",
+      "label": "ba_bfcm_hourly_ads_data_by_campaign"
+    },
+    {
+      "node_id": "DASHBOARD_DATASET::4663aaa1dbf442308b4eb563c0d6f8d7",
+      "node_type": "DASHBOARD_DATASET",
+      "label": "ba_bfcm_lead_time_daily_ads_data_total"
+    },
+    {
+      "node_id": "DASHBOARD_DATASET::469cc07c554b453ca9247dc03871e4d8",
+      "node_type": "DASHBOARD_DATASET",
+      "label": "ba_bfcm_hourly_ads_data_total"
+    },
+    {
+      "node_id": "DASHBOARD_DATASET::4903f5ab0bf04bc6bb36a645bbefe086",
+      "node_type": "DASHBOARD_DATASET",
+      "label": "ba_bfcm_hourly_ads_data_by_product_line"
+    },
+    {
+      "node_id": "DASHBOARD_DATASET::4a15a5cc7e104b26a591469f8d88005a",
+      "node_type": "DASHBOARD_DATASET",
+      "label": "ba_bfcm_realtime_inventory_by_ir"
+    },
+    {
+      "node_id": "DASHBOARD_DATASET::4a68baa3c83543a0a03d176a7940bf12",
+      "node_type": "DASHBOARD_DATASET",
+      "label": "Threshold_Config"
+    },
+    {
+      "node_id": "DASHBOARD_DATASET::4a797f3e034145918e8d6e37c77e5a72",
+      "node_type": "DASHBOARD_DATASET",
+      "label": "费用记录表"
+    },
+    {
+      "node_id": "DASHBOARD_DATASET::4ab421eddb8e43539c5bbb4372e4bb4e",
+      "node_type": "DASHBOARD_DATASET",
+      "label": "ba_bfcm_unit_change_rank_by_origin_ir"
+    },
+    {
+      "node_id": "DASHBOARD_DATASET::4b2f34835ee94a46b421acae16f00435",
+      "node_type": "DASHBOARD_DATASET",
+      "label": "ba_bfcm_daily_accu_sales_by_sku"
+    },
+    {
+      "node_id": "DASHBOARD_DATASET::4ba7f5e9047e453c9e7a18b1282b2af9",
+      "node_type": "DASHBOARD_DATASET",
+      "label": "ba_bfcm_hourly_ads_data_total_1"
+    },
+    {
+      "node_id": "DASHBOARD_DATASET::4bc5acb3efd74ca2a134233eb091aabe",
+      "node_type": "DASHBOARD_DATASET",
+      "label": "ba_ad_low_efficiency_kw_1"
+    },
+    {
+      "node_id": "DASHBOARD_DATASET::4e4cf363c5124a11bab9210867e84755",
+      "node_type": "DASHBOARD_DATASET",
+      "label": "ba_bfcm_rank_info_by_asin_1"
+    },
+    {
+      "node_id": "DASHBOARD_DATASET::4e68c26657fb4ed2b229aa851d4f5778",
+      "node_type": "DASHBOARD_DATASET",
+      "label": "data_lineage1"
+    },
+    {
+      "node_id": "DASHBOARD_DATASET::501e1e7ba7c649b3ad85e755b370611a",
+      "node_type": "DASHBOARD_DATASET",
+      "label": "ba_bfcm_hourly_ads_data_by_campaign"
+    },
+    {
+      "node_id": "DASHBOARD_DATASET::51cffad7bdf04c559c7548d57ec8664c",
+      "node_type": "DASHBOARD_DATASET",
+      "label": "ba_bfcm_hourly_ads_data_by_campaign_alert"
+    },
+    {
+      "node_id": "DASHBOARD_DATASET::53fe3b8ae4044274a953b5e75464e27e",
+      "node_type": "DASHBOARD_DATASET",
+      "label": "ba_bfcm_lead_time_daily_ads_data_total"
+    },
+    {
+      "node_id": "DASHBOARD_DATASET::55da34a32bbe4e5cb4ad693fa575382b",
+      "node_type": "DASHBOARD_DATASET",
+      "label": "first_day_portofolio_cvr_benchmark_2026_bfcm"
+    },
+    {
+      "node_id": "DASHBOARD_DATASET::56cb42309874469c8de9bb857f0d3eef",
+      "node_type": "DASHBOARD_DATASET",
+      "label": "pm_marketplace_order_line_report_hourly"
+    },
+    {
+      "node_id": "DASHBOARD_DATASET::58340bade7664d3aa8ac05326c1b6710",
+      "node_type": "DASHBOARD_DATASET",
+      "label": "ba_bfcm_daily_accu_sales_by_sku"
+    },
+    {
+      "node_id": "DASHBOARD_DATASET::584facf6f7144385bd3efa26c77a14af",
+      "node_type": "DASHBOARD_DATASET",
+      "label": "campaign_budget_usage"
+    },
+    {
+      "node_id": "DASHBOARD_DATASET::59c9a081cc49407b82f3b0db02de7ac9",
+      "node_type": "DASHBOARD_DATASET",
+      "label": "ba_bfcm_hourly_ttl_sales_by_marketplace"
+    },
+    {
+      "node_id": "DASHBOARD_DATASET::5b4d848ae6f24ab19fa8dbb5e9921050",
+      "node_type": "DASHBOARD_DATASET",
+      "label": "2026_BFCM_PM_KPI"
+    },
+    {
+      "node_id": "DASHBOARD_DATASET::5bb9b02065ea4dd6bf6d97fbc09dfeee",
+      "node_type": "DASHBOARD_DATASET",
+      "label": "ba_bfcm_hourly_sales_by_ir_1"
+    },
+    {
+      "node_id": "DASHBOARD_DATASET::5cfdbefe4d5c4853bf19520ff4893b8b",
+      "node_type": "DASHBOARD_DATASET",
+      "label": "pm_realtime_order_line_all_channels"
+    },
+    {
+      "node_id": "DASHBOARD_DATASET::605209db7edd4b0aa8d925fb1ec87bc7",
+      "node_type": "DASHBOARD_DATASET",
+      "label": "ba_bfcm_hourly_ads_data_by_campaign_alert"
+    },
+    {
+      "node_id": "DASHBOARD_DATASET::6080c4d12aa042febe3900483c1cd7e4",
+      "node_type": "DASHBOARD_DATASET",
+      "label": "amazon_listings_items"
+    },
+    {
+      "node_id": "DASHBOARD_DATASET::608fab73eefa484b8416b31b4761ca1c",
+      "node_type": "DASHBOARD_DATASET",
+      "label": "ba_ad_low_efficiency_sku"
+    },
+    {
+      "node_id": "DASHBOARD_DATASET::60db8f0c4358453eb8b9eef7f867bfbc",
+      "node_type": "DASHBOARD_DATASET",
+      "label": "Warranty Inventory Movement"
+    },
+    {
+      "node_id": "DASHBOARD_DATASET::61cb9a88793d42e78de7856d97bce9bc",
+      "node_type": "DASHBOARD_DATASET",
+      "label": "finedb_fine_conf_entity"
+    },
+    {
+      "node_id": "DASHBOARD_DATASET::62f5bcd9d5d54a97b7357fb53c99939f",
+      "node_type": "DASHBOARD_DATASET",
+      "label": "ba_bfcm_daily_accu_sales_by_sku"
+    },
+    {
+      "node_id": "DASHBOARD_DATASET::62ffc77eb9b143e8be6dc58a07e790ec",
+      "node_type": "DASHBOARD_DATASET",
+      "label": "campaign_budget_usage"
+    },
+    {
+      "node_id": "DASHBOARD_DATASET::645a2986495842cba23982bdf6de5fed",
+      "node_type": "DASHBOARD_DATASET",
+      "label": "ba_warranty_warehouse_sn_stock_v2"
+    },
+    {
+      "node_id": "DASHBOARD_DATASET::678841d9049b4582b4e2615e818c601c",
+      "node_type": "DASHBOARD_DATASET",
+      "label": "ads_console_campaign_report_info"
+    },
+    {
+      "node_id": "DASHBOARD_DATASET::67aa0931c49e4e3ebac8b1b3afabc7ec",
+      "node_type": "DASHBOARD_DATASET",
+      "label": "portfolio_id_name_1"
+    },
+    {
+      "node_id": "DASHBOARD_DATASET::67e87f6bad3248e2a7312b5ea54cf3f6",
+      "node_type": "DASHBOARD_DATASET",
+      "label": "ba_bfcm_daily_accu_sales_by_sku_1"
+    },
+    {
+      "node_id": "DASHBOARD_DATASET::6854da89256a466cae8b1230d77947c5",
+      "node_type": "DASHBOARD_DATASET",
+      "label": "ads_console_targeting_report"
+    },
+    {
+      "node_id": "DASHBOARD_DATASET::69bbba6c2a1a4340b375b6d17d162f0b",
+      "node_type": "DASHBOARD_DATASET",
+      "label": "ba_bfcm_hourly_ttl_sales_by_marketplace"
+    },
+    {
+      "node_id": "DASHBOARD_DATASET::6a03f9f193c043639254b79c3a9ac3b5",
+      "node_type": "DASHBOARD_DATASET",
+      "label": "2026_PBDD_DM_KPI1"
+    },
+    {
+      "node_id": "DASHBOARD_DATASET::6ab738d6165744e6ad1f2b1086cdcfa9",
+      "node_type": "DASHBOARD_DATASET",
+      "label": "budget_usage"
+    },
+    {
+      "node_id": "DASHBOARD_DATASET::6c4307b8bc2040dfba75439320ec948b",
+      "node_type": "DASHBOARD_DATASET",
+      "label": "budget_usage_1"
+    },
+    {
+      "node_id": "DASHBOARD_DATASET::6c47b60204864c20a2a0e94e66c1528d",
+      "node_type": "DASHBOARD_DATASET",
+      "label": "SN Information"
+    },
+    {
+      "node_id": "DASHBOARD_DATASET::6d12e90fe53b40358e300d333455c947",
+      "node_type": "DASHBOARD_DATASET",
+      "label": "Warranty Inventory Ratio2"
+    },
+    {
+      "node_id": "DASHBOARD_DATASET::6d13cff3472443a3acf2c0feb51c692c",
+      "node_type": "DASHBOARD_DATASET",
+      "label": "ba_mv_profit_order_line_and_ad_info"
+    },
+    {
+      "node_id": "DASHBOARD_DATASET::6e282342a518453f97bbcbd7b82baa3a",
+      "node_type": "DASHBOARD_DATASET",
+      "label": "ba_bfcm_buybox_info_by_sku_1"
+    },
+    {
+      "node_id": "DASHBOARD_DATASET::6ea5353c130e4c0b910a63bf8604178c",
+      "node_type": "DASHBOARD_DATASET",
+      "label": "Warranty Rate"
+    },
+    {
+      "node_id": "DASHBOARD_DATASET::6ebdfa755d244c9c8e6cab08a89d23d3",
+      "node_type": "DASHBOARD_DATASET",
+      "label": "ba_bfcm_hourly_ads_data_by_product_line_1"
+    },
+    {
+      "node_id": "DASHBOARD_DATASET::6f31ba77bde846dba78d6ec096dfe56f",
+      "node_type": "DASHBOARD_DATASET",
+      "label": "ba_bfcm_hourly_ads_data_by_targeting_alert"
+    },
+    {
+      "node_id": "DASHBOARD_DATASET::6f6bcd75943b47ce90c6abac9b65ac55",
+      "node_type": "DASHBOARD_DATASET",
+      "label": "data_report"
+    },
+    {
+      "node_id": "DASHBOARD_DATASET::70a1eef5b49e4cc9bdc4f9a7af9170f2",
+      "node_type": "DASHBOARD_DATASET",
+      "label": "1800库存数据"
+    },
+    {
+      "node_id": "DASHBOARD_DATASET::70c3750ffa1c42b1995d533cf45e6d8f",
+      "node_type": "DASHBOARD_DATASET",
+      "label": "sp_advertised_product_reports"
+    },
+    {
+      "node_id": "DASHBOARD_DATASET::74859787227a4bb2ba9f97ec545ea867",
+      "node_type": "DASHBOARD_DATASET",
+      "label": "ba_bfcm_hourly_ads_data_total"
+    },
+    {
+      "node_id": "DASHBOARD_DATASET::74eca3f004034aa78434e5e42d2f78ed",
+      "node_type": "DASHBOARD_DATASET",
+      "label": "pm_realtime_order_line_all_channels"
+    },
+    {
+      "node_id": "DASHBOARD_DATASET::75b7cae985414ae082cad34e0d72f8c0",
+      "node_type": "DASHBOARD_DATASET",
+      "label": "datawarehouse_bi_v3_product_sale_info"
+    },
+    {
+      "node_id": "DASHBOARD_DATASET::75dad4b2d6bd436cb5d1c9627f584bbd",
+      "node_type": "DASHBOARD_DATASET",
+      "label": "ba_bfcm_hourly_ads_data_by_product_line"
+    },
+    {
+      "node_id": "DASHBOARD_DATASET::7719c506497b434b8b940b556575a6bb",
+      "node_type": "DASHBOARD_DATASET",
+      "label": "data_lineage"
+    },
+    {
+      "node_id": "DASHBOARD_DATASET::77dbba229a4042488ea657d1a10aba8d",
+      "node_type": "DASHBOARD_DATASET",
+      "label": "ba_bfcm_hourly_ads_data_by_targeting_alert"
+    },
+    {
+      "node_id": "DASHBOARD_DATASET::786dacb5abe14f6ab00713f8f554d5c1",
+      "node_type": "DASHBOARD_DATASET",
+      "label": "profit_order_line_and_ad_info"
+    },
+    {
+      "node_id": "DASHBOARD_DATASET::79723cfeb9c741ceaddfd3008b019ffd",
+      "node_type": "DASHBOARD_DATASET",
+      "label": "promo_targeting_alert"
+    },
+    {
+      "node_id": "DASHBOARD_DATASET::79a44fbb1e8947aea9b2f94cf2e3dd65",
+      "node_type": "DASHBOARD_DATASET",
+      "label": "ba_bfcm_hourly_ttl_sales_by_marketplace"
+    },
+    {
+      "node_id": "DASHBOARD_DATASET::7a296a122c3a4d7b9828959dfbd50d4b",
+      "node_type": "DASHBOARD_DATASET",
+      "label": "2026_PBDD_PM_KPI"
+    },
+    {
+      "node_id": "DASHBOARD_DATASET::7ab9204565c94f1caabb9ecc028f1e70",
+      "node_type": "DASHBOARD_DATASET",
+      "label": "ads_console_targeting_report_kw_info"
+    },
+    {
+      "node_id": "DASHBOARD_DATASET::7d4e4effa6eb41f4867c29e26fdc410c",
+      "node_type": "DASHBOARD_DATASET",
+      "label": "ba_bfcm_lead_time_daily_ads_data_total_1"
+    },
+    {
+      "node_id": "DASHBOARD_DATASET::7ddce4146540496dbd5716d8a15604b1",
+      "node_type": "DASHBOARD_DATASET",
+      "label": "portfolio_id_name"
+    },
+    {
+      "node_id": "DASHBOARD_DATASET::7de039b8eec14365989b4ab0b15ebaed",
+      "node_type": "DASHBOARD_DATASET",
+      "label": "fine_user"
+    },
+    {
+      "node_id": "DASHBOARD_DATASET::7f616fa7f0f1409c8350cb87b454b8c9",
+      "node_type": "DASHBOARD_DATASET",
+      "label": "ads_console_campaign_report_info"
+    },
+    {
+      "node_id": "DASHBOARD_DATASET::806eae24ba214c2b897f6e89e6e509e6",
+      "node_type": "DASHBOARD_DATASET",
+      "label": "ba_bfcm_daily_profit_by_sku_1"
+    },
+    {
+      "node_id": "DASHBOARD_DATASET::85c01e961b4f4d89b7fb47a0dec7b9b0",
+      "node_type": "DASHBOARD_DATASET",
+      "label": "ba_bfcm_hourly_sales_by_ir"
+    },
+    {
+      "node_id": "DASHBOARD_DATASET::87a5c01d5c5c468a8d4f066adee42299",
+      "node_type": "DASHBOARD_DATASET",
+      "label": "ba_bfcm_daily_profit_by_sku"
+    },
+    {
+      "node_id": "DASHBOARD_DATASET::889ffdb32d5a4089977e3eeed5e824e1",
+      "node_type": "DASHBOARD_DATASET",
+      "label": "M2_sales_fact_2025"
+    },
+    {
+      "node_id": "DASHBOARD_DATASET::88b5c5a1050247908b706b1b11a93f1d",
+      "node_type": "DASHBOARD_DATASET",
+      "label": "amazon_listings_items"
+    },
+    {
+      "node_id": "DASHBOARD_DATASET::890c44d3a59c4a12a5db36a99eb6011e",
+      "node_type": "DASHBOARD_DATASET",
+      "label": "ba_bfcm_daily_profit_by_sku"
+    },
+    {
+      "node_id": "DASHBOARD_DATASET::8939e66dc9314e219140ac17498aec75",
+      "node_type": "DASHBOARD_DATASET",
+      "label": "ba_ad_low_efficiency_sku_1"
+    },
+    {
+      "node_id": "DASHBOARD_DATASET::89db27dd561d4065bbd2162793dd4de8",
+      "node_type": "DASHBOARD_DATASET",
+      "label": "ba_bfcm_unit_change_rank_by_origin_ir"
+    },
+    {
+      "node_id": "DASHBOARD_DATASET::8ce7a0f15da843aa914942a5d2b07dd9",
+      "node_type": "DASHBOARD_DATASET",
+      "label": "fine_user"
+    },
+    {
+      "node_id": "DASHBOARD_DATASET::8db2452352fb45dc8f0d063e8bb7c40e",
+      "node_type": "DASHBOARD_DATASET",
+      "label": "Campaign"
+    },
+    {
+      "node_id": "DASHBOARD_DATASET::8e7facec05df4c77a6ab7295609cdf0b",
+      "node_type": "DASHBOARD_DATASET",
+      "label": "test"
+    },
+    {
+      "node_id": "DASHBOARD_DATASET::8e8fa834665a44879370f78a59e79dd3",
+      "node_type": "DASHBOARD_DATASET",
+      "label": "2026_BFCM_PM_KPI"
+    },
+    {
+      "node_id": "DASHBOARD_DATASET::8ee4d36ca6d540cd959db632ad201593",
+      "node_type": "DASHBOARD_DATASET",
+      "label": "ba_bfcm_daily_accu_sales_by_sku"
+    },
+    {
+      "node_id": "DASHBOARD_DATASET::8eff126fdd9e46a89989c15c4c113628",
+      "node_type": "DASHBOARD_DATASET",
+      "label": "campaign_budget_usage"
+    },
+    {
+      "node_id": "DASHBOARD_DATASET::909b3b6c195c4a07892f821369de907d",
+      "node_type": "DASHBOARD_DATASET",
+      "label": "first_day_portofolio_cvr_benchmark_2026_bfcm"
+    },
+    {
+      "node_id": "DASHBOARD_DATASET::91b8067be9934704a4d89f08fda4a8ba",
+      "node_type": "DASHBOARD_DATASET",
+      "label": "ba_ad_low_efficiency_kw"
+    },
+    {
+      "node_id": "DASHBOARD_DATASET::9315b6ab60ce4cce80b43792c3167bec",
+      "node_type": "DASHBOARD_DATASET",
+      "label": "ba_bfcm_daily_profit_by_sku"
+    },
+    {
+      "node_id": "DASHBOARD_DATASET::9326f435a8524df0b15b7cb1fb2144ae",
+      "node_type": "DASHBOARD_DATASET",
+      "label": "ba_bfcm_rank_info_by_asin"
+    },
+    {
+      "node_id": "DASHBOARD_DATASET::98405469d48d4bce84c41ce546326a1f",
+      "node_type": "DASHBOARD_DATASET",
+      "label": "portfolio_id_name"
+    },
+    {
+      "node_id": "DASHBOARD_DATASET::9892ed1270e643c39b000070a4382346",
+      "node_type": "DASHBOARD_DATASET",
+      "label": "ba_ad_low_efficiency_sku"
+    },
+    {
+      "node_id": "DASHBOARD_DATASET::99778ef821894e8aa0f54be045ce3de7",
+      "node_type": "DASHBOARD_DATASET",
+      "label": "finedb_fine_user"
+    },
+    {
+      "node_id": "DASHBOARD_DATASET::99ff982442db44038d4eb1e9b0626e42",
+      "node_type": "DASHBOARD_DATASET",
+      "label": "ba_ad_low_efficiency_kw"
+    },
+    {
+      "node_id": "DASHBOARD_DATASET::9a8a6106bad54ab498ea5481a2e6d357",
+      "node_type": "DASHBOARD_DATASET",
+      "label": "sp_advertised_product_reports"
+    },
+    {
+      "node_id": "DASHBOARD_DATASET::9b0e15874e294e63a643633f2e89c771",
+      "node_type": "DASHBOARD_DATASET",
+      "label": "Warranty Inventory Ratio1"
+    },
+    {
+      "node_id": "DASHBOARD_DATASET::9b44d8a7ae99433d974a734957a14409",
+      "node_type": "DASHBOARD_DATASET",
+      "label": "pm_realtime_order_line_all_channels_1"
+    },
+    {
+      "node_id": "DASHBOARD_DATASET::9d9f1fda1d5e4971b415d9594744d242",
+      "node_type": "DASHBOARD_DATASET",
+      "label": "ba_bfcm_daily_accu_sales_by_sku"
+    },
+    {
+      "node_id": "DASHBOARD_DATASET::9dd922cc413f4f889cc1d074e2cc4bc2",
+      "node_type": "DASHBOARD_DATASET",
+      "label": "ba_bfcm_hourly_ads_data_by_product_line"
+    },
+    {
+      "node_id": "DASHBOARD_DATASET::9edeb2d20b184d75bc407583932bc1ad",
+      "node_type": "DASHBOARD_DATASET",
+      "label": "产品维表"
+    },
+    {
+      "node_id": "DASHBOARD_DATASET::a3d573a1a8764b9f8efeeca6ccfeb51a",
+      "node_type": "DASHBOARD_DATASET",
+      "label": "finedb_fine_acceleration_query"
+    },
+    {
+      "node_id": "DASHBOARD_DATASET::a5c7180eb5194e1c93d6e5cedac43a54",
+      "node_type": "DASHBOARD_DATASET",
+      "label": "sp_advertised_product_reports"
+    },
+    {
+      "node_id": "DASHBOARD_DATASET::a61c03b205934666850464d2f0f47475",
+      "node_type": "DASHBOARD_DATASET",
+      "label": "ads_console_campaign_report"
+    },
+    {
+      "node_id": "DASHBOARD_DATASET::a6334ba33fb1471983986c73c95bb971",
+      "node_type": "DASHBOARD_DATASET",
+      "label": "promo_campaign_alert"
+    },
+    {
+      "node_id": "DASHBOARD_DATASET::a7bb3e5ededb4e4cb50401b295f046b6",
+      "node_type": "DASHBOARD_DATASET",
+      "label": "profit_order_line_and_ad_info"
+    },
+    {
+      "node_id": "DASHBOARD_DATASET::a945cb1fb97d4dc3862751433f7a2e65",
+      "node_type": "DASHBOARD_DATASET",
+      "label": "Warranty Rate"
+    },
+    {
+      "node_id": "DASHBOARD_DATASET::aa8e74553fa74088a0ee208d2961b6c6",
+      "node_type": "DASHBOARD_DATASET",
+      "label": "ba_bfcm_hourly_ads_data_total"
+    },
+    {
+      "node_id": "DASHBOARD_DATASET::af4232d86d2046e786e26a1a91d9db61",
+      "node_type": "DASHBOARD_DATASET",
+      "label": "Campaign"
+    },
+    {
+      "node_id": "DASHBOARD_DATASET::b068f4f515654780a88c44a4132d0176",
+      "node_type": "DASHBOARD_DATASET",
+      "label": "daily_product_info"
+    },
+    {
+      "node_id": "DASHBOARD_DATASET::b4c72de35def4471b49cce7c92227f2c",
+      "node_type": "DASHBOARD_DATASET",
+      "label": "fine_user"
+    },
+    {
+      "node_id": "DASHBOARD_DATASET::b69fb7c38d4f4e81a27e9dadd1ae93f6",
+      "node_type": "DASHBOARD_DATASET",
+      "label": "ba_bfcm_hourly_ads_data_by_campaign_alert"
+    },
+    {
+      "node_id": "DASHBOARD_DATASET::b745777538564259b087ddd71d5d3190",
+      "node_type": "DASHBOARD_DATASET",
+      "label": "Targeting"
+    },
+    {
+      "node_id": "DASHBOARD_DATASET::b7a46d6d61e84cd5a44fa99f75d775ab",
+      "node_type": "DASHBOARD_DATASET",
+      "label": "ads_console_campaign_report"
+    },
+    {
+      "node_id": "DASHBOARD_DATASET::b840cb370c4046deb29ca515fbd34e1b",
+      "node_type": "DASHBOARD_DATASET",
+      "label": "data_lineage"
+    },
+    {
+      "node_id": "DASHBOARD_DATASET::baecae74a1264ef7ad2aee40d39d4b66",
+      "node_type": "DASHBOARD_DATASET",
+      "label": "pm_marketplace_order_line_report_hourly"
+    },
+    {
+      "node_id": "DASHBOARD_DATASET::bbf8139606dc4cdf92ba7ddc3303b749",
+      "node_type": "DASHBOARD_DATASET",
+      "label": "budget_usage"
+    },
+    {
+      "node_id": "DASHBOARD_DATASET::bf631c34547945568537532826321a4e",
+      "node_type": "DASHBOARD_DATASET",
+      "label": "ba_bfcm_lead_time_daily_ads_data_total"
+    },
+    {
+      "node_id": "DASHBOARD_DATASET::c094f5992f3d4ced838ba3cf07800300",
+      "node_type": "DASHBOARD_DATASET",
+      "label": "ba_bfcm_hourly_ads_data_total"
+    },
+    {
+      "node_id": "DASHBOARD_DATASET::c2fc4b3607ad4db59b3954a9b61bc017",
+      "node_type": "DASHBOARD_DATASET",
+      "label": "01_首次上传_TEST_BATCH_1"
+    },
+    {
+      "node_id": "DASHBOARD_DATASET::c42f54afc9624a6da8a8a769d7524864",
+      "node_type": "DASHBOARD_DATASET",
+      "label": "budget_usage"
+    },
+    {
+      "node_id": "DASHBOARD_DATASET::c502785f4fa741a4b0ae5a169650b557",
+      "node_type": "DASHBOARD_DATASET",
+      "label": "pm_realtime_order_line_all_channels"
+    },
+    {
+      "node_id": "DASHBOARD_DATASET::c556d0203d254a8e9add61810a08d7d2",
+      "node_type": "DASHBOARD_DATASET",
+      "label": "pm_realtime_order_line_all_channels"
+    },
+    {
+      "node_id": "DASHBOARD_DATASET::c560048d91cf43debbfa5ace661e9bdf",
+      "node_type": "DASHBOARD_DATASET",
+      "label": "ads_console_campaign_report_info"
+    },
+    {
+      "node_id": "DASHBOARD_DATASET::c5c02219883148e69657b861635c3863",
+      "node_type": "DASHBOARD_DATASET",
+      "label": "ba_bfcm_hourly_ttl_sales_by_marketplace"
+    },
+    {
+      "node_id": "DASHBOARD_DATASET::c683d769ba6b4bb98a26e8606aca941c",
+      "node_type": "DASHBOARD_DATASET",
+      "label": "2026_BFCM_PM_KPI"
+    },
+    {
+      "node_id": "DASHBOARD_DATASET::c6bd5b11ef424d2584bb3ec2c7686319",
+      "node_type": "DASHBOARD_DATASET",
+      "label": "ba_bfcm_hourly_ads_data_by_targeting"
+    },
+    {
+      "node_id": "DASHBOARD_DATASET::c778f57206864efda2d761e404d663b7",
+      "node_type": "DASHBOARD_DATASET",
+      "label": "ba_bfcm_ads_perf_rank_change_by_campaign"
+    },
+    {
+      "node_id": "DASHBOARD_DATASET::c7c3afbc4bc04b85b1076140896f2383",
+      "node_type": "DASHBOARD_DATASET",
+      "label": "sp_advertised_product_reports_1"
+    },
+    {
+      "node_id": "DASHBOARD_DATASET::c85994d9c5bf4a6a8c5b718b8da73f26",
+      "node_type": "DASHBOARD_DATASET",
+      "label": "ba_bfcm_ads_perf_rank_change_by_campaign"
+    },
+    {
+      "node_id": "DASHBOARD_DATASET::c95b73367a0b4c36b5042e55c4d1263e",
+      "node_type": "DASHBOARD_DATASET",
+      "label": "Targeting"
+    },
+    {
+      "node_id": "DASHBOARD_DATASET::ca267d6f2b4243a48fd73c4adc054228",
+      "node_type": "DASHBOARD_DATASET",
+      "label": "ba_bfcm_hourly_ads_data_by_campaign"
+    },
+    {
+      "node_id": "DASHBOARD_DATASET::ca45be2e26814872b6dbe21dc60cd90a",
+      "node_type": "DASHBOARD_DATASET",
+      "label": "ba_bfcm_lead_time_daily_ads_data_total"
+    },
+    {
+      "node_id": "DASHBOARD_DATASET::ca4849b850d84624a67379b156c63190",
+      "node_type": "DASHBOARD_DATASET",
+      "label": "ba_bfcm_daily_profit_by_sku"
+    },
+    {
+      "node_id": "DASHBOARD_DATASET::caa257268caa40b788305b24bf03940f",
+      "node_type": "DASHBOARD_DATASET",
+      "label": "pm_marketplace_order_line_report_hourly_1"
+    },
+    {
+      "node_id": "DASHBOARD_DATASET::cad625c9ea544a6788390486bf479c85",
+      "node_type": "DASHBOARD_DATASET",
+      "label": "portfolio_id_name"
+    },
+    {
+      "node_id": "DASHBOARD_DATASET::cf7ec0b6a27847f2874a84a74e1147f3",
+      "node_type": "DASHBOARD_DATASET",
+      "label": "ba_bfcm_rank_info_by_asin"
+    },
+    {
+      "node_id": "DASHBOARD_DATASET::cfb631fe7d364c21b6eb24e688993a8c",
+      "node_type": "DASHBOARD_DATASET",
+      "label": "ba_bfcm_buybox_info_by_sku"
+    },
+    {
+      "node_id": "DASHBOARD_DATASET::d15051bc9fd34791bd1072c9dba0a6b8",
+      "node_type": "DASHBOARD_DATASET",
+      "label": "pm_marketplace_order_line_report_hourly1"
+    },
+    {
+      "node_id": "DASHBOARD_DATASET::d221fad764b24ae49b296806e54ca3d1",
+      "node_type": "DASHBOARD_DATASET",
+      "label": "ba_ad_low_efficiency_sku"
+    },
+    {
+      "node_id": "DASHBOARD_DATASET::d38f99cd5312404cb6cedade4c591ea2",
+      "node_type": "DASHBOARD_DATASET",
+      "label": "ads_console_targeting_report"
+    },
+    {
+      "node_id": "DASHBOARD_DATASET::d50ab0c6aa744befa0d925d32bc65a44",
+      "node_type": "DASHBOARD_DATASET",
+      "label": "ads_console_targeting_report_kw_info"
+    },
+    {
+      "node_id": "DASHBOARD_DATASET::d65d8e43be9843aaa9a025aefe9b2c0c",
+      "node_type": "DASHBOARD_DATASET",
+      "label": "ba_bfcm_daily_profit_by_sku"
+    },
+    {
+      "node_id": "DASHBOARD_DATASET::d6a2a71df1554a1197fdfb2bc495750d",
+      "node_type": "DASHBOARD_DATASET",
+      "label": "promo_targeting_alert"
+    },
+    {
+      "node_id": "DASHBOARD_DATASET::d6ff81be17674d42be9db6d4fc487647",
+      "node_type": "DASHBOARD_DATASET",
+      "label": "ba_bfcm_hourly_ttl_sales_by_marketplace_1"
+    },
+    {
+      "node_id": "DASHBOARD_DATASET::d7b4d6f283904e7abf860f5dedc78f89",
+      "node_type": "DASHBOARD_DATASET",
+      "label": "ba_bfcm_hourly_ads_data_by_targeting_alert"
+    },
+    {
+      "node_id": "DASHBOARD_DATASET::d9d4dd5e9bb34b20a0463afec6866a88",
+      "node_type": "DASHBOARD_DATASET",
+      "label": "ba_bfcm_realtime_inventory_by_ir"
+    },
+    {
+      "node_id": "DASHBOARD_DATASET::da65203ae3f043e7b6379de0c35706fe",
+      "node_type": "DASHBOARD_DATASET",
+      "label": "ba_bfcm_hourly_ads_data_total"
+    },
+    {
+      "node_id": "DASHBOARD_DATASET::dc3852f377024bf49162c506f70fd4bf",
+      "node_type": "DASHBOARD_DATASET",
+      "label": "finedb_fine_acceleration_query"
+    },
+    {
+      "node_id": "DASHBOARD_DATASET::df290e9c320a447e97c9fed0ec799458",
+      "node_type": "DASHBOARD_DATASET",
+      "label": "pm_realtime_order_line_all_channels"
+    },
+    {
+      "node_id": "DASHBOARD_DATASET::df4f21c683e34bc2a3a9846c51e19ede",
+      "node_type": "DASHBOARD_DATASET",
+      "label": "ba_bfcm_rank_info_by_asin"
+    },
+    {
+      "node_id": "DASHBOARD_DATASET::df5d3987273a42b98112bb76857c59d7",
+      "node_type": "DASHBOARD_DATASET",
+      "label": "amazon_listings_items"
+    },
+    {
+      "node_id": "DASHBOARD_DATASET::e0d22bb6fef440129789cc2008194c64",
+      "node_type": "DASHBOARD_DATASET",
+      "label": "pm_marketplace_order_line_report_hourly"
+    },
+    {
+      "node_id": "DASHBOARD_DATASET::e171380840614376b73e5643d98aa223",
+      "node_type": "DASHBOARD_DATASET",
+      "label": "Warranty Inventory Ratio"
+    },
+    {
+      "node_id": "DASHBOARD_DATASET::e1946b754abf472fa60197597b94e852",
+      "node_type": "DASHBOARD_DATASET",
+      "label": "pm_realtime_order_line_all_channels"
+    },
+    {
+      "node_id": "DASHBOARD_DATASET::e32bbed1839440f9b7a4cf0001cbbf6e",
+      "node_type": "DASHBOARD_DATASET",
+      "label": "2026_BFCM_DM_KPI"
+    },
+    {
+      "node_id": "DASHBOARD_DATASET::e3cb3a35744543c7b530662d74a3cca5",
+      "node_type": "DASHBOARD_DATASET",
+      "label": "ba_bfcm_hourly_sales_by_ir"
+    },
+    {
+      "node_id": "DASHBOARD_DATASET::e527ed40672e4aba8aae1bc3aa2c0554",
+      "node_type": "DASHBOARD_DATASET",
+      "label": "M2_sales_fact_2025"
+    },
+    {
+      "node_id": "DASHBOARD_DATASET::e6076ea94a3544d597e90ace5d9bbeeb",
+      "node_type": "DASHBOARD_DATASET",
+      "label": "ads_console_campaign_report"
+    },
+    {
+      "node_id": "DASHBOARD_DATASET::e65dfa84984a436089b4f1e14dc817a2",
+      "node_type": "DASHBOARD_DATASET",
+      "label": "ba_bfcm_buybox_info_by_sku"
+    },
+    {
+      "node_id": "DASHBOARD_DATASET::e8f54a19091a4f26acaf41e05c631217",
+      "node_type": "DASHBOARD_DATASET",
+      "label": "新建数据集"
+    },
+    {
+      "node_id": "DASHBOARD_DATASET::e901449edc034bfaabc108679bc2d221",
+      "node_type": "DASHBOARD_DATASET",
+      "label": "ba_bfcm_hourly_sales_by_ir"
+    },
+    {
+      "node_id": "DASHBOARD_DATASET::e92c3758e10e4b9880fc929b2c4c7fa4",
+      "node_type": "DASHBOARD_DATASET",
+      "label": "pm_realtime_order_line_all_channels"
+    },
+    {
+      "node_id": "DASHBOARD_DATASET::e93eb750ba914eb7ad9672e1b002d25b",
+      "node_type": "DASHBOARD_DATASET",
+      "label": "data_line"
+    },
+    {
+      "node_id": "DASHBOARD_DATASET::e9e63753384940729b0391fcf8095e3a",
+      "node_type": "DASHBOARD_DATASET",
+      "label": "ba_bfcm_ads_perf_rank_change_by_campaign_1"
+    },
+    {
+      "node_id": "DASHBOARD_DATASET::eb11fb2584bf472eb91b4c96a2ce2ec0",
+      "node_type": "DASHBOARD_DATASET",
+      "label": "ba_bfcm_unit_change_rank_by_origin_ir_1"
+    },
+    {
+      "node_id": "DASHBOARD_DATASET::ec0d8d603d6849d6a5f160ab529b722e",
+      "node_type": "DASHBOARD_DATASET",
+      "label": "ads_console_targeting_report"
+    },
+    {
+      "node_id": "DASHBOARD_DATASET::ec5e1b624e634a1487d03d40f6d559a6",
+      "node_type": "DASHBOARD_DATASET",
+      "label": "sp_advertised_product_reports"
+    },
+    {
+      "node_id": "DASHBOARD_DATASET::f01048d35492486e88fe530af1201490",
+      "node_type": "DASHBOARD_DATASET",
+      "label": "ba_bfcm_ads_perf_rank_change_by_campaign"
+    },
+    {
+      "node_id": "DASHBOARD_DATASET::f09a3eea681748d2b1c68c56588b0efc",
+      "node_type": "DASHBOARD_DATASET",
+      "label": "data_report"
+    },
+    {
+      "node_id": "DASHBOARD_DATASET::f37c8075bbd34855b1adcb9ee94c5fd2",
+      "node_type": "DASHBOARD_DATASET",
+      "label": "参数查询"
+    },
+    {
+      "node_id": "DASHBOARD_DATASET::f6bc3c44d29542508e86552cfa434b94",
+      "node_type": "DASHBOARD_DATASET",
+      "label": "ba_bfcm_daily_accu_sales_by_sku"
+    },
+    {
+      "node_id": "DASHBOARD_DATASET::f81e876ef72a4362b346979c0dbf3aa9",
+      "node_type": "DASHBOARD_DATASET",
+      "label": "2026_PBDD_DM_KPI"
+    },
+    {
+      "node_id": "DASHBOARD_DATASET::fc3f084cdb00409590c697221f1808cf",
+      "node_type": "DASHBOARD_DATASET",
+      "label": "ads_console_targeting_report_1"
+    },
+    {
+      "node_id": "DASHBOARD_DATASET::fc61b2c577ab40d78ee87d8563f41301",
+      "node_type": "DASHBOARD_DATASET",
+      "label": "销售明细表"
+    },
+    {
+      "node_id": "DASHBOARD_DATASET::fd33d60841414ae8b1fb7d294e2510ab",
+      "node_type": "DASHBOARD_DATASET",
+      "label": "ads_console_targeting_report"
+    },
+    {
+      "node_id": "DASHBOARD_REPORT::0088621d963341ab91ef8d6c07f59c91",
+      "node_type": "DASHBOARD_REPORT",
+      "label": "Product info"
+    },
+    {
+      "node_id": "DASHBOARD_REPORT::0891b842d0a64f04b05c23b792e47255",
+      "node_type": "DASHBOARD_REPORT",
+      "label": "M2-02 销售监控（日快照）"
+    },
+    {
+      "node_id": "DASHBOARD_REPORT::0962eff0fe6045ccb456cafddb33ddd2",
+      "node_type": "DASHBOARD_REPORT",
+      "label": "Profit Dashboard"
+    },
+    {
+      "node_id": "DASHBOARD_REPORT::19cab97716ff4154a708333270dd2b93",
+      "node_type": "DASHBOARD_REPORT",
+      "label": "仪表板"
+    },
+    {
+      "node_id": "DASHBOARD_REPORT::1a19673bb0ca48eebc298a62f3d6597a",
+      "node_type": "DASHBOARD_REPORT",
+      "label": "Summary"
+    },
+    {
+      "node_id": "DASHBOARD_REPORT::304830789e8c4467868710a3e8aa1971",
+      "node_type": "DASHBOARD_REPORT",
+      "label": "M2-04 店铺分析"
+    },
+    {
+      "node_id": "DASHBOARD_REPORT::3cb84b9e946a463aaed06f19f6339815",
+      "node_type": "DASHBOARD_REPORT",
+      "label": "M2-01 管理层驾驶舱"
+    },
+    {
+      "node_id": "DASHBOARD_REPORT::51a7bada99494971b1819e72efd1debf",
+      "node_type": "DASHBOARD_REPORT",
+      "label": "Profit"
+    },
+    {
+      "node_id": "DASHBOARD_REPORT::5641d7f2c2984ef096adb43aca18e8ee",
+      "node_type": "DASHBOARD_REPORT",
+      "label": "Campaign Dashboard"
+    },
+    {
+      "node_id": "DASHBOARD_REPORT::583799af05ed47f5804efd696b629df0",
+      "node_type": "DASHBOARD_REPORT",
+      "label": "Promo Day KPI"
+    },
+    {
+      "node_id": "DASHBOARD_REPORT::6ea036b68d97422d8e1672d67aa06785",
+      "node_type": "DASHBOARD_REPORT",
+      "label": "Targeting Alert Detail"
+    },
+    {
+      "node_id": "DASHBOARD_REPORT::7d37459850154a03a1f296fa36f54192",
+      "node_type": "DASHBOARD_REPORT",
+      "label": "Campaign Alert Detail"
+    },
+    {
+      "node_id": "DASHBOARD_REPORT::7f6020db02914794a8431adc0a7ddae8",
+      "node_type": "DASHBOARD_REPORT",
+      "label": "Targeting Alert Summary"
+    },
+    {
+      "node_id": "DASHBOARD_REPORT::961aa5fc70604c44b53c23bb045b5b88",
+      "node_type": "DASHBOARD_REPORT",
+      "label": "Campaign info"
+    },
+    {
+      "node_id": "DASHBOARD_REPORT::a4cf3432e6d843f3aeaf50e531863c19",
+      "node_type": "DASHBOARD_REPORT",
+      "label": "Hourly ads"
+    },
+    {
+      "node_id": "DASHBOARD_REPORT::ae9f736c746640aca9a70b9342ca1c36",
+      "node_type": "DASHBOARD_REPORT",
+      "label": "Targeting info"
+    },
+    {
+      "node_id": "DASHBOARD_REPORT::d89287e2001140588bad05b439bb4452",
+      "node_type": "DASHBOARD_REPORT",
+      "label": "Promotion day data"
+    },
+    {
+      "node_id": "DASHBOARD_REPORT::e4663e21f19742bea9c79d71b61e3131",
+      "node_type": "DASHBOARD_REPORT",
+      "label": "M2-03 IR 分析"
+    },
+    {
+      "node_id": "DASHBOARD_REPORT::f0b1f4b6659b43189a5c087a1415d6b9",
+      "node_type": "DASHBOARD_REPORT",
+      "label": "M2-05 异常与质量"
+    },
+    {
+      "node_id": "DASHBOARD_REPORT::fd535de63ebf42699fafa29948077e60",
+      "node_type": "DASHBOARD_REPORT",
+      "label": "Warranty Dashboard"
+    },
+    {
+      "node_id": "DASHBOARD_WIDGET::0b52b1cd68584df0b0444622a928dcb5",
+      "node_type": "DASHBOARD_WIDGET",
+      "label": "Accu Ads Performance By PDL"
+    },
+    {
+      "node_id": "DASHBOARD_WIDGET::0c8a84f248504afabecf90b6a44e0772",
+      "node_type": "DASHBOARD_WIDGET",
+      "label": "Profit by Marketplace (11/19 to lastday)"
+    },
+    {
+      "node_id": "DASHBOARD_WIDGET::105a9f25628c402ea65e927555fdcce5",
+      "node_type": "DASHBOARD_WIDGET",
+      "label": "Hourly PT TOS IS"
+    },
+    {
+      "node_id": "DASHBOARD_WIDGET::10ec68aaf6b54d6984e346d72134eb41",
+      "node_type": "DASHBOARD_WIDGET",
+      "label": "Real Time Inventory by Distribution Product IR (Eastern time)"
+    },
+    {
+      "node_id": "DASHBOARD_WIDGET::13c75da7454149d3a17ef2e93f8cfc4d",
+      "node_type": "DASHBOARD_WIDGET",
+      "label": "Ads Data Gaming"
+    },
+    {
+      "node_id": "DASHBOARD_WIDGET::13e45fa865304ace9d17687de2b1ae36",
+      "node_type": "DASHBOARD_WIDGET",
+      "label": "ACCU TACOS  (Today)"
+    },
+    {
+      "node_id": "DASHBOARD_WIDGET::1a614c99bfb34e8bb99ee386c97a90db",
+      "node_type": "DASHBOARD_WIDGET",
+      "label": "Premium(AMZ)"
+    },
+    {
+      "node_id": "DASHBOARD_WIDGET::1ccde4fab4d14c269b50228bc7ec6d39",
+      "node_type": "DASHBOARD_WIDGET",
+      "label": "组件"
+    },
+    {
+      "node_id": "DASHBOARD_WIDGET::1d3f96cfd878490cbff71970f5823979",
+      "node_type": "DASHBOARD_WIDGET",
+      "label": "THUNDEROBOT(AMZ)"
+    },
+    {
+      "node_id": "DASHBOARD_WIDGET::1e2f7c48fe724d3990cbc8477a269085",
+      "node_type": "DASHBOARD_WIDGET",
+      "label": "Daily Sales by IR"
+    },
+    {
+      "node_id": "DASHBOARD_WIDGET::208c625ae77b4e4fb3bbec47ea40745b",
+      "node_type": "DASHBOARD_WIDGET",
+      "label": "DSI (Cost Based)"
+    },
+    {
+      "node_id": "DASHBOARD_WIDGET::24d7f6e010844a6e915de518b5ef35b6",
+      "node_type": "DASHBOARD_WIDGET",
+      "label": "Low Efficiency SKU(order>0 ACOS high)"
+    },
+    {
+      "node_id": "DASHBOARD_WIDGET::2557d238cd444fe7947208f5058eeae0",
+      "node_type": "DASHBOARD_WIDGET",
+      "label": "Ads Data  Commercial"
+    },
+    {
+      "node_id": "DASHBOARD_WIDGET::2699762192a44f78b41d5723556fb0b8",
+      "node_type": "DASHBOARD_WIDGET",
+      "label": "Gaming(Amazon US)"
+    },
+    {
+      "node_id": "DASHBOARD_WIDGET::272533654a8f41878df5a89c8bd8bd9b",
+      "node_type": "DASHBOARD_WIDGET",
+      "label": "Overall Goal:(Amazon with CA)"
+    },
+    {
+      "node_id": "DASHBOARD_WIDGET::32813bca9b7c41afb2ca27b01e28e6c3",
+      "node_type": "DASHBOARD_WIDGET",
+      "label": "Main Product Profit - Summary by date"
+    },
+    {
+      "node_id": "DASHBOARD_WIDGET::35e9e17347a4485db2cf715c27807a08",
+      "node_type": "DASHBOARD_WIDGET",
+      "label": "Entry(Amazon US)"
+    },
+    {
+      "node_id": "DASHBOARD_WIDGET::375a2639786645058d2d9eb2d510bb7c",
+      "node_type": "DASHBOARD_WIDGET",
+      "label": "Low efficiency KW(order>0 ACOS high)1"
+    },
+    {
+      "node_id": "DASHBOARD_WIDGET::3d382814b9aa4e2fa84573d40e900f8d",
+      "node_type": "DASHBOARD_WIDGET",
+      "label": "Cyber Monday hourly sales compare (Amazon) (Pacific time)"
+    },
+    {
+      "node_id": "DASHBOARD_WIDGET::43ba46a4f7f443d18d9462a2fe8548c4",
+      "node_type": "DASHBOARD_WIDGET",
+      "label": "Ads Data Premium"
+    },
+    {
+      "node_id": "DASHBOARD_WIDGET::4af67638decb46e18c34c6923de650e3",
+      "node_type": "DASHBOARD_WIDGET",
+      "label": "Low Efficiency KW(order>0 ACOS high)"
+    },
+    {
+      "node_id": "DASHBOARD_WIDGET::4b577558ec46452f9f6b8c0a8d8c5ea3",
+      "node_type": "DASHBOARD_WIDGET",
+      "label": "Campaign Budget Usage"
+    },
+    {
+      "node_id": "DASHBOARD_WIDGET::4d4b3fc5c8174e3db2cce6c2ebd377e6",
+      "node_type": "DASHBOARD_WIDGET",
+      "label": "Accumulated sales (Pacific time)2"
+    },
+    {
+      "node_id": "DASHBOARD_WIDGET::4deb2510f61d4d05920dc6bd46e16fd4",
+      "node_type": "DASHBOARD_WIDGET",
+      "label": "Ads Data THUNDEROBOT"
+    },
+    {
+      "node_id": "DASHBOARD_WIDGET::4f31464844674f978c7108c1a9820894",
+      "node_type": "DASHBOARD_WIDGET",
+      "label": "Hourly Imp/CPC"
+    },
+    {
+      "node_id": "DASHBOARD_WIDGET::550eb5c896c34cd0ad6e88f03a4e24f1",
+      "node_type": "DASHBOARD_WIDGET",
+      "label": "Profit Chart"
+    },
+    {
+      "node_id": "DASHBOARD_WIDGET::5652426285964e4d9ff2764c6a56d324",
+      "node_type": "DASHBOARD_WIDGET",
+      "label": "Accumulated units (Pacific time)"
+    },
+    {
+      "node_id": "DASHBOARD_WIDGET::582b87deaf6d471da47ae438a4124d15",
+      "node_type": "DASHBOARD_WIDGET",
+      "label": "ASINs With Rank<20000 (Pacific time)"
+    },
+    {
+      "node_id": "DASHBOARD_WIDGET::5d6b06aa87704e93ab186006df3afc71",
+      "node_type": "DASHBOARD_WIDGET",
+      "label": "Entry(AMZ)"
+    },
+    {
+      "node_id": "DASHBOARD_WIDGET::5e58cf1bff144184aba34d76239a17b7",
+      "node_type": "DASHBOARD_WIDGET",
+      "label": "Real Time Inventory By IR (Eastern time)"
+    },
+    {
+      "node_id": "DASHBOARD_WIDGET::625bd34763de476ea411d269ee115513",
+      "node_type": "DASHBOARD_WIDGET",
+      "label": "Accu total units (all channel)"
+    },
+    {
+      "node_id": "DASHBOARD_WIDGET::65c281393547414b8a86dc956fefe175",
+      "node_type": "DASHBOARD_WIDGET",
+      "label": "Campaign Details"
+    },
+    {
+      "node_id": "DASHBOARD_WIDGET::66d99ae448184b8a82f3a86628e97f7a",
+      "node_type": "DASHBOARD_WIDGET",
+      "label": "平台店铺销售明细（USD）"
+    },
+    {
+      "node_id": "DASHBOARD_WIDGET::6b6750860c2f41428c8990a178633cbf",
+      "node_type": "DASHBOARD_WIDGET",
+      "label": "Accu TACOS (Today)"
+    },
+    {
+      "node_id": "DASHBOARD_WIDGET::6c9487e856cc418985ced20d4fd1d97f",
+      "node_type": "DASHBOARD_WIDGET",
+      "label": "THUNDEROBOT (Amazon US)"
+    },
+    {
+      "node_id": "DASHBOARD_WIDGET::6e797535d87940248f52fdcfbbbcfbe0",
+      "node_type": "DASHBOARD_WIDGET",
+      "label": "Ads Performance Radar Chart"
+    },
+    {
+      "node_id": "DASHBOARD_WIDGET::77b03589994b403f978c1629ced5acc0",
+      "node_type": "DASHBOARD_WIDGET",
+      "label": "Today total orders(all channel)"
+    },
+    {
+      "node_id": "DASHBOARD_WIDGET::7891f9535cc04bac9c35a75424ab1288",
+      "node_type": "DASHBOARD_WIDGET",
+      "label": "Past Day Profit by SKU (Pacific time)"
+    },
+    {
+      "node_id": "DASHBOARD_WIDGET::7a3c8f440771447481931d3ffcdc1b8a",
+      "node_type": "DASHBOARD_WIDGET",
+      "label": "Hourly units (Pacific time)"
+    },
+    {
+      "node_id": "DASHBOARD_WIDGET::7c251510753148ed8da8072db4635890",
+      "node_type": "DASHBOARD_WIDGET",
+      "label": "Hourly Top TOS IS Campaigns"
+    },
+    {
+      "node_id": "DASHBOARD_WIDGET::824380ba00ca4a53b30c13fc8a3df09f",
+      "node_type": "DASHBOARD_WIDGET",
+      "label": "Accu Organic Sales % (Today)"
+    },
+    {
+      "node_id": "DASHBOARD_WIDGET::83c5f4f29d054b21a7b7a78c936db908",
+      "node_type": "DASHBOARD_WIDGET",
+      "label": "Budget usage"
+    },
+    {
+      "node_id": "DASHBOARD_WIDGET::8405616c039343aeb1c00dcafbd1cbed",
+      "node_type": "DASHBOARD_WIDGET",
+      "label": "Overall Goal_Base 0.8M:(CTS)"
+    },
+    {
+      "node_id": "DASHBOARD_WIDGET::85283c39dd924fc9a2ae1fd30f2fe41f",
+      "node_type": "DASHBOARD_WIDGET",
+      "label": "Total Budget Used（Amazon US)"
+    },
+    {
+      "node_id": "DASHBOARD_WIDGET::89b5792b4f5248239565feeda7afffbd",
+      "node_type": "DASHBOARD_WIDGET",
+      "label": "Product Profit - Summary"
+    },
+    {
+      "node_id": "DASHBOARD_WIDGET::8b735987ff0f4340b9e095a29e3ec82a",
+      "node_type": "DASHBOARD_WIDGET",
+      "label": "Premium(Amazon US)"
+    },
+    {
+      "node_id": "DASHBOARD_WIDGET::8c8ccb1f358242658f3e71433d79ceb5",
+      "node_type": "DASHBOARD_WIDGET",
+      "label": "Commercial(AMZ)"
+    },
+    {
+      "node_id": "DASHBOARD_WIDGET::8dbd64b4a1bf4b989d1d150624137bec",
+      "node_type": "DASHBOARD_WIDGET",
+      "label": "Profit by PDL (11/19 to lastday)(AMZ)"
+    },
+    {
+      "node_id": "DASHBOARD_WIDGET::8ea11c24e6e84e199a328fd5396b2ef3",
+      "node_type": "DASHBOARD_WIDGET",
+      "label": "Today total units (all channel)"
+    },
+    {
+      "node_id": "DASHBOARD_WIDGET::96b7b30b91ad457ab2d2353235506709",
+      "node_type": "DASHBOARD_WIDGET",
+      "label": "Accumulated sales (Pacific time)"
+    },
+    {
+      "node_id": "DASHBOARD_WIDGET::96b9475c62cd4a308d4c8c32738b5e7f",
+      "node_type": "DASHBOARD_WIDGET",
+      "label": "Bundle SKU Profit - Summary"
+    },
+    {
+      "node_id": "DASHBOARD_WIDGET::97b3c25060d642eabc39896b4cc58604",
+      "node_type": "DASHBOARD_WIDGET",
+      "label": "销售事实质量检查（t异常 / f正常）"
+    },
+    {
+      "node_id": "DASHBOARD_WIDGET::9e43684a1c984f509b6c646587701d26",
+      "node_type": "DASHBOARD_WIDGET",
+      "label": "Real Time Inventory By Bundle IR (Eastern time)"
+    },
+    {
+      "node_id": "DASHBOARD_WIDGET::9fc64c99d2f44ba1b56454bb693797ff",
+      "node_type": "DASHBOARD_WIDGET",
+      "label": "Real Time Inventory By Followers"
+    },
+    {
+      "node_id": "DASHBOARD_WIDGET::a1da7a0461154b98b3b2c9b9aecdf727",
+      "node_type": "DASHBOARD_WIDGET",
+      "label": "Real Time Inventory By 原配+V3 Total (Eastern time)"
+    },
+    {
+      "node_id": "DASHBOARD_WIDGET::a6a5938b599c41178ef7e45e2c0060dc",
+      "node_type": "DASHBOARD_WIDGET",
+      "label": "3rd day hourly sales compare (Amazon) (Pacific time)"
+    },
+    {
+      "node_id": "DASHBOARD_WIDGET::ac53f91d765f4d11a060ae1df12997e2",
+      "node_type": "DASHBOARD_WIDGET",
+      "label": "Promotion Total Profit by SKU (before today)"
+    },
+    {
+      "node_id": "DASHBOARD_WIDGET::ada477208f1d4277a07f17628878bb44",
+      "node_type": "DASHBOARD_WIDGET",
+      "label": "Accu Organic Sales % (Today）"
+    },
+    {
+      "node_id": "DASHBOARD_WIDGET::adca231a7e694c95b99e8ab22c170767",
+      "node_type": "DASHBOARD_WIDGET",
+      "label": "Main Product Profit (Custom) - Summary"
+    },
+    {
+      "node_id": "DASHBOARD_WIDGET::b17769cd61654c87a6dd240f25286bb3",
+      "node_type": "DASHBOARD_WIDGET",
+      "label": "Targeting Alert Summary"
+    },
+    {
+      "node_id": "DASHBOARD_WIDGET::b18ef96b53ed47c19ba1372f16b7af52",
+      "node_type": "DASHBOARD_WIDGET",
+      "label": "Commercial(Amazon US)"
+    },
+    {
+      "node_id": "DASHBOARD_WIDGET::b2b97d1d2fbf479182a813e52a182733",
+      "node_type": "DASHBOARD_WIDGET",
+      "label": "4th day hourly sales compare (Amazon) (Pacific time)"
+    },
+    {
+      "node_id": "DASHBOARD_WIDGET::bbfe4a2974164456846320bab1e42c43",
+      "node_type": "DASHBOARD_WIDGET",
+      "label": "SKU Profit - Summary"
+    },
+    {
+      "node_id": "DASHBOARD_WIDGET::bda64f0303084fcb990ef50b8dcdc670",
+      "node_type": "DASHBOARD_WIDGET",
+      "label": "Real Time Inventory By Product Line"
+    },
+    {
+      "node_id": "DASHBOARD_WIDGET::c463bb56728d461694702b904cdcb849",
+      "node_type": "DASHBOARD_WIDGET",
+      "label": "Hourly Sales by IR"
+    },
+    {
+      "node_id": "DASHBOARD_WIDGET::c525b47f7ddd4bbb93004203e0a3c123",
+      "node_type": "DASHBOARD_WIDGET",
+      "label": "Hourly Clicks/CPC"
+    },
+    {
+      "node_id": "DASHBOARD_WIDGET::c9a111b5031a4814b0294875fd5d9ebb",
+      "node_type": "DASHBOARD_WIDGET",
+      "label": "SKU Profit(custom) - Summary"
+    },
+    {
+      "node_id": "DASHBOARD_WIDGET::cda5461d33f043fd865962d13939521b",
+      "node_type": "DASHBOARD_WIDGET",
+      "label": "Main Product Profit - Summary by week"
+    },
+    {
+      "node_id": "DASHBOARD_WIDGET::d67db9176b654e669f662be69fd3586f",
+      "node_type": "DASHBOARD_WIDGET",
+      "label": "hourly KW TOS IS"
+    },
+    {
+      "node_id": "DASHBOARD_WIDGET::d7c1b935e33c4983a74ee9c0c31b0d93",
+      "node_type": "DASHBOARD_WIDGET",
+      "label": "Black Friday hourly sales compare (Amazon) (Pacific time)"
+    },
+    {
+      "node_id": "DASHBOARD_WIDGET::d9171529ce964e3dbbc35372e35fd932",
+      "node_type": "DASHBOARD_WIDGET",
+      "label": "Ads Data Entry"
+    },
+    {
+      "node_id": "DASHBOARD_WIDGET::df091f4624ba42649ed04e0c16c29036",
+      "node_type": "DASHBOARD_WIDGET",
+      "label": "Overall Goal_Base 18.4M:(Amazon with CA/CTS)"
+    },
+    {
+      "node_id": "DASHBOARD_WIDGET::df55fdad4b0d4fea87a36b48d27f0194",
+      "node_type": "DASHBOARD_WIDGET",
+      "label": "Product Profit (Custom) - Summary"
+    },
+    {
+      "node_id": "DASHBOARD_WIDGET::e42e5fd59ec841ba98bacd8212697ec9",
+      "node_type": "DASHBOARD_WIDGET",
+      "label": "DSI (Unit Based)"
+    },
+    {
+      "node_id": "DASHBOARD_WIDGET::e47ceb4bb7ae48afad44d4f5879e6e43",
+      "node_type": "DASHBOARD_WIDGET",
+      "label": "Amazon Sales(12 days)"
+    },
+    {
+      "node_id": "DASHBOARD_WIDGET::e5481192b2eb46ac9ae6036f75c9fdcf",
+      "node_type": "DASHBOARD_WIDGET",
+      "label": "Low Efficiency SKU(order=0 Clicks high)"
+    },
+    {
+      "node_id": "DASHBOARD_WIDGET::e606b9ebb0274c9aa37e481055db2bf8",
+      "node_type": "DASHBOARD_WIDGET",
+      "label": "Main Product Profit - Summary"
+    },
+    {
+      "node_id": "DASHBOARD_WIDGET::e8029a71e0fd4c73b819801bec1f670e",
+      "node_type": "DASHBOARD_WIDGET",
+      "label": "Hourly sales (Pacific time)"
+    },
+    {
+      "node_id": "DASHBOARD_WIDGET::e80cea9ad10e46949046c480b22345f8",
+      "node_type": "DASHBOARD_WIDGET",
+      "label": "Accu total orders(all channel)"
+    },
+    {
+      "node_id": "DASHBOARD_WIDGET::ec794af3177047a5b1a7d7d2af616870",
+      "node_type": "DASHBOARD_WIDGET",
+      "label": "订单数（筛选后去重）"
+    },
+    {
+      "node_id": "DASHBOARD_WIDGET::ee62e7b6b8a2452baa3bd4c6a77351ed",
+      "node_type": "DASHBOARD_WIDGET",
+      "label": "Accu Tacos by Product Line (Amazon US)"
+    },
+    {
+      "node_id": "DASHBOARD_WIDGET::f0aaa81a47f44ef6b859c0cc553c6edd",
+      "node_type": "DASHBOARD_WIDGET",
+      "label": "Gaming(AMZ)"
+    },
+    {
+      "node_id": "DASHBOARD_WIDGET::fd8e32b8f89942b9ac753d2070e9b869",
+      "node_type": "DASHBOARD_WIDGET",
+      "label": "Targeting Details"
+    }
+  ],
+  "relationships": [
+    {
+      "edge_type": "DATASET_TO_WIDGET",
+      "source_node_id": "DASHBOARD_DATASET::04596cb6892d4875b7698bc276058a24",
+      "target_node_id": "DASHBOARD_WIDGET::2699762192a44f78b41d5723556fb0b8",
+      "evidence": [
+        {
+          "report_id": "583799af05ed47f5804efd696b629df0"
+        }
+      ]
+    },
+    {
+      "edge_type": "DATASET_TO_WIDGET",
+      "source_node_id": "DASHBOARD_DATASET::04596cb6892d4875b7698bc276058a24",
+      "target_node_id": "DASHBOARD_WIDGET::35e9e17347a4485db2cf715c27807a08",
+      "evidence": [
+        {
+          "report_id": "583799af05ed47f5804efd696b629df0"
+        }
+      ]
+    },
+    {
+      "edge_type": "DATASET_TO_WIDGET",
+      "source_node_id": "DASHBOARD_DATASET::04596cb6892d4875b7698bc276058a24",
+      "target_node_id": "DASHBOARD_WIDGET::6c9487e856cc418985ced20d4fd1d97f",
+      "evidence": [
+        {
+          "report_id": "583799af05ed47f5804efd696b629df0"
+        }
+      ]
+    },
+    {
+      "edge_type": "DATASET_TO_WIDGET",
+      "source_node_id": "DASHBOARD_DATASET::04596cb6892d4875b7698bc276058a24",
+      "target_node_id": "DASHBOARD_WIDGET::85283c39dd924fc9a2ae1fd30f2fe41f",
+      "evidence": [
+        {
+          "report_id": "583799af05ed47f5804efd696b629df0"
+        }
+      ]
+    },
+    {
+      "edge_type": "DATASET_TO_WIDGET",
+      "source_node_id": "DASHBOARD_DATASET::04596cb6892d4875b7698bc276058a24",
+      "target_node_id": "DASHBOARD_WIDGET::8b735987ff0f4340b9e095a29e3ec82a",
+      "evidence": [
+        {
+          "report_id": "583799af05ed47f5804efd696b629df0"
+        }
+      ]
+    },
+    {
+      "edge_type": "DATASET_TO_WIDGET",
+      "source_node_id": "DASHBOARD_DATASET::04596cb6892d4875b7698bc276058a24",
+      "target_node_id": "DASHBOARD_WIDGET::b18ef96b53ed47c19ba1372f16b7af52",
+      "evidence": [
+        {
+          "report_id": "583799af05ed47f5804efd696b629df0"
+        }
+      ]
+    },
+    {
+      "edge_type": "DATASET_TO_WIDGET",
+      "source_node_id": "DASHBOARD_DATASET::155769b7dabc4a9b8fc12c8dade59907",
+      "target_node_id": "DASHBOARD_WIDGET::10ec68aaf6b54d6984e346d72134eb41",
+      "evidence": [
+        {
+          "report_id": "0088621d963341ab91ef8d6c07f59c91"
+        }
+      ]
+    },
+    {
+      "edge_type": "DATASET_TO_WIDGET",
+      "source_node_id": "DASHBOARD_DATASET::155769b7dabc4a9b8fc12c8dade59907",
+      "target_node_id": "DASHBOARD_WIDGET::5e58cf1bff144184aba34d76239a17b7",
+      "evidence": [
+        {
+          "report_id": "0088621d963341ab91ef8d6c07f59c91"
+        }
+      ]
+    },
+    {
+      "edge_type": "DATASET_TO_WIDGET",
+      "source_node_id": "DASHBOARD_DATASET::155769b7dabc4a9b8fc12c8dade59907",
+      "target_node_id": "DASHBOARD_WIDGET::9e43684a1c984f509b6c646587701d26",
+      "evidence": [
+        {
+          "report_id": "0088621d963341ab91ef8d6c07f59c91"
+        }
+      ]
+    },
+    {
+      "edge_type": "DATASET_TO_WIDGET",
+      "source_node_id": "DASHBOARD_DATASET::155769b7dabc4a9b8fc12c8dade59907",
+      "target_node_id": "DASHBOARD_WIDGET::9fc64c99d2f44ba1b56454bb693797ff",
+      "evidence": [
+        {
+          "report_id": "0088621d963341ab91ef8d6c07f59c91"
+        }
+      ]
+    },
+    {
+      "edge_type": "DATASET_TO_WIDGET",
+      "source_node_id": "DASHBOARD_DATASET::155769b7dabc4a9b8fc12c8dade59907",
+      "target_node_id": "DASHBOARD_WIDGET::a1da7a0461154b98b3b2c9b9aecdf727",
+      "evidence": [
+        {
+          "report_id": "0088621d963341ab91ef8d6c07f59c91"
+        }
+      ]
+    },
+    {
+      "edge_type": "DATASET_TO_WIDGET",
+      "source_node_id": "DASHBOARD_DATASET::155769b7dabc4a9b8fc12c8dade59907",
+      "target_node_id": "DASHBOARD_WIDGET::bda64f0303084fcb990ef50b8dcdc670",
+      "evidence": [
+        {
+          "report_id": "0088621d963341ab91ef8d6c07f59c91"
+        }
+      ]
+    },
+    {
+      "edge_type": "DATASET_TO_WIDGET",
+      "source_node_id": "DASHBOARD_DATASET::16bc2eba32ea4676a3819e8dc7a814e9",
+      "target_node_id": "DASHBOARD_WIDGET::2699762192a44f78b41d5723556fb0b8",
+      "evidence": [
+        {
+          "report_id": "583799af05ed47f5804efd696b629df0"
+        }
+      ]
+    },
+    {
+      "edge_type": "DATASET_TO_WIDGET",
+      "source_node_id": "DASHBOARD_DATASET::16bc2eba32ea4676a3819e8dc7a814e9",
+      "target_node_id": "DASHBOARD_WIDGET::35e9e17347a4485db2cf715c27807a08",
+      "evidence": [
+        {
+          "report_id": "583799af05ed47f5804efd696b629df0"
+        }
+      ]
+    },
+    {
+      "edge_type": "DATASET_TO_WIDGET",
+      "source_node_id": "DASHBOARD_DATASET::16bc2eba32ea4676a3819e8dc7a814e9",
+      "target_node_id": "DASHBOARD_WIDGET::6c9487e856cc418985ced20d4fd1d97f",
+      "evidence": [
+        {
+          "report_id": "583799af05ed47f5804efd696b629df0"
+        }
+      ]
+    },
+    {
+      "edge_type": "DATASET_TO_WIDGET",
+      "source_node_id": "DASHBOARD_DATASET::16bc2eba32ea4676a3819e8dc7a814e9",
+      "target_node_id": "DASHBOARD_WIDGET::85283c39dd924fc9a2ae1fd30f2fe41f",
+      "evidence": [
+        {
+          "report_id": "583799af05ed47f5804efd696b629df0"
+        }
+      ]
+    },
+    {
+      "edge_type": "DATASET_TO_WIDGET",
+      "source_node_id": "DASHBOARD_DATASET::16bc2eba32ea4676a3819e8dc7a814e9",
+      "target_node_id": "DASHBOARD_WIDGET::8b735987ff0f4340b9e095a29e3ec82a",
+      "evidence": [
+        {
+          "report_id": "583799af05ed47f5804efd696b629df0"
+        }
+      ]
+    },
+    {
+      "edge_type": "DATASET_TO_WIDGET",
+      "source_node_id": "DASHBOARD_DATASET::16bc2eba32ea4676a3819e8dc7a814e9",
+      "target_node_id": "DASHBOARD_WIDGET::b18ef96b53ed47c19ba1372f16b7af52",
+      "evidence": [
+        {
+          "report_id": "583799af05ed47f5804efd696b629df0"
+        }
+      ]
+    },
+    {
+      "edge_type": "DATASET_TO_WIDGET",
+      "source_node_id": "DASHBOARD_DATASET::16bc2eba32ea4676a3819e8dc7a814e9",
+      "target_node_id": "DASHBOARD_WIDGET::ee62e7b6b8a2452baa3bd4c6a77351ed",
+      "evidence": [
+        {
+          "report_id": "583799af05ed47f5804efd696b629df0"
+        }
+      ]
+    },
+    {
+      "edge_type": "DATASET_TO_REPORT",
+      "source_node_id": "DASHBOARD_DATASET::16dbd18a82b5428490e9948dc2de70e5",
+      "target_node_id": "DASHBOARD_REPORT::0088621d963341ab91ef8d6c07f59c91"
+    },
+    {
+      "edge_type": "DATASET_TO_WIDGET",
+      "source_node_id": "DASHBOARD_DATASET::3843ae2df7f14ea59f0177ff06e756e8",
+      "target_node_id": "DASHBOARD_WIDGET::83c5f4f29d054b21a7b7a78c936db908",
+      "evidence": [
+        {
+          "report_id": "961aa5fc70604c44b53c23bb045b5b88"
+        }
+      ]
+    },
+    {
+      "edge_type": "DATASET_TO_REPORT",
+      "source_node_id": "DASHBOARD_DATASET::401bbab75052450780454588d2e34306",
+      "target_node_id": "DASHBOARD_REPORT::ae9f736c746640aca9a70b9342ca1c36"
+    },
+    {
+      "edge_type": "DATASET_TO_REPORT",
+      "source_node_id": "DASHBOARD_DATASET::44f436b9d732451fad1e3f04c905595e",
+      "target_node_id": "DASHBOARD_REPORT::961aa5fc70604c44b53c23bb045b5b88"
+    },
+    {
+      "edge_type": "DATASET_TO_REPORT",
+      "source_node_id": "DASHBOARD_DATASET::4ab421eddb8e43539c5bbb4372e4bb4e",
+      "target_node_id": "DASHBOARD_REPORT::0088621d963341ab91ef8d6c07f59c91"
+    },
+    {
+      "edge_type": "DATASET_TO_REPORT",
+      "source_node_id": "DASHBOARD_DATASET::605209db7edd4b0aa8d925fb1ec87bc7",
+      "target_node_id": "DASHBOARD_REPORT::5641d7f2c2984ef096adb43aca18e8ee"
+    },
+    {
+      "edge_type": "DATASET_TO_WIDGET",
+      "source_node_id": "DASHBOARD_DATASET::608fab73eefa484b8416b31b4761ca1c",
+      "target_node_id": "DASHBOARD_WIDGET::24d7f6e010844a6e915de518b5ef35b6",
+      "evidence": [
+        {
+          "report_id": "961aa5fc70604c44b53c23bb045b5b88"
+        }
+      ]
+    },
+    {
+      "edge_type": "DATASET_TO_WIDGET",
+      "source_node_id": "DASHBOARD_DATASET::608fab73eefa484b8416b31b4761ca1c",
+      "target_node_id": "DASHBOARD_WIDGET::e5481192b2eb46ac9ae6036f75c9fdcf",
+      "evidence": [
+        {
+          "report_id": "961aa5fc70604c44b53c23bb045b5b88"
+        }
+      ]
+    },
+    {
+      "edge_type": "DATASET_TO_REPORT",
+      "source_node_id": "DASHBOARD_DATASET::62f5bcd9d5d54a97b7357fb53c99939f",
+      "target_node_id": "DASHBOARD_REPORT::1a19673bb0ca48eebc298a62f3d6597a"
+    },
+    {
+      "edge_type": "DATASET_TO_REPORT",
+      "source_node_id": "DASHBOARD_DATASET::62f5bcd9d5d54a97b7357fb53c99939f",
+      "target_node_id": "DASHBOARD_REPORT::d89287e2001140588bad05b439bb4452"
+    },
+    {
+      "edge_type": "DATASET_TO_WIDGET",
+      "source_node_id": "DASHBOARD_DATASET::678841d9049b4582b4e2615e818c601c",
+      "target_node_id": "DASHBOARD_WIDGET::7c251510753148ed8da8072db4635890",
+      "evidence": [
+        {
+          "report_id": "961aa5fc70604c44b53c23bb045b5b88"
+        }
+      ]
+    },
+    {
+      "edge_type": "DATASET_TO_WIDGET",
+      "source_node_id": "DASHBOARD_DATASET::6854da89256a466cae8b1230d77947c5",
+      "target_node_id": "DASHBOARD_WIDGET::105a9f25628c402ea65e927555fdcce5",
+      "evidence": [
+        {
+          "report_id": "961aa5fc70604c44b53c23bb045b5b88"
+        }
+      ]
+    },
+    {
+      "edge_type": "DATASET_TO_WIDGET",
+      "source_node_id": "DASHBOARD_DATASET::6854da89256a466cae8b1230d77947c5",
+      "target_node_id": "DASHBOARD_WIDGET::d67db9176b654e669f662be69fd3586f",
+      "evidence": [
+        {
+          "report_id": "961aa5fc70604c44b53c23bb045b5b88"
+        }
+      ]
+    },
+    {
+      "edge_type": "DATASET_TO_REPORT",
+      "source_node_id": "DASHBOARD_DATASET::6c47b60204864c20a2a0e94e66c1528d",
+      "target_node_id": "DASHBOARD_REPORT::fd535de63ebf42699fafa29948077e60"
+    },
+    {
+      "edge_type": "DATASET_TO_REPORT",
+      "source_node_id": "DASHBOARD_DATASET::74eca3f004034aa78434e5e42d2f78ed",
+      "target_node_id": "DASHBOARD_REPORT::1a19673bb0ca48eebc298a62f3d6597a"
+    },
+    {
+      "edge_type": "DATASET_TO_REPORT",
+      "source_node_id": "DASHBOARD_DATASET::74eca3f004034aa78434e5e42d2f78ed",
+      "target_node_id": "DASHBOARD_REPORT::d89287e2001140588bad05b439bb4452"
+    },
+    {
+      "edge_type": "DATASET_TO_REPORT",
+      "source_node_id": "DASHBOARD_DATASET::786dacb5abe14f6ab00713f8f554d5c1",
+      "target_node_id": "DASHBOARD_REPORT::19cab97716ff4154a708333270dd2b93"
+    },
+    {
+      "edge_type": "DATASET_TO_WIDGET",
+      "source_node_id": "DASHBOARD_DATASET::85c01e961b4f4d89b7fb47a0dec7b9b0",
+      "target_node_id": "DASHBOARD_WIDGET::1ccde4fab4d14c269b50228bc7ec6d39",
+      "evidence": []
+    },
+    {
+      "edge_type": "DATASET_TO_WIDGET",
+      "source_node_id": "DASHBOARD_DATASET::87a5c01d5c5c468a8d4f066adee42299",
+      "target_node_id": "DASHBOARD_WIDGET::0c8a84f248504afabecf90b6a44e0772",
+      "evidence": [
+        {
+          "report_id": "583799af05ed47f5804efd696b629df0"
+        }
+      ]
+    },
+    {
+      "edge_type": "DATASET_TO_WIDGET",
+      "source_node_id": "DASHBOARD_DATASET::87a5c01d5c5c468a8d4f066adee42299",
+      "target_node_id": "DASHBOARD_WIDGET::8dbd64b4a1bf4b989d1d150624137bec",
+      "evidence": [
+        {
+          "report_id": "583799af05ed47f5804efd696b629df0"
+        }
+      ]
+    },
+    {
+      "edge_type": "DATASET_TO_WIDGET",
+      "source_node_id": "DASHBOARD_DATASET::8e8fa834665a44879370f78a59e79dd3",
+      "target_node_id": "DASHBOARD_WIDGET::1a614c99bfb34e8bb99ee386c97a90db",
+      "evidence": [
+        {
+          "report_id": "583799af05ed47f5804efd696b629df0"
+        }
+      ]
+    },
+    {
+      "edge_type": "DATASET_TO_WIDGET",
+      "source_node_id": "DASHBOARD_DATASET::8e8fa834665a44879370f78a59e79dd3",
+      "target_node_id": "DASHBOARD_WIDGET::272533654a8f41878df5a89c8bd8bd9b",
+      "evidence": []
+    },
+    {
+      "edge_type": "DATASET_TO_WIDGET",
+      "source_node_id": "DASHBOARD_DATASET::8e8fa834665a44879370f78a59e79dd3",
+      "target_node_id": "DASHBOARD_WIDGET::8405616c039343aeb1c00dcafbd1cbed",
+      "evidence": [
+        {
+          "report_id": "583799af05ed47f5804efd696b629df0"
+        }
+      ]
+    },
+    {
+      "edge_type": "DATASET_TO_WIDGET",
+      "source_node_id": "DASHBOARD_DATASET::8e8fa834665a44879370f78a59e79dd3",
+      "target_node_id": "DASHBOARD_WIDGET::df091f4624ba42649ed04e0c16c29036",
+      "evidence": [
+        {
+          "report_id": "583799af05ed47f5804efd696b629df0"
+        }
+      ]
+    },
+    {
+      "edge_type": "DATASET_TO_WIDGET",
+      "source_node_id": "DASHBOARD_DATASET::8eff126fdd9e46a89989c15c4c113628",
+      "target_node_id": "DASHBOARD_WIDGET::4b577558ec46452f9f6b8c0a8d8c5ea3",
+      "evidence": [
+        {
+          "report_id": "5641d7f2c2984ef096adb43aca18e8ee"
+        }
+      ]
+    },
+    {
+      "edge_type": "DATASET_TO_WIDGET",
+      "source_node_id": "DASHBOARD_DATASET::91b8067be9934704a4d89f08fda4a8ba",
+      "target_node_id": "DASHBOARD_WIDGET::375a2639786645058d2d9eb2d510bb7c",
+      "evidence": [
+        {
+          "report_id": "961aa5fc70604c44b53c23bb045b5b88"
+        }
+      ]
+    },
+    {
+      "edge_type": "DATASET_TO_WIDGET",
+      "source_node_id": "DASHBOARD_DATASET::91b8067be9934704a4d89f08fda4a8ba",
+      "target_node_id": "DASHBOARD_WIDGET::4af67638decb46e18c34c6923de650e3",
+      "evidence": [
+        {
+          "report_id": "961aa5fc70604c44b53c23bb045b5b88"
+        }
+      ]
+    },
+    {
+      "edge_type": "DATASET_TO_WIDGET",
+      "source_node_id": "DASHBOARD_DATASET::9dd922cc413f4f889cc1d074e2cc4bc2",
+      "target_node_id": "DASHBOARD_WIDGET::0b52b1cd68584df0b0444622a928dcb5",
+      "evidence": [
+        {
+          "report_id": "a4cf3432e6d843f3aeaf50e531863c19"
+        }
+      ]
+    },
+    {
+      "edge_type": "DATASET_TO_WIDGET",
+      "source_node_id": "DASHBOARD_DATASET::9dd922cc413f4f889cc1d074e2cc4bc2",
+      "target_node_id": "DASHBOARD_WIDGET::13c75da7454149d3a17ef2e93f8cfc4d",
+      "evidence": [
+        {
+          "report_id": "a4cf3432e6d843f3aeaf50e531863c19"
+        }
+      ]
+    },
+    {
+      "edge_type": "DATASET_TO_WIDGET",
+      "source_node_id": "DASHBOARD_DATASET::9dd922cc413f4f889cc1d074e2cc4bc2",
+      "target_node_id": "DASHBOARD_WIDGET::13e45fa865304ace9d17687de2b1ae36",
+      "evidence": [
+        {
+          "report_id": "a4cf3432e6d843f3aeaf50e531863c19"
+        }
+      ]
+    },
+    {
+      "edge_type": "DATASET_TO_WIDGET",
+      "source_node_id": "DASHBOARD_DATASET::9dd922cc413f4f889cc1d074e2cc4bc2",
+      "target_node_id": "DASHBOARD_WIDGET::2557d238cd444fe7947208f5058eeae0",
+      "evidence": [
+        {
+          "report_id": "a4cf3432e6d843f3aeaf50e531863c19"
+        }
+      ]
+    },
+    {
+      "edge_type": "DATASET_TO_WIDGET",
+      "source_node_id": "DASHBOARD_DATASET::9dd922cc413f4f889cc1d074e2cc4bc2",
+      "target_node_id": "DASHBOARD_WIDGET::43ba46a4f7f443d18d9462a2fe8548c4",
+      "evidence": [
+        {
+          "report_id": "a4cf3432e6d843f3aeaf50e531863c19"
+        }
+      ]
+    },
+    {
+      "edge_type": "DATASET_TO_WIDGET",
+      "source_node_id": "DASHBOARD_DATASET::9dd922cc413f4f889cc1d074e2cc4bc2",
+      "target_node_id": "DASHBOARD_WIDGET::4deb2510f61d4d05920dc6bd46e16fd4",
+      "evidence": [
+        {
+          "report_id": "a4cf3432e6d843f3aeaf50e531863c19"
+        }
+      ]
+    },
+    {
+      "edge_type": "DATASET_TO_WIDGET",
+      "source_node_id": "DASHBOARD_DATASET::9dd922cc413f4f889cc1d074e2cc4bc2",
+      "target_node_id": "DASHBOARD_WIDGET::6e797535d87940248f52fdcfbbbcfbe0",
+      "evidence": [
+        {
+          "report_id": "a4cf3432e6d843f3aeaf50e531863c19"
+        }
+      ]
+    },
+    {
+      "edge_type": "DATASET_TO_WIDGET",
+      "source_node_id": "DASHBOARD_DATASET::9dd922cc413f4f889cc1d074e2cc4bc2",
+      "target_node_id": "DASHBOARD_WIDGET::ada477208f1d4277a07f17628878bb44",
+      "evidence": [
+        {
+          "report_id": "a4cf3432e6d843f3aeaf50e531863c19"
+        }
+      ]
+    },
+    {
+      "edge_type": "DATASET_TO_WIDGET",
+      "source_node_id": "DASHBOARD_DATASET::9dd922cc413f4f889cc1d074e2cc4bc2",
+      "target_node_id": "DASHBOARD_WIDGET::d9171529ce964e3dbbc35372e35fd932",
+      "evidence": [
+        {
+          "report_id": "a4cf3432e6d843f3aeaf50e531863c19"
+        }
+      ]
+    },
+    {
+      "edge_type": "DATASET_TO_WIDGET",
+      "source_node_id": "DASHBOARD_DATASET::a6334ba33fb1471983986c73c95bb971",
+      "target_node_id": "DASHBOARD_WIDGET::65c281393547414b8a86dc956fefe175",
+      "evidence": [
+        {
+          "report_id": "7d37459850154a03a1f296fa36f54192"
+        }
+      ]
+    },
+    {
+      "edge_type": "DATASET_TO_WIDGET",
+      "source_node_id": "DASHBOARD_DATASET::a7bb3e5ededb4e4cb50401b295f046b6",
+      "target_node_id": "DASHBOARD_WIDGET::32813bca9b7c41afb2ca27b01e28e6c3",
+      "evidence": [
+        {
+          "report_id": "0962eff0fe6045ccb456cafddb33ddd2"
+        }
+      ]
+    },
+    {
+      "edge_type": "DATASET_TO_WIDGET",
+      "source_node_id": "DASHBOARD_DATASET::a7bb3e5ededb4e4cb50401b295f046b6",
+      "target_node_id": "DASHBOARD_WIDGET::550eb5c896c34cd0ad6e88f03a4e24f1",
+      "evidence": [
+        {
+          "report_id": "0962eff0fe6045ccb456cafddb33ddd2"
+        }
+      ]
+    },
+    {
+      "edge_type": "DATASET_TO_WIDGET",
+      "source_node_id": "DASHBOARD_DATASET::a7bb3e5ededb4e4cb50401b295f046b6",
+      "target_node_id": "DASHBOARD_WIDGET::89b5792b4f5248239565feeda7afffbd",
+      "evidence": [
+        {
+          "report_id": "0962eff0fe6045ccb456cafddb33ddd2"
+        }
+      ]
+    },
+    {
+      "edge_type": "DATASET_TO_WIDGET",
+      "source_node_id": "DASHBOARD_DATASET::a7bb3e5ededb4e4cb50401b295f046b6",
+      "target_node_id": "DASHBOARD_WIDGET::96b9475c62cd4a308d4c8c32738b5e7f",
+      "evidence": [
+        {
+          "report_id": "0962eff0fe6045ccb456cafddb33ddd2"
+        }
+      ]
+    },
+    {
+      "edge_type": "DATASET_TO_WIDGET",
+      "source_node_id": "DASHBOARD_DATASET::a7bb3e5ededb4e4cb50401b295f046b6",
+      "target_node_id": "DASHBOARD_WIDGET::adca231a7e694c95b99e8ab22c170767",
+      "evidence": [
+        {
+          "report_id": "0962eff0fe6045ccb456cafddb33ddd2"
+        }
+      ]
+    },
+    {
+      "edge_type": "DATASET_TO_WIDGET",
+      "source_node_id": "DASHBOARD_DATASET::a7bb3e5ededb4e4cb50401b295f046b6",
+      "target_node_id": "DASHBOARD_WIDGET::bbfe4a2974164456846320bab1e42c43",
+      "evidence": [
+        {
+          "report_id": "0962eff0fe6045ccb456cafddb33ddd2"
+        }
+      ]
+    },
+    {
+      "edge_type": "DATASET_TO_WIDGET",
+      "source_node_id": "DASHBOARD_DATASET::a7bb3e5ededb4e4cb50401b295f046b6",
+      "target_node_id": "DASHBOARD_WIDGET::c9a111b5031a4814b0294875fd5d9ebb",
+      "evidence": [
+        {
+          "report_id": "0962eff0fe6045ccb456cafddb33ddd2"
+        }
+      ]
+    },
+    {
+      "edge_type": "DATASET_TO_WIDGET",
+      "source_node_id": "DASHBOARD_DATASET::a7bb3e5ededb4e4cb50401b295f046b6",
+      "target_node_id": "DASHBOARD_WIDGET::cda5461d33f043fd865962d13939521b",
+      "evidence": [
+        {
+          "report_id": "0962eff0fe6045ccb456cafddb33ddd2"
+        }
+      ]
+    },
+    {
+      "edge_type": "DATASET_TO_WIDGET",
+      "source_node_id": "DASHBOARD_DATASET::a7bb3e5ededb4e4cb50401b295f046b6",
+      "target_node_id": "DASHBOARD_WIDGET::df55fdad4b0d4fea87a36b48d27f0194",
+      "evidence": [
+        {
+          "report_id": "0962eff0fe6045ccb456cafddb33ddd2"
+        }
+      ]
+    },
+    {
+      "edge_type": "DATASET_TO_WIDGET",
+      "source_node_id": "DASHBOARD_DATASET::a7bb3e5ededb4e4cb50401b295f046b6",
+      "target_node_id": "DASHBOARD_WIDGET::e606b9ebb0274c9aa37e481055db2bf8",
+      "evidence": [
+        {
+          "report_id": "0962eff0fe6045ccb456cafddb33ddd2"
+        }
+      ]
+    },
+    {
+      "edge_type": "DATASET_TO_REPORT",
+      "source_node_id": "DASHBOARD_DATASET::a945cb1fb97d4dc3862751433f7a2e65",
+      "target_node_id": "DASHBOARD_REPORT::fd535de63ebf42699fafa29948077e60"
+    },
+    {
+      "edge_type": "DATASET_TO_REPORT",
+      "source_node_id": "DASHBOARD_DATASET::aa8e74553fa74088a0ee208d2961b6c6",
+      "target_node_id": "DASHBOARD_REPORT::583799af05ed47f5804efd696b629df0"
+    },
+    {
+      "edge_type": "DATASET_TO_WIDGET",
+      "source_node_id": "DASHBOARD_DATASET::b068f4f515654780a88c44a4132d0176",
+      "target_node_id": "DASHBOARD_WIDGET::208c625ae77b4e4fb3bbec47ea40745b",
+      "evidence": [
+        {
+          "report_id": "0962eff0fe6045ccb456cafddb33ddd2"
+        }
+      ]
+    },
+    {
+      "edge_type": "DATASET_TO_WIDGET",
+      "source_node_id": "DASHBOARD_DATASET::b068f4f515654780a88c44a4132d0176",
+      "target_node_id": "DASHBOARD_WIDGET::e42e5fd59ec841ba98bacd8212697ec9",
+      "evidence": [
+        {
+          "report_id": "0962eff0fe6045ccb456cafddb33ddd2"
+        }
+      ]
+    },
+    {
+      "edge_type": "DATASET_TO_REPORT",
+      "source_node_id": "DASHBOARD_DATASET::ca267d6f2b4243a48fd73c4adc054228",
+      "target_node_id": "DASHBOARD_REPORT::5641d7f2c2984ef096adb43aca18e8ee"
+    },
+    {
+      "edge_type": "DATASET_TO_WIDGET",
+      "source_node_id": "DASHBOARD_DATASET::ca4849b850d84624a67379b156c63190",
+      "target_node_id": "DASHBOARD_WIDGET::7891f9535cc04bac9c35a75424ab1288",
+      "evidence": [
+        {
+          "report_id": "51a7bada99494971b1819e72efd1debf"
+        },
+        {
+          "report_id": "d89287e2001140588bad05b439bb4452"
+        }
+      ]
+    },
+    {
+      "edge_type": "DATASET_TO_WIDGET",
+      "source_node_id": "DASHBOARD_DATASET::ca4849b850d84624a67379b156c63190",
+      "target_node_id": "DASHBOARD_WIDGET::ac53f91d765f4d11a060ae1df12997e2",
+      "evidence": [
+        {
+          "report_id": "51a7bada99494971b1819e72efd1debf"
+        },
+        {
+          "report_id": "d89287e2001140588bad05b439bb4452"
+        }
+      ]
+    },
+    {
+      "edge_type": "DATASET_TO_WIDGET",
+      "source_node_id": "DASHBOARD_DATASET::d6a2a71df1554a1197fdfb2bc495750d",
+      "target_node_id": "DASHBOARD_WIDGET::b17769cd61654c87a6dd240f25286bb3",
+      "evidence": [
+        {
+          "report_id": "7f6020db02914794a8431adc0a7ddae8"
+        }
+      ]
+    },
+    {
+      "edge_type": "DATASET_TO_WIDGET",
+      "source_node_id": "DASHBOARD_DATASET::d6a2a71df1554a1197fdfb2bc495750d",
+      "target_node_id": "DASHBOARD_WIDGET::fd8e32b8f89942b9ac753d2070e9b869",
+      "evidence": [
+        {
+          "report_id": "6ea036b68d97422d8e1672d67aa06785"
+        }
+      ]
+    },
+    {
+      "edge_type": "DATASET_TO_WIDGET",
+      "source_node_id": "DASHBOARD_DATASET::da65203ae3f043e7b6379de0c35706fe",
+      "target_node_id": "DASHBOARD_WIDGET::4f31464844674f978c7108c1a9820894",
+      "evidence": [
+        {
+          "report_id": "a4cf3432e6d843f3aeaf50e531863c19"
+        }
+      ]
+    },
+    {
+      "edge_type": "DATASET_TO_WIDGET",
+      "source_node_id": "DASHBOARD_DATASET::da65203ae3f043e7b6379de0c35706fe",
+      "target_node_id": "DASHBOARD_WIDGET::6b6750860c2f41428c8990a178633cbf",
+      "evidence": [
+        {
+          "report_id": "a4cf3432e6d843f3aeaf50e531863c19"
+        }
+      ]
+    },
+    {
+      "edge_type": "DATASET_TO_WIDGET",
+      "source_node_id": "DASHBOARD_DATASET::da65203ae3f043e7b6379de0c35706fe",
+      "target_node_id": "DASHBOARD_WIDGET::824380ba00ca4a53b30c13fc8a3df09f",
+      "evidence": [
+        {
+          "report_id": "a4cf3432e6d843f3aeaf50e531863c19"
+        }
+      ]
+    },
+    {
+      "edge_type": "DATASET_TO_WIDGET",
+      "source_node_id": "DASHBOARD_DATASET::da65203ae3f043e7b6379de0c35706fe",
+      "target_node_id": "DASHBOARD_WIDGET::c525b47f7ddd4bbb93004203e0a3c123",
+      "evidence": [
+        {
+          "report_id": "a4cf3432e6d843f3aeaf50e531863c19"
+        }
+      ]
+    },
+    {
+      "edge_type": "DATASET_TO_WIDGET",
+      "source_node_id": "DASHBOARD_DATASET::df4f21c683e34bc2a3a9846c51e19ede",
+      "target_node_id": "DASHBOARD_WIDGET::582b87deaf6d471da47ae438a4124d15",
+      "evidence": [
+        {
+          "report_id": "0088621d963341ab91ef8d6c07f59c91"
+        }
+      ]
+    },
+    {
+      "edge_type": "DATASET_TO_WIDGET",
+      "source_node_id": "DASHBOARD_DATASET::e0d22bb6fef440129789cc2008194c64",
+      "target_node_id": "DASHBOARD_WIDGET::625bd34763de476ea411d269ee115513",
+      "evidence": [
+        {
+          "report_id": "1a19673bb0ca48eebc298a62f3d6597a"
+        },
+        {
+          "report_id": "d89287e2001140588bad05b439bb4452"
+        }
+      ]
+    },
+    {
+      "edge_type": "DATASET_TO_WIDGET",
+      "source_node_id": "DASHBOARD_DATASET::e0d22bb6fef440129789cc2008194c64",
+      "target_node_id": "DASHBOARD_WIDGET::77b03589994b403f978c1629ced5acc0",
+      "evidence": [
+        {
+          "report_id": "1a19673bb0ca48eebc298a62f3d6597a"
+        },
+        {
+          "report_id": "d89287e2001140588bad05b439bb4452"
+        }
+      ]
+    },
+    {
+      "edge_type": "DATASET_TO_WIDGET",
+      "source_node_id": "DASHBOARD_DATASET::e0d22bb6fef440129789cc2008194c64",
+      "target_node_id": "DASHBOARD_WIDGET::8ea11c24e6e84e199a328fd5396b2ef3",
+      "evidence": [
+        {
+          "report_id": "1a19673bb0ca48eebc298a62f3d6597a"
+        },
+        {
+          "report_id": "d89287e2001140588bad05b439bb4452"
+        }
+      ]
+    },
+    {
+      "edge_type": "DATASET_TO_WIDGET",
+      "source_node_id": "DASHBOARD_DATASET::e0d22bb6fef440129789cc2008194c64",
+      "target_node_id": "DASHBOARD_WIDGET::e80cea9ad10e46949046c480b22345f8",
+      "evidence": [
+        {
+          "report_id": "1a19673bb0ca48eebc298a62f3d6597a"
+        },
+        {
+          "report_id": "d89287e2001140588bad05b439bb4452"
+        }
+      ]
+    },
+    {
+      "edge_type": "DATASET_TO_REPORT",
+      "source_node_id": "DASHBOARD_DATASET::e527ed40672e4aba8aae1bc3aa2c0554",
+      "target_node_id": "DASHBOARD_REPORT::e4663e21f19742bea9c79d71b61e3131"
+    },
+    {
+      "edge_type": "DATASET_TO_WIDGET",
+      "source_node_id": "DASHBOARD_DATASET::e527ed40672e4aba8aae1bc3aa2c0554",
+      "target_node_id": "DASHBOARD_WIDGET::66d99ae448184b8a82f3a86628e97f7a",
+      "evidence": [
+        {
+          "report_id": "0891b842d0a64f04b05c23b792e47255"
+        },
+        {
+          "report_id": "304830789e8c4467868710a3e8aa1971"
+        }
+      ]
+    },
+    {
+      "edge_type": "DATASET_TO_WIDGET",
+      "source_node_id": "DASHBOARD_DATASET::e527ed40672e4aba8aae1bc3aa2c0554",
+      "target_node_id": "DASHBOARD_WIDGET::97b3c25060d642eabc39896b4cc58604",
+      "evidence": [
+        {
+          "report_id": "f0b1f4b6659b43189a5c087a1415d6b9"
+        }
+      ]
+    },
+    {
+      "edge_type": "DATASET_TO_WIDGET",
+      "source_node_id": "DASHBOARD_DATASET::e527ed40672e4aba8aae1bc3aa2c0554",
+      "target_node_id": "DASHBOARD_WIDGET::ec794af3177047a5b1a7d7d2af616870",
+      "evidence": [
+        {
+          "report_id": "3cb84b9e946a463aaed06f19f6339815"
+        }
+      ]
+    },
+    {
+      "edge_type": "DATASET_TO_WIDGET",
+      "source_node_id": "DASHBOARD_DATASET::e901449edc034bfaabc108679bc2d221",
+      "target_node_id": "DASHBOARD_WIDGET::1e2f7c48fe724d3990cbc8477a269085",
+      "evidence": [
+        {
+          "report_id": "51a7bada99494971b1819e72efd1debf"
+        },
+        {
+          "report_id": "d89287e2001140588bad05b439bb4452"
+        }
+      ]
+    },
+    {
+      "edge_type": "DATASET_TO_WIDGET",
+      "source_node_id": "DASHBOARD_DATASET::e901449edc034bfaabc108679bc2d221",
+      "target_node_id": "DASHBOARD_WIDGET::3d382814b9aa4e2fa84573d40e900f8d",
+      "evidence": [
+        {
+          "report_id": "1a19673bb0ca48eebc298a62f3d6597a"
+        },
+        {
+          "report_id": "d89287e2001140588bad05b439bb4452"
+        }
+      ]
+    },
+    {
+      "edge_type": "DATASET_TO_WIDGET",
+      "source_node_id": "DASHBOARD_DATASET::e901449edc034bfaabc108679bc2d221",
+      "target_node_id": "DASHBOARD_WIDGET::4d4b3fc5c8174e3db2cce6c2ebd377e6",
+      "evidence": []
+    },
+    {
+      "edge_type": "DATASET_TO_WIDGET",
+      "source_node_id": "DASHBOARD_DATASET::e901449edc034bfaabc108679bc2d221",
+      "target_node_id": "DASHBOARD_WIDGET::5652426285964e4d9ff2764c6a56d324",
+      "evidence": [
+        {
+          "report_id": "1a19673bb0ca48eebc298a62f3d6597a"
+        },
+        {
+          "report_id": "d89287e2001140588bad05b439bb4452"
+        }
+      ]
+    },
+    {
+      "edge_type": "DATASET_TO_WIDGET",
+      "source_node_id": "DASHBOARD_DATASET::e901449edc034bfaabc108679bc2d221",
+      "target_node_id": "DASHBOARD_WIDGET::7a3c8f440771447481931d3ffcdc1b8a",
+      "evidence": [
+        {
+          "report_id": "1a19673bb0ca48eebc298a62f3d6597a"
+        },
+        {
+          "report_id": "d89287e2001140588bad05b439bb4452"
+        }
+      ]
+    },
+    {
+      "edge_type": "DATASET_TO_WIDGET",
+      "source_node_id": "DASHBOARD_DATASET::e901449edc034bfaabc108679bc2d221",
+      "target_node_id": "DASHBOARD_WIDGET::96b7b30b91ad457ab2d2353235506709",
+      "evidence": [
+        {
+          "report_id": "1a19673bb0ca48eebc298a62f3d6597a"
+        },
+        {
+          "report_id": "d89287e2001140588bad05b439bb4452"
+        }
+      ]
+    },
+    {
+      "edge_type": "DATASET_TO_WIDGET",
+      "source_node_id": "DASHBOARD_DATASET::e901449edc034bfaabc108679bc2d221",
+      "target_node_id": "DASHBOARD_WIDGET::a6a5938b599c41178ef7e45e2c0060dc",
+      "evidence": []
+    },
+    {
+      "edge_type": "DATASET_TO_WIDGET",
+      "source_node_id": "DASHBOARD_DATASET::e901449edc034bfaabc108679bc2d221",
+      "target_node_id": "DASHBOARD_WIDGET::b2b97d1d2fbf479182a813e52a182733",
+      "evidence": []
+    },
+    {
+      "edge_type": "DATASET_TO_WIDGET",
+      "source_node_id": "DASHBOARD_DATASET::e901449edc034bfaabc108679bc2d221",
+      "target_node_id": "DASHBOARD_WIDGET::c463bb56728d461694702b904cdcb849",
+      "evidence": [
+        {
+          "report_id": "1a19673bb0ca48eebc298a62f3d6597a"
+        },
+        {
+          "report_id": "d89287e2001140588bad05b439bb4452"
+        }
+      ]
+    },
+    {
+      "edge_type": "DATASET_TO_WIDGET",
+      "source_node_id": "DASHBOARD_DATASET::e901449edc034bfaabc108679bc2d221",
+      "target_node_id": "DASHBOARD_WIDGET::d7c1b935e33c4983a74ee9c0c31b0d93",
+      "evidence": [
+        {
+          "report_id": "1a19673bb0ca48eebc298a62f3d6597a"
+        },
+        {
+          "report_id": "d89287e2001140588bad05b439bb4452"
+        }
+      ]
+    },
+    {
+      "edge_type": "DATASET_TO_WIDGET",
+      "source_node_id": "DASHBOARD_DATASET::e901449edc034bfaabc108679bc2d221",
+      "target_node_id": "DASHBOARD_WIDGET::e47ceb4bb7ae48afad44d4f5879e6e43",
+      "evidence": [
+        {
+          "report_id": "1a19673bb0ca48eebc298a62f3d6597a"
+        },
+        {
+          "report_id": "d89287e2001140588bad05b439bb4452"
+        }
+      ]
+    },
+    {
+      "edge_type": "DATASET_TO_WIDGET",
+      "source_node_id": "DASHBOARD_DATASET::e901449edc034bfaabc108679bc2d221",
+      "target_node_id": "DASHBOARD_WIDGET::e8029a71e0fd4c73b819801bec1f670e",
+      "evidence": [
+        {
+          "report_id": "1a19673bb0ca48eebc298a62f3d6597a"
+        },
+        {
+          "report_id": "d89287e2001140588bad05b439bb4452"
+        }
+      ]
+    },
+    {
+      "edge_type": "DATASET_TO_WIDGET",
+      "source_node_id": "DASHBOARD_DATASET::e92c3758e10e4b9880fc929b2c4c7fa4",
+      "target_node_id": "DASHBOARD_WIDGET::1a614c99bfb34e8bb99ee386c97a90db",
+      "evidence": [
+        {
+          "report_id": "583799af05ed47f5804efd696b629df0"
+        }
+      ]
+    },
+    {
+      "edge_type": "DATASET_TO_WIDGET",
+      "source_node_id": "DASHBOARD_DATASET::e92c3758e10e4b9880fc929b2c4c7fa4",
+      "target_node_id": "DASHBOARD_WIDGET::272533654a8f41878df5a89c8bd8bd9b",
+      "evidence": []
+    },
+    {
+      "edge_type": "DATASET_TO_WIDGET",
+      "source_node_id": "DASHBOARD_DATASET::e92c3758e10e4b9880fc929b2c4c7fa4",
+      "target_node_id": "DASHBOARD_WIDGET::8405616c039343aeb1c00dcafbd1cbed",
+      "evidence": [
+        {
+          "report_id": "583799af05ed47f5804efd696b629df0"
+        }
+      ]
+    },
+    {
+      "edge_type": "DATASET_TO_WIDGET",
+      "source_node_id": "DASHBOARD_DATASET::e92c3758e10e4b9880fc929b2c4c7fa4",
+      "target_node_id": "DASHBOARD_WIDGET::df091f4624ba42649ed04e0c16c29036",
+      "evidence": [
+        {
+          "report_id": "583799af05ed47f5804efd696b629df0"
+        }
+      ]
+    },
+    {
+      "edge_type": "DATASET_TO_WIDGET",
+      "source_node_id": "DASHBOARD_DATASET::f6bc3c44d29542508e86552cfa434b94",
+      "target_node_id": "DASHBOARD_WIDGET::1a614c99bfb34e8bb99ee386c97a90db",
+      "evidence": [
+        {
+          "report_id": "583799af05ed47f5804efd696b629df0"
+        }
+      ]
+    },
+    {
+      "edge_type": "DATASET_TO_WIDGET",
+      "source_node_id": "DASHBOARD_DATASET::f6bc3c44d29542508e86552cfa434b94",
+      "target_node_id": "DASHBOARD_WIDGET::1d3f96cfd878490cbff71970f5823979",
+      "evidence": [
+        {
+          "report_id": "583799af05ed47f5804efd696b629df0"
+        }
+      ]
+    },
+    {
+      "edge_type": "DATASET_TO_WIDGET",
+      "source_node_id": "DASHBOARD_DATASET::f6bc3c44d29542508e86552cfa434b94",
+      "target_node_id": "DASHBOARD_WIDGET::5d6b06aa87704e93ab186006df3afc71",
+      "evidence": [
+        {
+          "report_id": "583799af05ed47f5804efd696b629df0"
+        }
+      ]
+    },
+    {
+      "edge_type": "DATASET_TO_WIDGET",
+      "source_node_id": "DASHBOARD_DATASET::f6bc3c44d29542508e86552cfa434b94",
+      "target_node_id": "DASHBOARD_WIDGET::8c8ccb1f358242658f3e71433d79ceb5",
+      "evidence": [
+        {
+          "report_id": "583799af05ed47f5804efd696b629df0"
+        }
+      ]
+    },
+    {
+      "edge_type": "DATASET_TO_WIDGET",
+      "source_node_id": "DASHBOARD_DATASET::f6bc3c44d29542508e86552cfa434b94",
+      "target_node_id": "DASHBOARD_WIDGET::f0aaa81a47f44ef6b859c0cc553c6edd",
+      "evidence": [
+        {
+          "report_id": "583799af05ed47f5804efd696b629df0"
+        }
+      ]
+    },
+    {
+      "edge_type": "DATABASE_OBJECT_TO_DASHBOARD_DATASET",
+      "source_node_id": "bi.ba_ad_low_efficiency_kw",
+      "target_node_id": "DASHBOARD_DATASET::1d789b73d4624aeea3a56f033341ba54",
+      "mapping_status": "EXACT_NAME_CANDIDATE"
+    },
+    {
+      "edge_type": "DATABASE_OBJECT_TO_DASHBOARD_DATASET",
+      "source_node_id": "bi.ba_ad_low_efficiency_kw",
+      "target_node_id": "DASHBOARD_DATASET::3b38d2ef1adc4122a8d460852dbbde27",
+      "mapping_status": "EXACT_NAME_CANDIDATE"
+    },
+    {
+      "edge_type": "DATABASE_OBJECT_TO_DASHBOARD_DATASET",
+      "source_node_id": "bi.ba_ad_low_efficiency_kw",
+      "target_node_id": "DASHBOARD_DATASET::91b8067be9934704a4d89f08fda4a8ba",
+      "mapping_status": "EXACT_NAME_CANDIDATE"
+    },
+    {
+      "edge_type": "DATABASE_OBJECT_TO_DASHBOARD_DATASET",
+      "source_node_id": "bi.ba_ad_low_efficiency_kw",
+      "target_node_id": "DASHBOARD_DATASET::99ff982442db44038d4eb1e9b0626e42",
+      "mapping_status": "EXACT_NAME_CANDIDATE"
+    },
+    {
+      "edge_type": "DATABASE_OBJECT_TO_DASHBOARD_DATASET",
+      "source_node_id": "bi.ba_ad_low_efficiency_sku",
+      "target_node_id": "DASHBOARD_DATASET::354d84d3d25a4b128e6e6b9f6c226328",
+      "mapping_status": "EXACT_NAME_CANDIDATE"
+    },
+    {
+      "edge_type": "DATABASE_OBJECT_TO_DASHBOARD_DATASET",
+      "source_node_id": "bi.ba_ad_low_efficiency_sku",
+      "target_node_id": "DASHBOARD_DATASET::608fab73eefa484b8416b31b4761ca1c",
+      "mapping_status": "EXACT_NAME_CANDIDATE"
+    },
+    {
+      "edge_type": "DATABASE_OBJECT_TO_DASHBOARD_DATASET",
+      "source_node_id": "bi.ba_ad_low_efficiency_sku",
+      "target_node_id": "DASHBOARD_DATASET::9892ed1270e643c39b000070a4382346",
+      "mapping_status": "EXACT_NAME_CANDIDATE"
+    },
+    {
+      "edge_type": "DATABASE_OBJECT_TO_DASHBOARD_DATASET",
+      "source_node_id": "bi.ba_ad_low_efficiency_sku",
+      "target_node_id": "DASHBOARD_DATASET::d221fad764b24ae49b296806e54ca3d1",
+      "mapping_status": "EXACT_NAME_CANDIDATE"
+    },
+    {
+      "edge_type": "DATABASE_OBJECT_TO_DASHBOARD_DATASET",
+      "source_node_id": "bi.ba_bfcm_ads_perf_rank_change_by_campaign",
+      "target_node_id": "DASHBOARD_DATASET::00691632222c42e7a6302184c3e677b5",
+      "mapping_status": "EXACT_NAME_CANDIDATE"
+    },
+    {
+      "edge_type": "DATABASE_OBJECT_TO_DASHBOARD_DATASET",
+      "source_node_id": "bi.ba_bfcm_ads_perf_rank_change_by_campaign",
+      "target_node_id": "DASHBOARD_DATASET::c778f57206864efda2d761e404d663b7",
+      "mapping_status": "EXACT_NAME_CANDIDATE"
+    },
+    {
+      "edge_type": "DATABASE_OBJECT_TO_DASHBOARD_DATASET",
+      "source_node_id": "bi.ba_bfcm_ads_perf_rank_change_by_campaign",
+      "target_node_id": "DASHBOARD_DATASET::c85994d9c5bf4a6a8c5b718b8da73f26",
+      "mapping_status": "EXACT_NAME_CANDIDATE"
+    },
+    {
+      "edge_type": "DATABASE_OBJECT_TO_DASHBOARD_DATASET",
+      "source_node_id": "bi.ba_bfcm_ads_perf_rank_change_by_campaign",
+      "target_node_id": "DASHBOARD_DATASET::f01048d35492486e88fe530af1201490",
+      "mapping_status": "EXACT_NAME_CANDIDATE"
+    },
+    {
+      "edge_type": "DATABASE_OBJECT_TO_DASHBOARD_DATASET",
+      "source_node_id": "bi.ba_bfcm_buybox_info_by_sku",
+      "target_node_id": "DASHBOARD_DATASET::16dbd18a82b5428490e9948dc2de70e5",
+      "mapping_status": "EXACT_NAME_CANDIDATE"
+    },
+    {
+      "edge_type": "DATABASE_OBJECT_TO_DASHBOARD_DATASET",
+      "source_node_id": "bi.ba_bfcm_buybox_info_by_sku",
+      "target_node_id": "DASHBOARD_DATASET::1a3ca4fa480941a1bff79513baa7d94f",
+      "mapping_status": "EXACT_NAME_CANDIDATE"
+    },
+    {
+      "edge_type": "DATABASE_OBJECT_TO_DASHBOARD_DATASET",
+      "source_node_id": "bi.ba_bfcm_buybox_info_by_sku",
+      "target_node_id": "DASHBOARD_DATASET::cfb631fe7d364c21b6eb24e688993a8c",
+      "mapping_status": "EXACT_NAME_CANDIDATE"
+    },
+    {
+      "edge_type": "DATABASE_OBJECT_TO_DASHBOARD_DATASET",
+      "source_node_id": "bi.ba_bfcm_buybox_info_by_sku",
+      "target_node_id": "DASHBOARD_DATASET::e65dfa84984a436089b4f1e14dc817a2",
+      "mapping_status": "EXACT_NAME_CANDIDATE"
+    },
+    {
+      "edge_type": "DATABASE_OBJECT_TO_DASHBOARD_DATASET",
+      "source_node_id": "bi.ba_bfcm_daily_accu_sales_by_sku",
+      "target_node_id": "DASHBOARD_DATASET::194152f0ef044a458813bdff37463a0f",
+      "mapping_status": "EXACT_NAME_CANDIDATE"
+    },
+    {
+      "edge_type": "DATABASE_OBJECT_TO_DASHBOARD_DATASET",
+      "source_node_id": "bi.ba_bfcm_daily_accu_sales_by_sku",
+      "target_node_id": "DASHBOARD_DATASET::4b2f34835ee94a46b421acae16f00435",
+      "mapping_status": "EXACT_NAME_CANDIDATE"
+    },
+    {
+      "edge_type": "DATABASE_OBJECT_TO_DASHBOARD_DATASET",
+      "source_node_id": "bi.ba_bfcm_daily_accu_sales_by_sku",
+      "target_node_id": "DASHBOARD_DATASET::58340bade7664d3aa8ac05326c1b6710",
+      "mapping_status": "EXACT_NAME_CANDIDATE"
+    },
+    {
+      "edge_type": "DATABASE_OBJECT_TO_DASHBOARD_DATASET",
+      "source_node_id": "bi.ba_bfcm_daily_accu_sales_by_sku",
+      "target_node_id": "DASHBOARD_DATASET::62f5bcd9d5d54a97b7357fb53c99939f",
+      "mapping_status": "EXACT_NAME_CANDIDATE"
+    },
+    {
+      "edge_type": "DATABASE_OBJECT_TO_DASHBOARD_DATASET",
+      "source_node_id": "bi.ba_bfcm_daily_accu_sales_by_sku",
+      "target_node_id": "DASHBOARD_DATASET::8ee4d36ca6d540cd959db632ad201593",
+      "mapping_status": "EXACT_NAME_CANDIDATE"
+    },
+    {
+      "edge_type": "DATABASE_OBJECT_TO_DASHBOARD_DATASET",
+      "source_node_id": "bi.ba_bfcm_daily_accu_sales_by_sku",
+      "target_node_id": "DASHBOARD_DATASET::9d9f1fda1d5e4971b415d9594744d242",
+      "mapping_status": "EXACT_NAME_CANDIDATE"
+    },
+    {
+      "edge_type": "DATABASE_OBJECT_TO_DASHBOARD_DATASET",
+      "source_node_id": "bi.ba_bfcm_daily_accu_sales_by_sku",
+      "target_node_id": "DASHBOARD_DATASET::f6bc3c44d29542508e86552cfa434b94",
+      "mapping_status": "EXACT_NAME_CANDIDATE"
+    },
+    {
+      "edge_type": "DATABASE_OBJECT_TO_DASHBOARD_DATASET",
+      "source_node_id": "bi.ba_bfcm_daily_profit_by_sku",
+      "target_node_id": "DASHBOARD_DATASET::0a182eeed665431dbf3eeb678d969471",
+      "mapping_status": "EXACT_NAME_CANDIDATE"
+    },
+    {
+      "edge_type": "DATABASE_OBJECT_TO_DASHBOARD_DATASET",
+      "source_node_id": "bi.ba_bfcm_daily_profit_by_sku",
+      "target_node_id": "DASHBOARD_DATASET::87a5c01d5c5c468a8d4f066adee42299",
+      "mapping_status": "EXACT_NAME_CANDIDATE"
+    },
+    {
+      "edge_type": "DATABASE_OBJECT_TO_DASHBOARD_DATASET",
+      "source_node_id": "bi.ba_bfcm_daily_profit_by_sku",
+      "target_node_id": "DASHBOARD_DATASET::890c44d3a59c4a12a5db36a99eb6011e",
+      "mapping_status": "EXACT_NAME_CANDIDATE"
+    },
+    {
+      "edge_type": "DATABASE_OBJECT_TO_DASHBOARD_DATASET",
+      "source_node_id": "bi.ba_bfcm_daily_profit_by_sku",
+      "target_node_id": "DASHBOARD_DATASET::9315b6ab60ce4cce80b43792c3167bec",
+      "mapping_status": "EXACT_NAME_CANDIDATE"
+    },
+    {
+      "edge_type": "DATABASE_OBJECT_TO_DASHBOARD_DATASET",
+      "source_node_id": "bi.ba_bfcm_daily_profit_by_sku",
+      "target_node_id": "DASHBOARD_DATASET::ca4849b850d84624a67379b156c63190",
+      "mapping_status": "EXACT_NAME_CANDIDATE"
+    },
+    {
+      "edge_type": "DATABASE_OBJECT_TO_DASHBOARD_DATASET",
+      "source_node_id": "bi.ba_bfcm_daily_profit_by_sku",
+      "target_node_id": "DASHBOARD_DATASET::d65d8e43be9843aaa9a025aefe9b2c0c",
+      "mapping_status": "EXACT_NAME_CANDIDATE"
+    },
+    {
+      "edge_type": "DATABASE_OBJECT_TO_DASHBOARD_DATASET",
+      "source_node_id": "bi.ba_bfcm_hourly_ads_data_by_campaign",
+      "target_node_id": "DASHBOARD_DATASET::34663b923034444d8c39408bb102c6a5",
+      "mapping_status": "EXACT_NAME_CANDIDATE"
+    },
+    {
+      "edge_type": "DATABASE_OBJECT_TO_DASHBOARD_DATASET",
+      "source_node_id": "bi.ba_bfcm_hourly_ads_data_by_campaign",
+      "target_node_id": "DASHBOARD_DATASET::44f436b9d732451fad1e3f04c905595e",
+      "mapping_status": "EXACT_NAME_CANDIDATE"
+    },
+    {
+      "edge_type": "DATABASE_OBJECT_TO_DASHBOARD_DATASET",
+      "source_node_id": "bi.ba_bfcm_hourly_ads_data_by_campaign",
+      "target_node_id": "DASHBOARD_DATASET::501e1e7ba7c649b3ad85e755b370611a",
+      "mapping_status": "EXACT_NAME_CANDIDATE"
+    },
+    {
+      "edge_type": "DATABASE_OBJECT_TO_DASHBOARD_DATASET",
+      "source_node_id": "bi.ba_bfcm_hourly_ads_data_by_campaign",
+      "target_node_id": "DASHBOARD_DATASET::ca267d6f2b4243a48fd73c4adc054228",
+      "mapping_status": "EXACT_NAME_CANDIDATE"
+    },
+    {
+      "edge_type": "DATABASE_OBJECT_TO_DASHBOARD_DATASET",
+      "source_node_id": "bi.ba_bfcm_hourly_ads_data_by_product_line",
+      "target_node_id": "DASHBOARD_DATASET::16bc2eba32ea4676a3819e8dc7a814e9",
+      "mapping_status": "EXACT_NAME_CANDIDATE"
+    },
+    {
+      "edge_type": "DATABASE_OBJECT_TO_DASHBOARD_DATASET",
+      "source_node_id": "bi.ba_bfcm_hourly_ads_data_by_product_line",
+      "target_node_id": "DASHBOARD_DATASET::2418a77395cb47039f14879d467fe501",
+      "mapping_status": "EXACT_NAME_CANDIDATE"
+    },
+    {
+      "edge_type": "DATABASE_OBJECT_TO_DASHBOARD_DATASET",
+      "source_node_id": "bi.ba_bfcm_hourly_ads_data_by_product_line",
+      "target_node_id": "DASHBOARD_DATASET::35eb42fd62b944279657a2d25f10b8ef",
+      "mapping_status": "EXACT_NAME_CANDIDATE"
+    },
+    {
+      "edge_type": "DATABASE_OBJECT_TO_DASHBOARD_DATASET",
+      "source_node_id": "bi.ba_bfcm_hourly_ads_data_by_product_line",
+      "target_node_id": "DASHBOARD_DATASET::4903f5ab0bf04bc6bb36a645bbefe086",
+      "mapping_status": "EXACT_NAME_CANDIDATE"
+    },
+    {
+      "edge_type": "DATABASE_OBJECT_TO_DASHBOARD_DATASET",
+      "source_node_id": "bi.ba_bfcm_hourly_ads_data_by_product_line",
+      "target_node_id": "DASHBOARD_DATASET::75dad4b2d6bd436cb5d1c9627f584bbd",
+      "mapping_status": "EXACT_NAME_CANDIDATE"
+    },
+    {
+      "edge_type": "DATABASE_OBJECT_TO_DASHBOARD_DATASET",
+      "source_node_id": "bi.ba_bfcm_hourly_ads_data_by_product_line",
+      "target_node_id": "DASHBOARD_DATASET::9dd922cc413f4f889cc1d074e2cc4bc2",
+      "mapping_status": "EXACT_NAME_CANDIDATE"
+    },
+    {
+      "edge_type": "DATABASE_OBJECT_TO_DASHBOARD_DATASET",
+      "source_node_id": "bi.ba_bfcm_hourly_ads_data_by_targeting",
+      "target_node_id": "DASHBOARD_DATASET::2db403be543445dca627dbfa6a065b67",
+      "mapping_status": "EXACT_NAME_CANDIDATE"
+    },
+    {
+      "edge_type": "DATABASE_OBJECT_TO_DASHBOARD_DATASET",
+      "source_node_id": "bi.ba_bfcm_hourly_ads_data_by_targeting",
+      "target_node_id": "DASHBOARD_DATASET::401bbab75052450780454588d2e34306",
+      "mapping_status": "EXACT_NAME_CANDIDATE"
+    },
+    {
+      "edge_type": "DATABASE_OBJECT_TO_DASHBOARD_DATASET",
+      "source_node_id": "bi.ba_bfcm_hourly_ads_data_by_targeting",
+      "target_node_id": "DASHBOARD_DATASET::c6bd5b11ef424d2584bb3ec2c7686319",
+      "mapping_status": "EXACT_NAME_CANDIDATE"
+    },
+    {
+      "edge_type": "DATABASE_OBJECT_TO_DASHBOARD_DATASET",
+      "source_node_id": "bi.ba_bfcm_hourly_ads_data_total",
+      "target_node_id": "DASHBOARD_DATASET::2ef777066bc84ea0b2ff63a8f13980e2",
+      "mapping_status": "EXACT_NAME_CANDIDATE"
+    },
+    {
+      "edge_type": "DATABASE_OBJECT_TO_DASHBOARD_DATASET",
+      "source_node_id": "bi.ba_bfcm_hourly_ads_data_total",
+      "target_node_id": "DASHBOARD_DATASET::469cc07c554b453ca9247dc03871e4d8",
+      "mapping_status": "EXACT_NAME_CANDIDATE"
+    },
+    {
+      "edge_type": "DATABASE_OBJECT_TO_DASHBOARD_DATASET",
+      "source_node_id": "bi.ba_bfcm_hourly_ads_data_total",
+      "target_node_id": "DASHBOARD_DATASET::74859787227a4bb2ba9f97ec545ea867",
+      "mapping_status": "EXACT_NAME_CANDIDATE"
+    },
+    {
+      "edge_type": "DATABASE_OBJECT_TO_DASHBOARD_DATASET",
+      "source_node_id": "bi.ba_bfcm_hourly_ads_data_total",
+      "target_node_id": "DASHBOARD_DATASET::aa8e74553fa74088a0ee208d2961b6c6",
+      "mapping_status": "EXACT_NAME_CANDIDATE"
+    },
+    {
+      "edge_type": "DATABASE_OBJECT_TO_DASHBOARD_DATASET",
+      "source_node_id": "bi.ba_bfcm_hourly_ads_data_total",
+      "target_node_id": "DASHBOARD_DATASET::c094f5992f3d4ced838ba3cf07800300",
+      "mapping_status": "EXACT_NAME_CANDIDATE"
+    },
+    {
+      "edge_type": "DATABASE_OBJECT_TO_DASHBOARD_DATASET",
+      "source_node_id": "bi.ba_bfcm_hourly_ads_data_total",
+      "target_node_id": "DASHBOARD_DATASET::da65203ae3f043e7b6379de0c35706fe",
+      "mapping_status": "EXACT_NAME_CANDIDATE"
+    },
+    {
+      "edge_type": "DATABASE_OBJECT_TO_DASHBOARD_DATASET",
+      "source_node_id": "bi.ba_bfcm_hourly_sales_by_ir",
+      "target_node_id": "DASHBOARD_DATASET::0460de7755a746b2bf0a4c42590bc6e9",
+      "mapping_status": "EXACT_NAME_CANDIDATE"
+    },
+    {
+      "edge_type": "DATABASE_OBJECT_TO_DASHBOARD_DATASET",
+      "source_node_id": "bi.ba_bfcm_hourly_sales_by_ir",
+      "target_node_id": "DASHBOARD_DATASET::24cf007d29fa44de8681699e0668f6e9",
+      "mapping_status": "EXACT_NAME_CANDIDATE"
+    },
+    {
+      "edge_type": "DATABASE_OBJECT_TO_DASHBOARD_DATASET",
+      "source_node_id": "bi.ba_bfcm_hourly_sales_by_ir",
+      "target_node_id": "DASHBOARD_DATASET::85c01e961b4f4d89b7fb47a0dec7b9b0",
+      "mapping_status": "EXACT_NAME_CANDIDATE"
+    },
+    {
+      "edge_type": "DATABASE_OBJECT_TO_DASHBOARD_DATASET",
+      "source_node_id": "bi.ba_bfcm_hourly_sales_by_ir",
+      "target_node_id": "DASHBOARD_DATASET::e3cb3a35744543c7b530662d74a3cca5",
+      "mapping_status": "EXACT_NAME_CANDIDATE"
+    },
+    {
+      "edge_type": "DATABASE_OBJECT_TO_DASHBOARD_DATASET",
+      "source_node_id": "bi.ba_bfcm_hourly_sales_by_ir",
+      "target_node_id": "DASHBOARD_DATASET::e901449edc034bfaabc108679bc2d221",
+      "mapping_status": "EXACT_NAME_CANDIDATE"
+    },
+    {
+      "edge_type": "DATABASE_OBJECT_TO_DASHBOARD_DATASET",
+      "source_node_id": "bi.ba_bfcm_hourly_ttl_sales_by_marketplace",
+      "target_node_id": "DASHBOARD_DATASET::0f38fb6039484a2d9712a0c2f138b091",
+      "mapping_status": "EXACT_NAME_CANDIDATE"
+    },
+    {
+      "edge_type": "DATABASE_OBJECT_TO_DASHBOARD_DATASET",
+      "source_node_id": "bi.ba_bfcm_hourly_ttl_sales_by_marketplace",
+      "target_node_id": "DASHBOARD_DATASET::59c9a081cc49407b82f3b0db02de7ac9",
+      "mapping_status": "EXACT_NAME_CANDIDATE"
+    },
+    {
+      "edge_type": "DATABASE_OBJECT_TO_DASHBOARD_DATASET",
+      "source_node_id": "bi.ba_bfcm_hourly_ttl_sales_by_marketplace",
+      "target_node_id": "DASHBOARD_DATASET::69bbba6c2a1a4340b375b6d17d162f0b",
+      "mapping_status": "EXACT_NAME_CANDIDATE"
+    },
+    {
+      "edge_type": "DATABASE_OBJECT_TO_DASHBOARD_DATASET",
+      "source_node_id": "bi.ba_bfcm_hourly_ttl_sales_by_marketplace",
+      "target_node_id": "DASHBOARD_DATASET::79a44fbb1e8947aea9b2f94cf2e3dd65",
+      "mapping_status": "EXACT_NAME_CANDIDATE"
+    },
+    {
+      "edge_type": "DATABASE_OBJECT_TO_DASHBOARD_DATASET",
+      "source_node_id": "bi.ba_bfcm_hourly_ttl_sales_by_marketplace",
+      "target_node_id": "DASHBOARD_DATASET::c5c02219883148e69657b861635c3863",
+      "mapping_status": "EXACT_NAME_CANDIDATE"
+    },
+    {
+      "edge_type": "DATABASE_OBJECT_TO_DASHBOARD_DATASET",
+      "source_node_id": "bi.ba_bfcm_lead_time_daily_ads_data_total",
+      "target_node_id": "DASHBOARD_DATASET::3d466ba9ae804074ab9fdd2bb869b304",
+      "mapping_status": "EXACT_NAME_CANDIDATE"
+    },
+    {
+      "edge_type": "DATABASE_OBJECT_TO_DASHBOARD_DATASET",
+      "source_node_id": "bi.ba_bfcm_lead_time_daily_ads_data_total",
+      "target_node_id": "DASHBOARD_DATASET::4663aaa1dbf442308b4eb563c0d6f8d7",
+      "mapping_status": "EXACT_NAME_CANDIDATE"
+    },
+    {
+      "edge_type": "DATABASE_OBJECT_TO_DASHBOARD_DATASET",
+      "source_node_id": "bi.ba_bfcm_lead_time_daily_ads_data_total",
+      "target_node_id": "DASHBOARD_DATASET::53fe3b8ae4044274a953b5e75464e27e",
+      "mapping_status": "EXACT_NAME_CANDIDATE"
+    },
+    {
+      "edge_type": "DATABASE_OBJECT_TO_DASHBOARD_DATASET",
+      "source_node_id": "bi.ba_bfcm_lead_time_daily_ads_data_total",
+      "target_node_id": "DASHBOARD_DATASET::bf631c34547945568537532826321a4e",
+      "mapping_status": "EXACT_NAME_CANDIDATE"
+    },
+    {
+      "edge_type": "DATABASE_OBJECT_TO_DASHBOARD_DATASET",
+      "source_node_id": "bi.ba_bfcm_lead_time_daily_ads_data_total",
+      "target_node_id": "DASHBOARD_DATASET::ca45be2e26814872b6dbe21dc60cd90a",
+      "mapping_status": "EXACT_NAME_CANDIDATE"
+    },
+    {
+      "edge_type": "DATABASE_OBJECT_TO_DASHBOARD_DATASET",
+      "source_node_id": "bi.ba_bfcm_rank_info_by_asin",
+      "target_node_id": "DASHBOARD_DATASET::16df739a304545f9a8d6943636994a73",
+      "mapping_status": "EXACT_NAME_CANDIDATE"
+    },
+    {
+      "edge_type": "DATABASE_OBJECT_TO_DASHBOARD_DATASET",
+      "source_node_id": "bi.ba_bfcm_rank_info_by_asin",
+      "target_node_id": "DASHBOARD_DATASET::9326f435a8524df0b15b7cb1fb2144ae",
+      "mapping_status": "EXACT_NAME_CANDIDATE"
+    },
+    {
+      "edge_type": "DATABASE_OBJECT_TO_DASHBOARD_DATASET",
+      "source_node_id": "bi.ba_bfcm_rank_info_by_asin",
+      "target_node_id": "DASHBOARD_DATASET::cf7ec0b6a27847f2874a84a74e1147f3",
+      "mapping_status": "EXACT_NAME_CANDIDATE"
+    },
+    {
+      "edge_type": "DATABASE_OBJECT_TO_DASHBOARD_DATASET",
+      "source_node_id": "bi.ba_bfcm_rank_info_by_asin",
+      "target_node_id": "DASHBOARD_DATASET::df4f21c683e34bc2a3a9846c51e19ede",
+      "mapping_status": "EXACT_NAME_CANDIDATE"
+    },
+    {
+      "edge_type": "DATABASE_OBJECT_TO_DASHBOARD_DATASET",
+      "source_node_id": "bi.ba_bfcm_realtime_inventory_by_ir",
+      "target_node_id": "DASHBOARD_DATASET::0d0e8a062b6a45dcb56f09a7ba74f89e",
+      "mapping_status": "EXACT_NAME_CANDIDATE"
+    },
+    {
+      "edge_type": "DATABASE_OBJECT_TO_DASHBOARD_DATASET",
+      "source_node_id": "bi.ba_bfcm_realtime_inventory_by_ir",
+      "target_node_id": "DASHBOARD_DATASET::155769b7dabc4a9b8fc12c8dade59907",
+      "mapping_status": "EXACT_NAME_CANDIDATE"
+    },
+    {
+      "edge_type": "DATABASE_OBJECT_TO_DASHBOARD_DATASET",
+      "source_node_id": "bi.ba_bfcm_realtime_inventory_by_ir",
+      "target_node_id": "DASHBOARD_DATASET::4a15a5cc7e104b26a591469f8d88005a",
+      "mapping_status": "EXACT_NAME_CANDIDATE"
+    },
+    {
+      "edge_type": "DATABASE_OBJECT_TO_DASHBOARD_DATASET",
+      "source_node_id": "bi.ba_bfcm_realtime_inventory_by_ir",
+      "target_node_id": "DASHBOARD_DATASET::d9d4dd5e9bb34b20a0463afec6866a88",
+      "mapping_status": "EXACT_NAME_CANDIDATE"
+    },
+    {
+      "edge_type": "DATABASE_OBJECT_TO_DASHBOARD_DATASET",
+      "source_node_id": "bi.ba_bfcm_unit_change_rank_by_origin_ir",
+      "target_node_id": "DASHBOARD_DATASET::1733b7731ee6414489283b7582112c68",
+      "mapping_status": "EXACT_NAME_CANDIDATE"
+    },
+    {
+      "edge_type": "DATABASE_OBJECT_TO_DASHBOARD_DATASET",
+      "source_node_id": "bi.ba_bfcm_unit_change_rank_by_origin_ir",
+      "target_node_id": "DASHBOARD_DATASET::194d9dc6ad384fd8ab03b9b9a1e8afb1",
+      "mapping_status": "EXACT_NAME_CANDIDATE"
+    },
+    {
+      "edge_type": "DATABASE_OBJECT_TO_DASHBOARD_DATASET",
+      "source_node_id": "bi.ba_bfcm_unit_change_rank_by_origin_ir",
+      "target_node_id": "DASHBOARD_DATASET::4ab421eddb8e43539c5bbb4372e4bb4e",
+      "mapping_status": "EXACT_NAME_CANDIDATE"
+    },
+    {
+      "edge_type": "DATABASE_OBJECT_TO_DASHBOARD_DATASET",
+      "source_node_id": "bi.ba_bfcm_unit_change_rank_by_origin_ir",
+      "target_node_id": "DASHBOARD_DATASET::89db27dd561d4065bbd2162793dd4de8",
+      "mapping_status": "EXACT_NAME_CANDIDATE"
+    },
+    {
+      "edge_type": "DATABASE_OBJECT_TO_DASHBOARD_DATASET",
+      "source_node_id": "bi.ba_daily_product_info",
+      "target_node_id": "DASHBOARD_DATASET::17abfe9a67844c1c9b784c7effbdc033",
+      "mapping_status": "EXACT_NAME_CANDIDATE"
+    },
+    {
+      "edge_type": "DATABASE_OBJECT_TO_DASHBOARD_DATASET",
+      "source_node_id": "bi.ba_mv_profit_order_line_and_ad_info",
+      "target_node_id": "DASHBOARD_DATASET::6d13cff3472443a3acf2c0feb51c692c",
+      "mapping_status": "EXACT_NAME_CANDIDATE"
+    },
+    {
+      "edge_type": "DATABASE_OBJECT_TO_DASHBOARD_DATASET",
+      "source_node_id": "bi.ba_mv_profit_order_line_and_ad_info",
+      "target_node_id": "DASHBOARD_DATASET::786dacb5abe14f6ab00713f8f554d5c1",
+      "mapping_status": "HUMAN_CONFIRMED",
+      "dataset_display_name": "ba_mv_profit_order_line_and_ad_info"
+    },
+    {
+      "edge_type": "DATABASE_OBJECT_TO_DASHBOARD_DATASET",
+      "source_node_id": "bi.ba_mv_profit_order_line_and_ad_info",
+      "target_node_id": "DASHBOARD_DATASET::a7bb3e5ededb4e4cb50401b295f046b6",
+      "mapping_status": "HUMAN_CONFIRMED",
+      "dataset_display_name": "ba_mv_profit_order_line_and_ad_info"
+    },
+    {
+      "edge_type": "DATABASE_OBJECT_TO_DASHBOARD_DATASET",
+      "source_node_id": "bi.ba_warranty_warehouse_rate_v2",
+      "target_node_id": "DASHBOARD_DATASET::3902d0cd8e56456e890086cd9f334d69",
+      "mapping_status": "EXACT_NAME_CANDIDATE"
+    },
+    {
+      "edge_type": "DATABASE_OBJECT_TO_DASHBOARD_DATASET",
+      "source_node_id": "bi.ba_warranty_warehouse_sn_stock_v2",
+      "target_node_id": "DASHBOARD_DATASET::645a2986495842cba23982bdf6de5fed",
+      "mapping_status": "EXACT_NAME_CANDIDATE"
+    },
+    {
+      "edge_type": "DATABASE_OBJECT_TO_DASHBOARD_DATASET",
+      "source_node_id": "bi.ba_warranty_warehouse_stock_move_history_v2",
+      "target_node_id": "DASHBOARD_DATASET::43f8a0137b814480a7db4fd34e0ac8b4",
+      "mapping_status": "EXACT_NAME_CANDIDATE"
+    },
+    {
+      "edge_type": "DATABASE_OBJECT_TO_DASHBOARD_DATASET",
+      "source_node_id": "bi.budget_usage",
+      "target_node_id": "DASHBOARD_DATASET::3843ae2df7f14ea59f0177ff06e756e8",
+      "mapping_status": "EXACT_NAME_CANDIDATE"
+    },
+    {
+      "edge_type": "DATABASE_OBJECT_TO_DASHBOARD_DATASET",
+      "source_node_id": "bi.budget_usage",
+      "target_node_id": "DASHBOARD_DATASET::6ab738d6165744e6ad1f2b1086cdcfa9",
+      "mapping_status": "EXACT_NAME_CANDIDATE"
+    },
+    {
+      "edge_type": "DATABASE_OBJECT_TO_DASHBOARD_DATASET",
+      "source_node_id": "bi.budget_usage",
+      "target_node_id": "DASHBOARD_DATASET::bbf8139606dc4cdf92ba7ddc3303b749",
+      "mapping_status": "EXACT_NAME_CANDIDATE"
+    },
+    {
+      "edge_type": "DATABASE_OBJECT_TO_DASHBOARD_DATASET",
+      "source_node_id": "bi.budget_usage",
+      "target_node_id": "DASHBOARD_DATASET::c42f54afc9624a6da8a8a769d7524864",
+      "mapping_status": "EXACT_NAME_CANDIDATE"
+    },
+    {
+      "edge_type": "DATABASE_OBJECT_TO_DASHBOARD_DATASET",
+      "source_node_id": "bi.pm_marketplace_order_line_report_hourly",
+      "target_node_id": "DASHBOARD_DATASET::0da62adc43864f2198a26d3748a50790",
+      "mapping_status": "EXACT_NAME_CANDIDATE"
+    },
+    {
+      "edge_type": "DATABASE_OBJECT_TO_DASHBOARD_DATASET",
+      "source_node_id": "bi.pm_marketplace_order_line_report_hourly",
+      "target_node_id": "DASHBOARD_DATASET::223bac8dc7f94f459fc2ac5c5f16c86a",
+      "mapping_status": "EXACT_NAME_CANDIDATE"
+    },
+    {
+      "edge_type": "DATABASE_OBJECT_TO_DASHBOARD_DATASET",
+      "source_node_id": "bi.pm_marketplace_order_line_report_hourly",
+      "target_node_id": "DASHBOARD_DATASET::56cb42309874469c8de9bb857f0d3eef",
+      "mapping_status": "EXACT_NAME_CANDIDATE"
+    },
+    {
+      "edge_type": "DATABASE_OBJECT_TO_DASHBOARD_DATASET",
+      "source_node_id": "bi.pm_marketplace_order_line_report_hourly",
+      "target_node_id": "DASHBOARD_DATASET::baecae74a1264ef7ad2aee40d39d4b66",
+      "mapping_status": "EXACT_NAME_CANDIDATE"
+    },
+    {
+      "edge_type": "DATABASE_OBJECT_TO_DASHBOARD_DATASET",
+      "source_node_id": "bi.pm_marketplace_order_line_report_hourly",
+      "target_node_id": "DASHBOARD_DATASET::e0d22bb6fef440129789cc2008194c64",
+      "mapping_status": "EXACT_NAME_CANDIDATE"
+    },
+    {
+      "edge_type": "DATABASE_OBJECT_TO_DASHBOARD_DATASET",
+      "source_node_id": "bi.promo_campaign_alert",
+      "target_node_id": "DASHBOARD_DATASET::28e2c7d57af94b6ba66fe8a766164155",
+      "mapping_status": "EXACT_NAME_CANDIDATE"
+    },
+    {
+      "edge_type": "DATABASE_OBJECT_TO_DASHBOARD_DATASET",
+      "source_node_id": "bi.promo_campaign_alert",
+      "target_node_id": "DASHBOARD_DATASET::a6334ba33fb1471983986c73c95bb971",
+      "mapping_status": "EXACT_NAME_CANDIDATE"
+    },
+    {
+      "edge_type": "DATABASE_OBJECT_TO_DASHBOARD_DATASET",
+      "source_node_id": "bi.promo_targeting_alert",
+      "target_node_id": "DASHBOARD_DATASET::79723cfeb9c741ceaddfd3008b019ffd",
+      "mapping_status": "EXACT_NAME_CANDIDATE"
+    },
+    {
+      "edge_type": "DATABASE_OBJECT_TO_DASHBOARD_DATASET",
+      "source_node_id": "bi.promo_targeting_alert",
+      "target_node_id": "DASHBOARD_DATASET::d6a2a71df1554a1197fdfb2bc495750d",
+      "mapping_status": "EXACT_NAME_CANDIDATE"
+    }
+  ]
+}
